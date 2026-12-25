@@ -14,13 +14,12 @@ header a{color:#d3f3e8}
 header img{width:60px;height:60px;display:block;margin:10px auto 4px}
 h1{margin:0;font-size:26px}
 main{max-width:560px;margin:0 auto;padding:14px 16px 40px}
-#stages{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 button,.btn{font:inherit;border:0;border-radius:12px;cursor:pointer;background:#146c55;color:#fff;padding:11px}
-#stages button{flex:1;font-weight:700;padding:11px 4px}
-#stages button[aria-pressed="false"]{background:#dcece6;color:#4d6e63}
 #subjects{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
 #subjects button{background:#fff;color:#17332b;border:1px solid #d5e6df;text-align:left;padding:14px}
 #subjects b{display:block;font-size:19px}
+#pick{display:flex;align-items:center;gap:10px;font-weight:700}
+#grade{flex:1;font:700 18px system-ui,sans-serif;padding:11px;border-radius:12px;border:2px solid #146c55;background:#fff;color:#17332b}
 small{color:#5f7f74;font-size:13px}
 h3{margin:18px 0 6px}
 ul{list-style:none;margin:0;padding:0}
@@ -38,7 +37,7 @@ li a{font-size:13px;white-space:nowrap;color:#146c55}
 <div>一到六年級，每一科分開</div>
 </header>
 <main>
-<div id="stages"></div>
+<label id="pick">選年級<select id="grade"></select></label>
 <div id="list"><div id="subjects"></div></div>
 <div id="detail" hidden>
 <p><button id="back">← 回科目</button></p>
@@ -90,14 +89,14 @@ const DATA = {
 }
 };
 const $ = id => document.getElementById(id);
-let done = {};
+let done = {}, current = null;
 try { done = JSON.parse(localStorage.getItem('study-done')) || {}; } catch {}
 let stage = Object.keys(DATA)[0];
 
 const keysOf = subject => Object.entries(DATA[stage][subject]).flatMap(([g, t]) => t.split('、').map(u => `國小六年級/${subject}/${g}/${u}`));
 function show(){
   $('list').hidden = false; $('detail').hidden = true;
-  for (const b of $('stages').children) b.setAttribute('aria-pressed', b.textContent === stage);
+  current = null;
   $('subjects').textContent = '';
   for (const subject of Object.keys(DATA[stage])){
     const keys = keysOf(subject);
@@ -108,6 +107,7 @@ function show(){
   }
 }
 function openSubject(subject){
+  current = subject;
   $('list').hidden = true; $('detail').hidden = false;
   $('name').textContent = `${stage}｜${subject}`;
   $('units').textContent = '';
@@ -131,11 +131,16 @@ function openSubject(subject){
   }
   scrollTo(0, 0);
 }
-for (const s of Object.keys(DATA)){
-  const b = document.createElement('button'); b.textContent = s;
-  b.onclick = () => { stage = s; show(); };
-  $('stages').append(b);
-}
+for (const g of Object.keys(DATA)) $('grade').add(new Option(g));
+// 記住上次選的年級
+try { const last = localStorage.getItem('study-elementary-grade'); if (DATA[last]) stage = last; } catch {}
+$('grade').value = stage;
+$('grade').onchange = () => {
+  stage = $('grade').value;
+  try { localStorage.setItem('study-elementary-grade', stage); } catch {}
+  // 正在看某一科時，換年級後留在同一科
+  current && DATA[stage][current] ? openSubject(current) : show();
+};
 $('back').onclick = show;
 show();
 </script>
