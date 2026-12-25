@@ -59,10 +59,17 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 <h2 id="name"></h2>
 <div id="units"></div>
 </div>
-<p><small>單元是依一般課綱方向整理的大綱，各版本課本的順序和名稱會不同，以學校課本為準。勾選的進度只存在這支手機的瀏覽器裡。</small></p>
+<p><small>標有版本和課次的單元是對照康軒公開的課程計畫分課（內容自行撰寫）。以學校課本為準。勾選的進度只存在這支手機的瀏覽器裡。</small></p>
 </main>
 <script src="notes.js?v=6"></script>
 <script src="examples.js?v=2"></script>
+<script>const LESSONS = [];</script>
+<script src="lessons-chinese.js?v=1"></script>
+<script src="lessons-math.js?v=1"></script>
+<script src="lessons-life.js?v=1"></script>
+<script src="lessons-science.js?v=1"></script>
+<script src="lessons-social.js?v=1"></script>
+<script src="lessons-english.js?v=1"></script>
 <script>
 // 格式：階段 → 科目 → 年級 → 單元（用 、 分隔）
 const DATA = {
@@ -110,7 +117,7 @@ let done = {}, current = null;
 try { done = JSON.parse(localStorage.getItem('study-done')) || {}; } catch {}
 let stage = Object.keys(DATA)[0];
 
-const keysOf = subject => Object.entries(DATA[stage][subject]).flatMap(([g, t]) => t.split('、').map(u => `國小六年級/${subject}/${g}/${u}`));
+const keysOf = subject => Object.entries(DATA[stage][subject]).flatMap(([g, t]) => groupsOf(g, subject, t).flatMap(([, units]) => units.map(u => `國小六年級/${subject}/${g}/${u.unit}`)));
 // 把 notes.js 的文字整理成 {年級/科目/單元: {points, questions}}
 const NOTES = {};
 let note;
@@ -135,6 +142,38 @@ for (const line of (typeof EXAMPLES_TEXT === 'string' ? EXAMPLES_TEXT : '').spli
   else if (line.startsWith('* ')) ex.examples.at(-1).why = t;
   else if (line.startsWith('~ ')) ex.reasons.push(t);
 }
+// lessons-*.js：照課本分課的單元。格式：
+// 「@年級/科目/學期」「## 單元 | 版本與課次」，「- 重點」「! 例子」「+ 步驟」「* 為什麼」
+// 「? 題目 => 答案」，下一行「~ 原因」
+const BOOK = {};
+{
+  let list, n;
+  for (const line of LESSONS.join('\n').split('\n')){
+    const t = line.slice(2);
+    if (line.startsWith('@')){
+      const [grade, subject, term] = line.slice(1).trim().split('/');
+      list = ((BOOK[`${grade}/${subject}`] ||= {})[term] ||= []);
+      list.path = `${grade}/${subject}`;
+    }
+    else if (line.startsWith('## ')){
+      const [unit, ver] = line.slice(3).split(' | ');
+      list.push({unit, ver});
+      n = NOTES[`${list.path}/${unit}`] = {points:[], details:[], questions:[], examples:[], reasons:[]};
+    }
+    else if (line.startsWith('- ')) n.points.push(t);
+    else if (line.startsWith('! ')) n.examples.push({title:t, steps:[], why:''});
+    else if (line.startsWith('+ ')) n.examples.at(-1).steps.push(t);
+    else if (line.startsWith('* ')) n.examples.at(-1).why = t;
+    else if (line.startsWith('? ')) n.questions.push(t.split(' => '));
+    else if (line.startsWith('~ ')) n.reasons.push(t);
+  }
+}
+// 一個年級一科的單元清單：有分課資料就分上下學期，沒有就用大綱
+const groupsOf = (grade, subject, text) => {
+  const b = BOOK[`${grade}/${subject.split(' ')[1]}`];
+  return b ? ['上','下'].filter(t => b[t]).map(t => [`${grade}${t}學期`, b[t]])
+           : [[grade, text.split('、').map(unit => ({unit}))]];
+};
 const el = (tag, text) => { const e = document.createElement(tag); if (text) e.textContent = text; return e; };
 function marked(tag, text){
   const node = el(tag);
@@ -195,21 +234,23 @@ function openSubject(subject){
   $('name').textContent = `${stage}｜${subject}`;
   $('units').textContent = '';
   for (const [grade, text] of Object.entries(DATA[stage][subject])){
-    const h = document.createElement('h3'); h.textContent = grade;
-    const ul = document.createElement('ul');
-    for (const unit of text.split('、')){
-      const key = `國小六年級/${subject}/${grade}/${unit}`;
-      const li = document.createElement('li');
-      li.innerHTML = `<label><input type="checkbox">${unit}</label>`;
-      const box = li.querySelector('input'); box.checked = !!done[key];
-      box.onchange = () => {
-        done[key] = box.checked;
-        try { localStorage.setItem('study-done', JSON.stringify(done)); } catch {}
-      };
-      addNote(li, `${grade}/${subject.split(' ')[1]}/${unit}`);
-      ul.append(li);
+    for (const [title, units] of groupsOf(grade, subject, text)){
+      const h = document.createElement('h3'); h.textContent = title;
+      const ul = document.createElement('ul');
+      for (const {unit, ver} of units){
+        const key = `國小六年級/${subject}/${grade}/${unit}`;
+        const li = document.createElement('li');
+        li.innerHTML = `<label><input type="checkbox"><span>${unit}${ver ? `<br><small>${ver}</small>` : ''}</span></label>`;
+        const box = li.querySelector('input'); box.checked = !!done[key];
+        box.onchange = () => {
+          done[key] = box.checked;
+          try { localStorage.setItem('study-done', JSON.stringify(done)); } catch {}
+        };
+        addNote(li, `${grade}/${subject.split(' ')[1]}/${unit}`);
+        ul.append(li);
+      }
+      $('units').append(h, ul);
     }
-    $('units').append(h, ul);
   }
   scrollTo(0, 0);
 }
