@@ -12,11 +12,11 @@ LESSONS.push(`
 + 朋友回 I'm nine.
 + 可以說 Happy birthday!
 * How old 問年紀。
-? How old are you? 若你 8 歲 => I'm eight.
+? How old are you? 若你 8 歲 => I'm eight. || I'm fine. || It's eight o'clock. || I'm Amy.
 ~ 數字 8 是 eight。
-? 「九」的英文 => nine
+? 「九」的英文 => nine || night || five || ten
 ~ 數字。
-? 祝人生日快樂 => Happy birthday!
+? 祝人生日快樂 => Happy birthday! || Good night! || Thank you! || I'm sorry.
 ~ 祝福語。
 ## U2 Poor Kevin | 康軒 Wonder World 1（三上）
 - 情緒：happy、sad、angry、tired。
@@ -29,11 +29,11 @@ LESSONS.push(`
 + 安慰 Don't worry.
 + 陪他。
 * 先問再幫忙。
-? 「開心」的英文 => happy
+? 「開心」的英文 => happy || angry || tired || hungry
 ~ 情緒詞。
-? I'm tired. 意思 => 我累了
+? I'm tired. 意思 => 我累了 || 我餓了 || 我很好 || 我生氣了
 ~ tired。
-? 關心別人說 => Are you OK?
+? 關心別人說 => Are you OK? || What's this? || Good night. || Here you are.
 ~ 常用句。
 ## U3 At B&J's Toys | 康軒 Wonder World 1（三上）
 - 玩具：ball、doll、robot、kite、car。
@@ -46,11 +46,11 @@ LESSONS.push(`
 + 再問 Do you like it?
 + 回 Yes, I do.
 * This 指近處的東西。
-? 「風箏」英文 => kite
+? 「風箏」英文 => kite || key || cake || cat
 ~ 玩具詞。
-? ___ orange（a/an） => an
+? ___ orange（a/an） => an || a || two || some
 ~ 母音開頭。
-? What's this? 看到球 => It's a ball.
+? What's this? 看到球 => It's a ball. || It's a book. || I'm a ball. || Yes, it can.
 ~ 句型。
 ## U4 Baby Dragon's Toys | 康軒 Wonder World 1（三上）
 - 顏色：red、blue、yellow、green、pink。
@@ -63,11 +63,11 @@ LESSONS.push(`
 + 名詞 car。
 + a blue car。
 * 英文形容詞在名詞前。
-? 問顏色怎麼問？ => What color is it?
+? 問顏色怎麼問？ => What color is it? || How old is it? || What's this? || Where is it?
 ~ 句型。
-? 「綠色」 => green
+? 「綠色」 => green || red || blue || brown
 ~ 顏色詞。
-? a ___ (黃) ball => yellow
+? a ___ (黃) ball => yellow || blue || black || pink
 ~ 形容詞位置。
 @三年級/英語/下
 ## U1 Funny Animals | 康軒 Wonder World 2（三下）
@@ -81,11 +81,11 @@ LESSONS.push(`
 + 問 Is it an elephant?
 + 回 Yes!
 * 用是非問句慢慢猜。
-? 「猴子」 => monkey
+? 「猴子」 => monkey || mouse || rabbit || tiger
 ~ 動物詞。
-? Is it a dog?（是貓） => No, it isn't.
+? Is it a dog?（是貓） => No, it isn't. || Yes, it is. || No, I'm not. || No, it doesn't.
 ~ 否定簡答。
-? one duck, two ___ => ducks
+? one duck, two ___ => ducks || duck || duckes || a duck
 ~ 複數。
 ## U2 Teamwork | 康軒 Wonder World 2（三下）
 - can 表示會做：I can swim.
@@ -98,11 +98,11 @@ LESSONS.push(`
 + I can't fly.
 + 邀請 Can you help me?
 * can 後面用原形動詞。
-? 「我會游泳」 => I can swim.
+? 「我會游泳」 => I can swim. || I am swim. || I can swimming. || I swims can.
 ~ can。
-? Can you sing? 不會 => No, I can't.
+? Can you sing? 不會 => No, I can't. || Yes, I can't. || No, I am not. || No, I don't can.
 ~ 簡答。
-? He can ___ (run/runs) => run
+? He can ___ (run/runs) => run || runs || running || ran
 ~ 原形。
 ## U3 The Monster Parade | 康軒 Wonder World 2（三下）
 - 家人：father、mother、brother、sister、grandpa、grandma。
@@ -115,11 +115,11 @@ LESSONS.push(`
 + 指女生 She's my sister.
 + 說 I love my family.
 * he/she 依性別。
-? 「姊妹」 => sister
+? 「姊妹」 => sister || brother || mother || cousin
 ~ 稱謂。
-? Who's she?（媽媽） => She's my mom.
+? Who's she?（媽媽） => She's my mom. || He's my dad. || She's my brother. || I'm your mom.
 ~ 句型。
-? grandpa 是 => 爺爺或外公
+? grandpa 是 => 爺爺或外公 || 奶奶或外婆 || 爸爸 || 叔叔
 ~ 稱謂。
 ## U4 Jello's Family | 康軒 Wonder World 2（三下）
 - 職業：teacher、doctor、nurse、cook、driver。
@@ -132,11 +132,11 @@ LESSONS.push(`
 + Is he a teacher?
 + No, he isn't.
 * 's 表示某人的東西或工作。
-? 「護理師」 => nurse
+? 「護理師」 => nurse || doctor || teacher || cook
 ~ 職業。
-? Amy 的書 => Amy's book
+? Amy 的書 => Amy's book || Amy book || Amys book || book's Amy
 ~ 所有格。
-? He's a driver. 意思 => 他是司機
+? He's a driver. 意思 => 他是司機 || 他是醫生 || 他在開車去學校的路上 || 他有一輛車
 ~ 詞彙。
 @四年級/英語/上
 ## U1 The Big Wind | 康軒 Wonder World 3（四上）
@@ -150,11 +150,11 @@ LESSONS.push(`
 + 回 It's rainy.
 + 提醒 Take an umbrella.
 * 天氣用 It's 開頭。
-? 「晴天的」 => sunny
+? 「晴天的」 => sunny || rainy || cloudy || windy
 ~ 天氣詞。
-? How's the weather?（很冷） => It's cold.
+? How's the weather?（很冷） => It's cold. || It's hot. || It's sunny. || I'm cold water.
 ~ 句型。
-? windy 來自哪個字？ => wind（風）
+? windy 來自哪個字？ => wind（風） || win（贏） || window（窗） || wing（翅膀）
 ~ 加 y 變形容詞。
 ## U2 Going Back Home | 康軒 Wonder World 3（四上）
 - What time is it?
@@ -167,11 +167,11 @@ LESSONS.push(`
 + It's seven thirty.
 + 加活動 It's time for breakfast.
 * 先時後分。
-? 「三點整」 => three o'clock
+? 「三點整」 => three o'clock || three thirty || thirteen o'clock || tree o'clock
 ~ 整點。
-? What time is it? 6:15 => It's six fifteen.
+? What time is it? 6:15 => It's six fifteen. || It's six fifty. || It's five sixteen. || It's six five.
 ~ 時間。
-? 回家時間到了 => It's time to go home.
+? 回家時間到了 => It's time to go home. || It's time to get up. || It's time for school bus home. || It's time to homing.
 ~ 句型。
 ## U3 Be Honest | 康軒 Wonder World 3（四上）
 - 文具：pen、pencil、ruler、eraser、marker、book。
@@ -184,11 +184,11 @@ LESSONS.push(`
 + 遞給他 Here you are.
 + 對方 Thank you.
 * 誠實歸還。
-? 「橡皮擦」 => eraser
+? 「橡皮擦」 => eraser || ruler || pencil || marker
 ~ 文具。
-? Here you are. 用在 => 把東西遞給別人時
+? Here you are. 用在 => 把東西遞給別人時 || 向別人道歉時 || 早上打招呼時 || 睡覺前
 ~ 情境。
-? Is this your pen?（不是） => No, it isn't.
+? Is this your pen?（不是） => No, it isn't. || Yes, it is. || No, it doesn't. || No, I'm not.
 ~ 簡答。
 ## U4 Earthquake Drill | 康軒 Wonder World 3（四上）
 - 介系詞：in、on、under、by。
@@ -201,11 +201,11 @@ LESSONS.push(`
 + 用 on。
 + It's on the desk.
 * in 裡、on 上、under 下、by 旁。
-? 「在椅子下」 => under the chair
+? 「在椅子下」 => under the chair || on the chair || in the chair box || next the chair
 ~ 介系詞。
-? The cat is ___ the box（裡面） => in
+? The cat is ___ the box（裡面） => in || on || under || by
 ~ 裡。
-? Where's my bag?（在門旁） => It's by the door.
+? Where's my bag?（在門旁） => It's by the door. || It's in the door. || It's on your head bag. || I'm by the door.
 ~ 旁。
 @四年級/英語/下
 ## U1 A Dollhouse for Jello | 康軒 Wonder World 4（四下）
@@ -219,11 +219,11 @@ LESSONS.push(`
 + My bedroom is small.
 + I like it.
 * There is 表示「有」。
-? 「廚房」 => kitchen
+? 「廚房」 => kitchen || bedroom || living room || garden
 ~ 房間。
-? 洗澡的地方 => bathroom
+? 洗澡的地方 => bathroom || bedroom || kitchen || dining room
 ~ 配對。
-? There ___ a lamp. => is
+? There ___ a lamp. => is || are || am || be
 ~ 單數。
 ## U2 A Video Call from Boka | 康軒 Wonder World 4（四下）
 - 現在進行式：is/am/are + 動詞ing。
@@ -236,11 +236,11 @@ LESSONS.push(`
 + 問 Is Dad sleeping?
 + No, he's cooking.
 * 正在做的事用 ing。
-? I am ___ (read) => reading
+? I am ___ (read) => reading || read || reads || to read
 ~ 進行式。
-? What's he doing?（游泳） => He's swimming.
+? What's he doing?（游泳） => He's swimming. || He swim. || He's swim. || He swimming is.
 ~ swim 重複 m。
-? They ___ playing. => are
+? They ___ playing. => are || is || am || do
 ~ 複數。
 ## U3 Let's Have Lunch! | 康軒 Wonder World 4（四下）
 - 食物：rice、noodles、soup、bread、salad。
@@ -253,11 +253,11 @@ LESSONS.push(`
 + Anything else?
 + Some soup, please.
 * please 讓語氣有禮。
-? 「麵」 => noodles
+? 「麵」 => noodles || rice || bread || soup
 ~ 食物。
-? 不要時說 => No, thank you.
+? 不要時說 => No, thank you. || Yes, please. || I'm full of yes. || Thank you, more.
 ~ 禮貌。
-? I'm hungry. => 我餓了
+? I'm hungry. => 我餓了 || 我生氣了 || 我渴了 || 我飽了
 ~ 詞義。
 ## U4 At the Zoo | 康軒 Wonder World 4（四下）
 - 動物：lion、tiger、elephant、giraffe、zebra。
@@ -270,11 +270,11 @@ LESSONS.push(`
 + Its neck is long.
 + I like giraffes.
 * it 單數、they 複數。
-? 「大象」 => elephant
+? 「大象」 => elephant || lion || monkey || giraffe
 ~ 動物。
-? What are they?（獅子） => They're lions.
+? What are they?（獅子） => They're lions. || It's a lion. || They're elephants. || They're lion.
 ~ 複數。
-? 「長的」 => long
+? 「長的」 => long || tall || short || big
 ~ 形容詞。
 @五年級/英語/上
 ## U1 The Best Drink | 康軒 Wonder World 5（五上）
@@ -288,11 +288,11 @@ LESSONS.push(`
 + Would you like some water?
 + Yes, please.
 * 渴 thirsty，餓 hungry。
-? 「口渴的」 => thirsty
+? 「口渴的」 => thirsty || hungry || sleepy || angry
 ~ 詞彙。
-? I want ___ milk.（a/some） => some
+? I want ___ milk.（a/some） => some || a || an || many
 ~ 不可數。
-? 「熱茶」 => hot tea
+? 「熱茶」 => hot tea || iced tea || hot milk || cold tea
 ~ 組合。
 ## U2 Let's Make Fruit Salad | 康軒 Wonder World 5（五上）
 - 水果：apple、banana、orange、guava、strawberry。
@@ -305,11 +305,11 @@ LESSONS.push(`
 + Put them in a bowl.
 + Mix them.
 * 祈使句用原形動詞開頭。
-? 「切」 => cut
+? 「切」 => cut || wash || mix || peel
 ~ 動詞。
-? Do you like apples? 喜歡 => Yes, I do.
+? Do you like apples? 喜歡 => Yes, I do. || Yes, I am. || No, I don't. || Yes, it does.
 ~ 簡答。
-? strawberry 複數 => strawberries
+? strawberry 複數 => strawberries || strawberrys || strawberryes || strawberry
 ~ y 改 ies。
 ## U3 A Fun Day | 康軒 Wonder World 5（五上）
 - 星期：Monday 到 Sunday。
@@ -322,11 +322,11 @@ LESSONS.push(`
 + On Sunday I visit Grandma.
 + It's fun.
 * on 加星期。
-? 「星期三」 => Wednesday
+? 「星期三」 => Wednesday || Tuesday || Thursday || Monday
 ~ 拼字含 d。
-? ___ Monday（in/on/at） => on
+? ___ Monday（in/on/at） => on || in || at || of
 ~ 介系詞。
-? Friday 的下一天 => Saturday
+? Friday 的下一天 => Saturday || Thursday || Sunday || Monday
 ~ 順序。
 ## U4 My Favorite Subject | 康軒 Wonder World 5（五上）
 - 科目：Chinese、English、math、science、art、PE、music。
@@ -339,11 +339,11 @@ LESSONS.push(`
 + 問 How about you?
 + 聽對方回答。
 * 語言名稱字首大寫。
-? 「數學」 => math
+? 「數學」 => math || music || art || English
 ~ 科目。
-? 問最喜歡的科目 => What's your favorite subject?
+? 問最喜歡的科目 => What's your favorite subject? || What's your name? || What day is it? || How are your subjects old?
 ~ 句型。
-? Why? 回答開頭 => Because
+? Why? 回答開頭 => Because || Who || When || And then
 ~ 原因。
 @五年級/英語/下
 ## U1 A Surprise for Jello | 康軒 Wonder World 6（五下）
@@ -357,11 +357,11 @@ LESSONS.push(`
 + 或 across from the school.
 + Thank you.
 * next to 旁邊、across from 對面。
-? 「郵局」 => post office
+? 「郵局」 => post office || police station || bookstore || hospital
 ~ 場所。
-? 借書去哪 => library
+? 借書去哪 => library || bakery || park || post office
 ~ 常識。
-? The shop is next ___ the bank. => to
+? The shop is next ___ the bank. => to || of || at || on
 ~ 片語。
 ## U2 City Adventure | 康軒 Wonder World 6（五下）
 - 交通：bus、MRT、taxi、train、bike。
@@ -374,11 +374,11 @@ LESSONS.push(`
 + My friend walks.
 + He goes on foot.
 * walk 用 on foot。
-? 「搭公車」 => by bus
+? 「搭公車」 => by bus || by train || by car || on bus by
 ~ 片語。
-? 走路 => on foot
+? 走路 => on foot || by foot || on feet || with walk
 ~ 片語。
-? He ___ to school by bike. (go/goes) => goes
+? He ___ to school by bike. (go/goes) => goes || go || going || to going
 ~ 第三人稱單數。
 ## U3 Clothes Shopping for a Wedding | 康軒 Wonder World 6（五下）
 - 衣物：shirt、dress、shoes、pants、skirt、hat。
@@ -391,11 +391,11 @@ LESSONS.push(`
 + How much is it?
 + I'll take it.
 * try on 是試穿。
-? 「裙子」 => skirt
+? 「裙子」 => skirt || shirt || shorts || shoes
 ~ 衣物。
-? How much ___ these shoes? => are
+? How much ___ these shoes? => are || is || am || do
 ~ 複數。
-? 可以試穿嗎 => Can I try it on?
+? 可以試穿嗎 => Can I try it on? || Can I eat it? || How are you? || May you buy me it on?
 ~ 購物句。
 ## U4 School Trip | 康軒 Wonder World 6（五下）
 - 所有格代名詞：mine、yours、his、hers。
@@ -408,11 +408,11 @@ LESSONS.push(`
 + Is it yours?
 + No, it isn't mine.
 * mine = my cap。
-? 「誰的」 => whose
+? 「誰的」 => whose || who || where || what
 ~ 疑問詞。
-? This is my pen. 換句：This pen is ___. => mine
+? This is my pen. 換句：This pen is ___. => mine || my || me || I
 ~ 代名詞。
-? Is this her bag? 是 => Yes, it's hers.
+? Is this her bag? 是 => Yes, it's hers. || No, it's hers. || Yes, it's his. || Yes, she is.
 ~ hers。
 @六年級/英語/上
 ## U1 Whale Watching | 康軒 Wonder World 7（六上）
@@ -426,11 +426,11 @@ LESSONS.push(`
 + Nice to meet you.
 + Nice to meet you, too.
 * from 表示來自。
-? 「日本」 => Japan
+? 「日本」 => Japan || China || Korea || Canada
 ~ 國名。
-? I'm from the USA. 國籍 => American
+? I'm from the USA. 國籍 => American || America || English || USAn
 ~ 詞形。
-? Where is she from? 台灣 => She's from Taiwan.
+? Where is she from? 台灣 => She's from Taiwan. || She's Taiwan. || She comes to Taiwan go. || She's in from the Taiwanese.
 ~ 句型。
 ## U2 Having a Cold | 康軒 Wonder World 7（六上）
 - 病症：headache、fever、cough、runny nose、sore throat。
@@ -443,11 +443,11 @@ LESSONS.push(`
 + You should drink water.
 + You shouldn't stay up late.
 * should 是建議。
-? 「咳嗽」 => cough
+? 「咳嗽」 => cough || fever || sneeze || cold
 ~ 病症。
-? You ___ see a doctor.（應該） => should
+? You ___ see a doctor.（應該） => should || can't || shouldn't || are
 ~ 建議。
-? I have a headache. => 我頭痛
+? I have a headache. => 我頭痛 || 我肚子痛 || 我牙痛 || 我喉嚨痛
 ~ 詞義。
 ## U3 From Farm to Table | 康軒 Wonder World 7（六上）
 - 食物：vegetables、eggs、meat、fish、tomatoes。
@@ -460,11 +460,11 @@ LESSONS.push(`
 + How many eggs?
 + Six.
 * some 用肯定、any 用問句否定。
-? How ___ apples? => many
+? How ___ apples? => many || much || old || long
 ~ 可數。
-? How ___ water? => much
+? How ___ water? => much || many || old || tall
 ~ 不可數。
-? There ___ some milk. => is
+? There ___ some milk. => is || are || am || be
 ~ 不可數用單數。
 ## U4 A Call in the Morning | 康軒 Wonder World 7（六上）
 - 作息：get up、brush my teeth、have breakfast、go to bed。
@@ -477,11 +477,11 @@ LESSONS.push(`
 + I have breakfast.
 + I go to school at seven.
 * 頻率副詞放在一般動詞前。
-? 「起床」 => get up
+? 「起床」 => get up || go to bed || sit up || wake down
 ~ 片語。
-? He ___ up at seven. (get/gets) => gets
+? He ___ up at seven. (get/gets) => gets || get || getting || to get
 ~ 單三。
-? never 意思 => 從不
+? never 意思 => 從不 || 總是 || 常常 || 有時
 ~ 頻率。
 @六年級/英語/下
 ## U1 The Farewell | 康軒 Wonder World 8（六下）
@@ -495,11 +495,11 @@ LESSONS.push(`
 + Did you watch TV?
 + No, I didn't.
 * did 之後用原形。
-? play 過去式 => played
+? play 過去式 => played || plaied || play || playing
 ~ 規則。
-? go 過去式 => went
+? go 過去式 => went || goed || gone || goes
 ~ 不規則。
-? Did he ___? (studied/study) => study
+? Did he ___? (studied/study) => study || studied || studies || studying
 ~ 助動詞後原形。
 ## U2 Friends Forever | 康軒 Wonder World 8（六下）
 - 地點過去：Where were you yesterday?
@@ -512,11 +512,11 @@ LESSONS.push(`
 + What did you do?
 + I swam.
 * was 配單數、were 配 you/複數。
-? They ___ at home. (was/were) => were
+? They ___ at home. (was/were) => were || was || are || be
 ~ 複數。
-? swim 過去式 => swam
+? swim 過去式 => swam || swimmed || swum || swims
 ~ 不規則。
-? 祝好 => Best wishes!
+? 祝好 => Best wishes! || Good luck not! || Go away! || How old!
 ~ 祝福。
 ## U3 A New Friend | 康軒 Wonder World 8（六下）
 - 休閒：read comic books、play chess、go hiking。
@@ -529,11 +529,11 @@ LESSONS.push(`
 + Me too!
 + Let's play together.
 * like 後用 Ving 表喜好。
-? I like ___ (hike). => hiking
+? I like ___ (hike). => hiking || hike || hikes || hiked
 ~ 去 e 加 ing。
-? Let's 後面接 => 原形動詞
+? Let's 後面接 => 原形動詞 || 過去式 || 動詞加 ing || 形容詞
 ~ 文法。
-? 「下棋」 => play chess
+? 「下棋」 => play chess || play cards || play piano || play ball
 ~ 片語。
 ## U4 Kevin's Dream Job | 康軒 Wonder World 8（六下）
 - 職業：engineer、pilot、chef、scientist、artist。
@@ -546,10 +546,10 @@ LESSONS.push(`
 + 努力 I will study hard.
 + 問 How about you?
 * want to 後用原形。
-? 「廚師」 => chef
+? 「廚師」 => chef || cook book || cooker || waiter
 ~ 職業。
-? She wants to ___ an artist. => be
+? She wants to ___ an artist. => be || is || am || been
 ~ 原形。
-? will 表示 => 將要、未來
+? will 表示 => 將要、未來 || 已經、過去 || 正在、現在 || 從不
 ~ 時態。
 `);
