@@ -29,6 +29,10 @@ li input{width:20px;height:20px;accent-color:#146c55;flex:none}
 details{flex-basis:100%;font-size:15px}
 h4{margin:12px 0 4px;color:#146c55}
 details p{margin:6px 0;line-height:1.8}
+.key ul li{background:none;box-shadow:none}
+.key{background:#fff6cc;border-left:5px solid #f0a500;border-radius:8px;padding:8px 12px;margin-top:8px}
+.key>b{color:#8a5a00}
+mark{background:linear-gradient(transparent 55%,#ffd84d 55%);color:inherit;font-weight:700}
 summary{cursor:pointer;color:#146c55;font-weight:700}
 details ul{list-style:disc;padding-left:20px}
 details ul li{display:list-item;border:0;padding:0;margin-top:4px}
@@ -109,19 +113,38 @@ for (const line of (typeof NOTES_TEXT === 'string' ? NOTES_TEXT : '').split('\n'
   if (line.startsWith('## ')) note = NOTES[line.slice(3)] ||= {points:[], details:[], questions:[]};
   else if (line.startsWith('> ')) note.details.push(line.slice(2));
   else if (line.startsWith('- ')) note.points.push(line.slice(2));
-  else if (line.startsWith('? ')) note.questions.push(line.slice(2).split(' = '));
+  else if (line.startsWith('? ')){
+    // 題目裡也可能有 =，所以先找「？ = 」當分界
+    const t = line.slice(2), q = t.indexOf('？ = '), i = q >= 0 ? q + 1 : t.indexOf(' = ');
+    note.questions.push([t.slice(0, i), t.slice(i + 3)]);
+  }
 }
 const el = (tag, text) => { const e = document.createElement(tag); if (text) e.textContent = text; return e; };
+function marked(tag, text){
+  const node = el(tag);
+  const re = /「[^」]+」|(?<=^|[。；])[^。；：，「」]{1,14}(?=：)|[A-Za-zπθλΔ√∫(][A-Za-z0-9πθλΔ√²³ⁿ⁰¹₀₁₂()+\-−×÷·\/ ]* = [A-Za-z0-9πθλΔ√²³ⁿ⁰¹₀₁₂½()+\-−×÷·\/ .]*[A-Za-z0-9²³ⁿ)½]/g;
+  let last = 0;
+  for (const m of text.matchAll(re)){
+    const mark = document.createElement('mark');
+    mark.textContent = m[0];
+    node.append(text.slice(last, m.index), mark);
+    last = m.index + m[0].length;
+  }
+  node.append(text.slice(last));
+  return node;
+}
 function addNote(li, key){
   const n = NOTES[key];
   if (!n) return;
   const box = el('details'), list = el('ul');
   box.append(el('summary', '看講解和練習'));
-  for (const p of n.points) list.append(el('li', p));
-  box.append(list);
+  for (const p of n.points) list.append(marked('li', p));
+  const key_ = el('div'); key_.className = 'key';
+  key_.append(el('b', '⭐ 重點'), list);
+  box.append(key_);
   if (n.details.length){
     box.append(el('h4', '詳細講解'));
-    for (const d of n.details) box.append(el('p', d));
+    for (const d of n.details) box.append(marked('p', d));
   }
   for (const [question, answer] of n.questions){
     const q = el('div'); q.className = 'q';
