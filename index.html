@@ -27,6 +27,8 @@ li{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#fff;borde
 li label{flex:1;display:flex;gap:10px;align-items:center}
 li input{width:20px;height:20px;accent-color:#146c55;flex:none}
 details{flex-basis:100%;font-size:15px}
+h4{margin:12px 0 4px;color:#146c55}
+details p{margin:6px 0;line-height:1.8}
 summary{cursor:pointer;color:#146c55;font-weight:700}
 details ul{list-style:disc;padding-left:20px}
 details ul li{display:list-item;border:0;padding:0;margin-top:4px}
@@ -51,7 +53,7 @@ details ul li{display:list-item;border:0;padding:0;margin-top:4px}
 </div>
 <p><small>單元是依一般課綱方向整理的大綱，各版本課本的順序和名稱會不同，以學校課本為準。勾選的進度只存在這支手機的瀏覽器裡。</small></p>
 </main>
-<script src="notes.js?v=2"></script>
+<script src="notes.js?v=3"></script>
 <script>
 // 格式：階段 → 科目 → 年級 → 單元（用 、 分隔）
 const DATA = {
@@ -104,7 +106,8 @@ const keysOf = subject => Object.entries(DATA[stage][subject]).flatMap(([g, t]) 
 const NOTES = {};
 let note;
 for (const line of (typeof NOTES_TEXT === 'string' ? NOTES_TEXT : '').split('\n')){
-  if (line.startsWith('## ')) note = NOTES[line.slice(3)] = {points:[], questions:[]};
+  if (line.startsWith('## ')) note = NOTES[line.slice(3)] ||= {points:[], details:[], questions:[]};
+  else if (line.startsWith('> ')) note.details.push(line.slice(2));
   else if (line.startsWith('- ')) note.points.push(line.slice(2));
   else if (line.startsWith('? ')) note.questions.push(line.slice(2).split(' = '));
 }
@@ -113,9 +116,13 @@ function addNote(li, key){
   const n = NOTES[key];
   if (!n) return;
   const box = el('details'), list = el('ul');
-  box.append(el('summary', '看重點和練習'));
+  box.append(el('summary', '看講解和練習'));
   for (const p of n.points) list.append(el('li', p));
   box.append(list);
+  if (n.details.length){
+    box.append(el('h4', '詳細講解'));
+    for (const d of n.details) box.append(el('p', d));
+  }
   for (const [question, answer] of n.questions){
     const q = el('div'); q.className = 'q';
     const a = el('details'); a.append(el('summary', '看答案'), el('div', answer));
