@@ -14,7 +14,7 @@ header a{color:#d3f3e8}
 header img{width:60px;height:60px;display:block;margin:10px auto 4px}
 h1{margin:0;font-size:26px}
 main{max-width:560px;margin:0 auto;padding:14px 16px 40px}
-#stages{display:none}
+#stages{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 button,.btn{font:inherit;border:0;border-radius:12px;cursor:pointer;background:#146c55;color:#fff;padding:11px}
 #stages button{flex:1;font-weight:700;padding:11px 4px}
 #stages button[aria-pressed="false"]{background:#dcece6;color:#4d6e63}
@@ -35,7 +35,7 @@ li a{font-size:13px;white-space:nowrap;color:#146c55}
 <a href="https://diggo92002.github.io/site-map/">← 回網站地圖</a>
 <img src="icon.svg" alt="">
 <h1>國小學習地圖</h1>
-<div>六年級，每一科分開</div>
+<div>一到六年級，每一科分開</div>
 </header>
 <main>
 <div id="stages"></div>
@@ -50,7 +50,38 @@ li a{font-size:13px;white-space:nowrap;color:#146c55}
 <script>
 // 格式：階段 → 科目 → 年級 → 單元（用 、 分隔）
 const DATA = {
-'國小六年級': {
+'一年級': {
+ '📖 國語': {'一年級':'注音符號、認識常用字、筆畫與筆順、聽故事與說話、短句閱讀'},
+ '➗ 數學': {'一年級':'100 以內的數、加法與減法、認識形狀、比長短、認識時鐘'},
+ '🌱 生活': {'一年級':'認識學校、我和家人、觀察動植物、季節與天氣、唱遊與美勞'}
+},
+'二年級': {
+ '📖 國語': {'二年級':'生字與詞語、造句、標點符號、查字典、短文閱讀'},
+ '➗ 數學': {'二年級':'1000 以內的數、二位數加減、九九乘法、長度（公分與公尺）、時間與月曆、認識分數'},
+ '🌱 生活': {'二年級':'社區生活、植物栽種、水與空氣的遊戲、安全與健康、藝術創作'}
+},
+'三年級': {
+ '📖 國語': {'三年級':'部首與字詞、修辭入門、段落大意、看圖作文、閱讀理解'},
+ '➗ 數學': {'三年級':'10000 以內的數、乘法與除法、分數、小數、周長與面積、重量與容量'},
+ '🔤 英語': {'三年級':'字母與自然發音、打招呼、數字與顏色、教室用語'},
+ '🔬 自然': {'三年級':'植物的身體、磁鐵的力量、空氣、溶解、天氣觀察'},
+ '🌏 社會': {'三年級':'我的家庭、學校生活、家鄉的地理、家鄉的生活'}
+},
+'四年級': {
+ '📖 國語': {'四年級':'成語、修辭、記敘文寫作、摘要、課外閱讀'},
+ '➗ 數學': {'四年級':'大數、多位數乘除、整數四則運算、角度、三角形與四邊形、小數加減、統計圖表'},
+ '🔤 英語': {'四年級':'家人與身分、時間與日期、喜好表達、簡單問答'},
+ '🔬 自然': {'四年級':'昆蟲、水的移動、光、電路、月亮的觀察'},
+ '🌏 社會': {'四年級':'家鄉的歷史、地名由來、節慶與民俗、家鄉的產業'}
+},
+'五年級': {
+ '📖 國語': {'五年級':'說明文、議論文入門、古典詩詞、讀書心得、寫作結構'},
+ '➗ 數學': {'五年級':'因數與倍數、異分母分數加減、分數乘法、小數乘除、面積公式、體積、百分率'},
+ '🔤 英語': {'五年級':'日常活動、地點與方位、天氣與服裝、現在進行式'},
+ '🔬 自然': {'五年級':'太陽與星空、植物的生長、熱的傳播、聲音與樂器、水溶液的酸鹼'},
+ '🌏 社會': {'五年級':'臺灣的地理環境、臺灣的早期歷史、清代臺灣、政府與人民'}
+},
+'六年級': {
  '📖 國語': {'六年級':'生字詞語、修辭、文章大意與段落、記敘文寫作、說明文閱讀、文言文初步'},
  '➗ 數學': {'六年級':'最大公因數與最小公倍數、分數除法、小數除法、比與比值、正比、圓周率與圓面積、等量公理、速率、縮圖與比例尺'},
  '🔤 英語': {'六年級':'常用單字、現在式與現在進行式、過去式初步、問路與購物會話、短文閱讀'},
@@ -63,7 +94,7 @@ let done = {};
 try { done = JSON.parse(localStorage.getItem('study-done')) || {}; } catch {}
 let stage = Object.keys(DATA)[0];
 
-const keysOf = subject => Object.entries(DATA[stage][subject]).flatMap(([g, t]) => t.split('、').map(u => `${stage}/${subject}/${g}/${u}`));
+const keysOf = subject => Object.entries(DATA[stage][subject]).flatMap(([g, t]) => t.split('、').map(u => `國小六年級/${subject}/${g}/${u}`));
 function show(){
   $('list').hidden = false; $('detail').hidden = true;
   for (const b of $('stages').children) b.setAttribute('aria-pressed', b.textContent === stage);
@@ -84,7 +115,7 @@ function openSubject(subject){
     const h = document.createElement('h3'); h.textContent = grade;
     const ul = document.createElement('ul');
     for (const unit of text.split('、')){
-      const key = `${stage}/${subject}/${grade}/${unit}`;
+      const key = `國小六年級/${subject}/${grade}/${unit}`;
       const li = document.createElement('li');
       li.innerHTML = `<label><input type="checkbox">${unit}</label><a target="_blank" rel="noopener">找影片 ↗</a>`;
       const box = li.querySelector('input'); box.checked = !!done[key];
@@ -92,7 +123,7 @@ function openSubject(subject){
         done[key] = box.checked;
         try { localStorage.setItem('study-done', JSON.stringify(done)); } catch {}
       };
-      const words = `${stage === '高中' ? grade.slice(0, 2) : stage === '國中' ? '國中' : '國小六年級'} ${subject.split(' ')[1]} ${unit}`;
+      const words = `國小${stage} ${subject.split(' ')[1]} ${unit}`;
       li.querySelector('a').href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(words);
       ul.append(li);
     }
