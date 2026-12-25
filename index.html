@@ -63,6 +63,7 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 </main>
 <script src="notes.js?v=6"></script>
 <script src="examples.js?v=2"></script>
+<script src="quiz.js?v=1"></script>
 <script>const LESSONS = [];</script>
 <script src="lessons-chinese.js?v=1"></script>
 <script src="lessons-math.js?v=2"></script>
@@ -208,15 +209,11 @@ function addNote(li, key){
     if (x.why) eg.append(marked('p', '💡 為什麼：' + x.why));
     box.append(eg);
   }
-  for (const [i, [question, answer]] of n.questions.entries()){
-    const q = el('div'); q.className = 'q';
-    const a = el('details'); a.append(el('summary', '看答案和原因'), el('div', answer));
-    if (n.reasons?.[i]) a.append(marked('div', '💡 為什麼：' + n.reasons[i]));
-    q.append(el('div', '練習：' + question), a); box.append(q);
-  }
+  Quiz.unit(box, '國小/' + key, n.questions, n.reasons);
   li.append(box);
 }
 function show(){
+  Quiz.refresh();
   $('list').hidden = false; $('detail').hidden = true;
   current = null;
   $('subjects').textContent = '';
@@ -265,6 +262,7 @@ $('grade').onchange = () => {
   current && DATA[stage][current] ? openSubject(current) : show();
 };
 $('back').onclick = show;
+Quiz.mount('國小');
 show();
 </script>
 </body>
