@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國小學習地圖</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"PingFang TC","Noto Sans TC",sans-serif;background:#f3f8f6;color:#17332b;line-height:1.6}
+header{background:#146c55;color:#fff;text-align:center;padding:18px 16px 20px}
+header a{color:#d3f3e8}
+header img{width:60px;height:60px;display:block;margin:10px auto 4px}
+h1{margin:0;font-size:26px}
+main{max-width:560px;margin:0 auto;padding:14px 16px 40px}
+#stages{display:none}
+button,.btn{font:inherit;border:0;border-radius:12px;cursor:pointer;background:#146c55;color:#fff;padding:11px}
+#stages button{flex:1;font-weight:700;padding:11px 4px}
+#stages button[aria-pressed="false"]{background:#dcece6;color:#4d6e63}
+#subjects{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+#subjects button{background:#fff;color:#17332b;border:1px solid #d5e6df;text-align:left;padding:14px}
+#subjects b{display:block;font-size:19px}
+small{color:#5f7f74;font-size:13px}
+h3{margin:18px 0 6px}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #d5e6df;border-radius:12px;padding:10px 12px;margin-top:8px}
+li label{flex:1;display:flex;gap:10px;align-items:center}
+li input{width:20px;height:20px;accent-color:#146c55;flex:none}
+li a{font-size:13px;white-space:nowrap;color:#146c55}
+</style>
+</head>
+<body>
+<header>
+<a href="https://diggo92002.github.io/site-map/">← 回網站地圖</a>
+<img src="icon.svg" alt="">
+<h1>國小學習地圖</h1>
+<div>六年級，每一科分開</div>
+</header>
+<main>
+<div id="stages"></div>
+<div id="list"><div id="subjects"></div></div>
+<div id="detail" hidden>
+<p><button id="back">← 回科目</button></p>
+<h2 id="name"></h2>
+<div id="units"></div>
+</div>
+<p><small>單元是依一般課綱方向整理的大綱，各版本課本的順序和名稱會不同，以學校課本為準。勾選的進度只存在這支手機的瀏覽器裡。</small></p>
+</main>
+<script>
+// 格式：階段 → 科目 → 年級 → 單元（用 、 分隔）
+const DATA = {
+'國小六年級': {
+ '📖 國語': {'六年級':'生字詞語、修辭、文章大意與段落、記敘文寫作、說明文閱讀、文言文初步'},
+ '➗ 數學': {'六年級':'最大公因數與最小公倍數、分數除法、小數除法、比與比值、正比、圓周率與圓面積、等量公理、速率、縮圖與比例尺'},
+ '🔤 英語': {'六年級':'常用單字、現在式與現在進行式、過去式初步、問路與購物會話、短文閱讀'},
+ '🔬 自然': {'六年級':'力與簡單機械、聲音、地表的變化、天氣與氣候、生物與環境、能源與環保'},
+ '🌏 社會': {'六年級':'臺灣與世界、各洲的自然與文化、經濟與貿易、科技與生活、全球議題'}
+}
+};
+const $ = id => document.getElementById(id);
+let done = {};
+try { done = JSON.parse(localStorage.getItem('study-done')) || {}; } catch {}
+let stage = Object.keys(DATA)[0];
+
+const keysOf = subject => Object.entries(DATA[stage][subject]).flatMap(([g, t]) => t.split('、').map(u => `${stage}/${subject}/${g}/${u}`));
+function show(){
+  $('list').hidden = false; $('detail').hidden = true;
+  for (const b of $('stages').children) b.setAttribute('aria-pressed', b.textContent === stage);
+  $('subjects').textContent = '';
+  for (const subject of Object.keys(DATA[stage])){
+    const keys = keysOf(subject);
+    const b = document.createElement('button');
+    b.innerHTML = `<b>${subject}</b><small>完成 ${keys.filter(k => done[k]).length}／${keys.length}</small>`;
+    b.onclick = () => openSubject(subject);
+    $('subjects').append(b);
+  }
+}
+function openSubject(subject){
+  $('list').hidden = true; $('detail').hidden = false;
+  $('name').textContent = `${stage}｜${subject}`;
+  $('units').textContent = '';
+  for (const [grade, text] of Object.entries(DATA[stage][subject])){
+    const h = document.createElement('h3'); h.textContent = grade;
+    const ul = document.createElement('ul');
+    for (const unit of text.split('、')){
+      const key = `${stage}/${subject}/${grade}/${unit}`;
+      const li = document.createElement('li');
+      li.innerHTML = `<label><input type="checkbox">${unit}</label><a target="_blank" rel="noopener">找影片 ↗</a>`;
+      const box = li.querySelector('input'); box.checked = !!done[key];
+      box.onchange = () => {
+        done[key] = box.checked;
+        try { localStorage.setItem('study-done', JSON.stringify(done)); } catch {}
+      };
+      const words = `${stage === '高中' ? grade.slice(0, 2) : stage === '國中' ? '國中' : '國小六年級'} ${subject.split(' ')[1]} ${unit}`;
+      li.querySelector('a').href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(words);
+      ul.append(li);
+    }
+    $('units').append(h, ul);
+  }
+  scrollTo(0, 0);
+}
+for (const s of Object.keys(DATA)){
+  const b = document.createElement('button'); b.textContent = s;
+  b.onclick = () => { stage = s; show(); };
+  $('stages').append(b);
+}
+$('back').onclick = show;
+show();
+</script>
+</body>
+</html>
