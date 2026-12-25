@@ -36,6 +36,10 @@ mark{background:linear-gradient(transparent 55%,#ffd84d 55%);color:inherit;font-
 summary{cursor:pointer;color:#146c55;font-weight:700}
 details ul{list-style:disc;padding-left:20px}
 details ul li{display:list-item;border:0;padding:0;margin-top:4px}
+.eg{background:#e8f1ff;border-left:5px solid #3b7ddd;border-radius:8px;padding:8px 12px;margin-top:10px}
+.eg>b{color:#1f4f99}
+details .eg ol{margin:4px 0;padding-left:22px}
+details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-top:6px}
 .q{background:#f3f8f6;border-radius:10px;padding:8px 10px;margin-top:8px}
 .q details summary{font-weight:400}
 </style>
@@ -58,6 +62,7 @@ details ul li{display:list-item;border:0;padding:0;margin-top:4px}
 <p><small>單元是依一般課綱方向整理的大綱，各版本課本的順序和名稱會不同，以學校課本為準。勾選的進度只存在這支手機的瀏覽器裡。</small></p>
 </main>
 <script src="notes.js?v=4"></script>
+<script src="examples.js?v=1"></script>
 <script>
 // 格式：階段 → 科目 → 年級 → 單元（用 、 分隔）
 const DATA = {
@@ -119,6 +124,17 @@ for (const line of (typeof NOTES_TEXT === 'string' ? NOTES_TEXT : '').split('\n'
     note.questions.push([t.slice(0, i), t.slice(i + 3)]);
   }
 }
+// examples.js：舉例、步驟、為什麼，接到同一個單元上
+let ex;
+for (const line of (typeof EXAMPLES_TEXT === 'string' ? EXAMPLES_TEXT : '').split('\n')){
+  const t = line.slice(2);
+  if (line.startsWith('## ')){ ex = NOTES[line.slice(3)]; if (ex) Object.assign(ex, {examples:[], reasons:[]}); }
+  else if (!ex) continue;
+  else if (line.startsWith('! ')) ex.examples.push({title:t, steps:[], why:''});
+  else if (line.startsWith('+ ')) ex.examples.at(-1).steps.push(t);
+  else if (line.startsWith('* ')) ex.examples.at(-1).why = t;
+  else if (line.startsWith('~ ')) ex.reasons.push(t);
+}
 const el = (tag, text) => { const e = document.createElement(tag); if (text) e.textContent = text; return e; };
 function marked(tag, text){
   const node = el(tag);
@@ -146,9 +162,17 @@ function addNote(li, key){
     box.append(el('h4', '詳細講解'));
     for (const d of n.details) box.append(marked('p', d));
   }
-  for (const [question, answer] of n.questions){
+  for (const x of n.examples || []){
+    const eg = el('div'), steps = el('ol'); eg.className = 'eg';
+    for (const s of x.steps) steps.append(marked('li', s));
+    eg.append(el('b', '✏️ 舉例：一步一步看'), marked('p', x.title), steps);
+    if (x.why) eg.append(marked('p', '💡 為什麼：' + x.why));
+    box.append(eg);
+  }
+  for (const [i, [question, answer]] of n.questions.entries()){
     const q = el('div'); q.className = 'q';
-    const a = el('details'); a.append(el('summary', '看答案'), el('div', answer));
+    const a = el('details'); a.append(el('summary', '看答案和原因'), el('div', answer));
+    if (n.reasons?.[i]) a.append(marked('div', '💡 為什麼：' + n.reasons[i]));
     q.append(el('div', '練習：' + question), a); box.append(q);
   }
   li.append(box);
