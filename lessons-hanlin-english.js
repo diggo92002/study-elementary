@@ -2,7 +2,7 @@
 // 音標、例句、重點和練習自行撰寫，不抄課文。單字格式：「= 英文｜KK 音標｜中文｜例句」
 LESSONS.push(`
 @三年級/英語/上/翰林
-## Starter Hello 與數字 1–10 | 翰林 Here We Go 1（三上）
+## Starter Hello 與數字 1–10 | 翰林 Here We Go 1（三上）・內容待課本對照
 = hello｜[həˋlo]｜哈囉、你好｜Hello! I'm Edison.
 = hi｜[haɪ]｜嗨｜Hi! I'm Mia.
 = one｜[wʌn]｜一｜I have one pen.
@@ -55,7 +55,7 @@ LESSONS.push(`
 ~ I 要大寫，名字第一個字母也要大寫。
 ? ten 是多少？ => 10 || 2 || 7 || 4
 ~ ten 是 10。
-## U1 What's Your Name? | 翰林 Here We Go 1（三上）
+## U1 What's Your Name? | 翰林 Here We Go 1（三上）・內容待課本對照
 = name｜[nem]｜名字｜What's your name?
 = my｜[maɪ]｜我的｜My name is Abu.
 = your｜[jʊr]｜你的｜What's your name?
@@ -110,14 +110,14 @@ LESSONS.push(`
 ~ I'm fine. 我很好。
 ? 哪一個名字寫法正確？ => Mia || mia || mIa || miA
 ~ 名字第一個字母大寫，其他小寫。
-## U2 How Old Are You? | 翰林 Here We Go 1（三上）
+## U2 How Old Are You? | 翰林 Here We Go 1（三上）・內容待課本對照
 = six｜[sɪks]｜六｜I'm six.
 = seven｜[ˋsɛvən]｜七｜I'm seven years old.
 = nine｜[naɪn]｜九｜I'm nine.
 = ten｜[tɛn]｜十｜I'm ten years old.
 = old｜[old]｜……歲的｜How old are you?
 = year｜[jɪr]｜年、歲｜I'm eight years old.
-= thank you｜[θæŋk]｜謝謝你｜Thank you!
+= thank you｜[ˋθæŋk ju]｜謝謝你｜Thank you!
 = welcome｜[ˋwɛlkəm]｜不客氣（You're welcome.）｜You're welcome.
 - 問年紀：How old are you? 回答：I'm ten. 或 I'm ten years old.
 - 說幾歲時，years old 要一起用；只說 I'm ten. 也可以。
@@ -163,9 +163,9 @@ LESSONS.push(`
 ~ lion 開頭是 l。
 ? 小寫 m 的大寫是？ => M || N || W || H
 ~ m 的大寫是 M。
-## U3 What's This? | 翰林 Here We Go 1（三上）
+## U3 What's This? | 翰林 Here We Go 1（三上）・內容待課本對照
 = book｜[bʊk]｜書｜It's a book.
-= pencil｜[ˋpɛnsḷ]｜鉛筆｜What's this? It's a pencil.
+= pencil｜[ˋpɛnsl]｜鉛筆｜What's this? It's a pencil.
 = pen｜[pɛn]｜原子筆｜It's a pen.
 = eraser｜[ɪˋresɚ]｜橡皮擦｜It's an eraser.
 = ruler｜[ˋrulɚ]｜尺｜What's that? It's a ruler.
@@ -215,7 +215,7 @@ LESSONS.push(`
 ~ Q 後面是 R。
 ? pencil 的第一個字母是？ => p || b || q || d
 ~ pencil 開頭是 p，念 [p]。
-## U4 What Color Is It? | 翰林 Here We Go 1（三上）
+## U4 What Color Is It? | 翰林 Here We Go 1（三上）・內容待課本對照
 = blue｜[blu]｜藍色｜It's blue.
 = green｜[grin]｜綠色｜It's green.
 = red｜[rɛd]｜紅色｜It's a red pen.
@@ -268,12 +268,12 @@ LESSONS.push(`
 ? 下午三點見到老師，要說？ => Good afternoon. || Good morning. || How old are you? || Thank you.
 ~ 下午說 Good afternoon.
 @三年級/英語/下/翰林
-## Starter 數字 11–15 與 -ad, -at | 翰林 Here We Go 2（三下）
+## Starter 數字 11–15 與 -ad, -at | 翰林 Here We Go 2（三下）・內容待課本對照
 = eleven｜[ɪˋlɛvən]｜十一｜I'm eleven.
 = twelve｜[twɛlv]｜十二｜I see twelve birds.
-= thirteen｜[ˋθɝˋtin]｜十三｜I have thirteen pens.
-= fourteen｜[ˋforˋtin]｜十四｜Count to fourteen.
-= fifteen｜[ˋfɪfˋtin]｜十五｜I have fifteen books.
+= thirteen｜[ˏθɝˋtin]｜十三｜I have thirteen pens.
+= fourteen｜[ˏforˋtin]｜十四｜Count to fourteen.
+= fifteen｜[ˏfɪfˋtin]｜十五｜I have fifteen books.
 = dad｜[dæd]｜爸爸｜He's my dad.
 = cat｜[kæt]｜貓｜It's a cat.
 = hat｜[hæt]｜帽子｜It's a red hat.
@@ -321,7 +321,7 @@ LESSONS.push(`
 ~ cat 的 a 是短音 [æ]。
 ? 數字順序 eleven, twelve, ___, fourteen => thirteen || fifteen || three || thirty
 ~ 12 後面是 13，thirteen。
-## U1 Is That a Dog? | 翰林 Here We Go 2（三下）
+## U1 Is That a Dog? | 翰林 Here We Go 2（三下）・內容待課本對照
 = small｜[smɔl]｜小的｜It's a small cat.
 = big｜[bɪg]｜大的｜It's a big dog.
 = dog｜[dɔg]｜狗｜Is that a dog?
@@ -375,7 +375,7 @@ LESSONS.push(`
 ~ bed 和 red 都是 -ed。
 ? It's a ___ cat. 哪個正確？ => small || smalls || a small || big a
 ~ It's a small cat. 大小的字直接放在 cat 前面。
-## U2 Can You Swim? | 翰林 Here We Go 2（三下）
+## U2 Can You Swim? | 翰林 Here We Go 2（三下）・內容待課本對照
 = dance｜[dæns]｜跳舞｜I can dance.
 = draw｜[drɔ]｜畫畫｜Can you draw?
 = jump｜[dʒʌmp]｜跳｜I can jump.
@@ -429,7 +429,7 @@ LESSONS.push(`
 ~ pig 和 big 都是 -ig。
 ? swim 的中文是？ => 游泳 || 唱歌 || 跳舞 || 畫畫
 ~ swim 是游泳。
-## U3 Who's She? | 翰林 Here We Go 2（三下）
+## U3 Who's She? | 翰林 Here We Go 2（三下）・內容待課本對照
 = grandfather｜[ˋgrændˏfɑðɚ]｜爺爺、外公｜He's my grandfather.
 = grandmother｜[ˋgrændˏmʌðɚ]｜奶奶、外婆｜She's my grandmother.
 = father｜[ˋfɑðɚ]｜爸爸｜Who's he? He's my father.
@@ -483,8 +483,8 @@ LESSONS.push(`
 ~ top 和 hop 都是 -op。
 ? 「奶奶」的英文是？ => grandmother || grandfather || mother || sister
 ~ 奶奶是 grandmother。
-## U4 Is He a Teacher? | 翰林 Here We Go 2（三下）
-= student｜[ˋstjudṇt]｜學生｜Are you a student?
+## U4 Is He a Teacher? | 翰林 Here We Go 2（三下）・內容待課本對照
+= student｜[ˋstjudnt]｜學生｜Are you a student?
 = teacher｜[ˋtitʃɚ]｜老師｜Is she a teacher?
 = doctor｜[ˋdɑktɚ]｜醫生｜He's a doctor.
 = nurse｜[nɝs]｜護理師｜Is she a nurse?
@@ -536,11 +536,11 @@ LESSONS.push(`
 ? cut 和哪個字的字尾一樣？ => hut || cub || cat || cot
 ~ cut 和 hut 都是 -ut。
 @四年級/英語/上/翰林
-## Starter 數字 16–20 與 b-, p- | 翰林 Here We Go 3（四上）
-= sixteen｜[ˋsɪksˋtin]｜十六｜I have sixteen pens.
+## Starter 數字 16–20 與 b-, p- | 翰林 Here We Go 3（四上）・內容待課本對照
+= sixteen｜[ˏsɪksˋtin]｜十六｜I have sixteen pens.
 = seventeen｜[ˏsɛvənˋtin]｜十七｜She's seventeen.
-= eighteen｜[ˋeˋtin]｜十八｜I see eighteen birds.
-= nineteen｜[ˋnaɪnˋtin]｜十九｜He's nineteen.
+= eighteen｜[ˏeˋtin]｜十八｜I see eighteen birds.
+= nineteen｜[ˏnaɪnˋtin]｜十九｜He's nineteen.
 = twenty｜[ˋtwɛntɪ]｜二十｜Count to twenty.
 = bag｜[bæg]｜袋子、書包｜It's a big bag.
 = pig｜[pɪg]｜豬｜It's a small pig.
@@ -587,7 +587,7 @@ LESSONS.push(`
 ~ [p] 會送氣。
 ? 16 和 60，哪個配對正確？ => 16 sixteen、60 sixty || 16 sixty、60 sixteen || 16 sixten、60 sixy || 16 six、60 sixth
 ~ -teen 是十幾，-ty 是幾十。
-## U1 How's the Weather? | 翰林 Here We Go 3（四上）
+## U1 How's the Weather? | 翰林 Here We Go 3（四上）・內容待課本對照
 = weather｜[ˋwɛðɚ]｜天氣｜How's the weather?
 = sunny｜[ˋsʌnɪ]｜晴朗的｜It's sunny.
 = rainy｜[ˋrenɪ]｜下雨的｜It's rainy today.
@@ -639,7 +639,7 @@ LESSONS.push(`
 ~ sunny 中間有兩個 n。
 ? hot 的相反是？ => cold || sunny || windy || rainy
 ~ 熱的相反是冷，cold。
-## U2 Are You Thirsty? | 翰林 Here We Go 3（四上）
+## U2 Are You Thirsty? | 翰林 Here We Go 3（四上）・內容待課本對照
 = thirsty｜[ˋθɝstɪ]｜口渴的｜Are you thirsty?
 = hungry｜[ˋhʌŋgrɪ]｜餓的｜I'm hungry.
 = tired｜[taɪrd]｜累的｜Is he tired?
@@ -691,9 +691,9 @@ LESSONS.push(`
 ~ c 換成 g，其他不變：gap。
 ? 「他很累。」是？ => He's tired. || He tired. || He's a tired. || He are tired.
 ~ 他用 He's，不加 a。
-## U3 What Are These? | 翰林 Here We Go 3（四上）
+## U3 What Are These? | 翰林 Here We Go 3（四上）・內容待課本對照
 = orange｜[ˋɔrɪndʒ]｜柳橙｜They're oranges.
-= apple｜[ˋæpḷ]｜蘋果｜Do you like apples?
+= apple｜[ˋæpl]｜蘋果｜Do you like apples?
 = banana｜[bəˋnænə]｜香蕉｜I like bananas.
 = grape｜[grep]｜葡萄｜They're grapes.
 = these｜[ðiz]｜這些｜What are these?
@@ -743,7 +743,7 @@ LESSONS.push(`
 ~ f 換成 v，其他不變：van。
 ? They're 是哪兩個字的縮寫？ => They are || They is || There are || They am
 ~ They're = They are。
-## U4 Do You Want Some Pizza? | 翰林 Here We Go 3（四上）
+## U4 Do You Want Some Pizza? | 翰林 Here We Go 3（四上）・內容待課本對照
 = pizza｜[ˋpitsə]｜披薩｜Do you want some pizza?
 = milk｜[mɪlk]｜牛奶｜I want some milk.
 = juice｜[dʒus]｜果汁｜We want some juice.
@@ -796,7 +796,7 @@ LESSONS.push(`
 ? 「我們想要」怎麼說？ => We want || We wants || Us want || We are want
 ~ we 後面用 want。
 @四年級/英語/下/翰林
-## Starter 數字 21–30 與 a_e | 翰林 Here We Go 4（四下）
+## Starter 數字 21–30 與 a_e | 翰林 Here We Go 4（四下）・內容待課本對照
 = twenty-one｜[ˋtwɛntɪˋwʌn]｜二十一｜I have twenty-one books.
 = twenty-five｜[ˋtwɛntɪˋfaɪv]｜二十五｜She's twenty-five.
 = thirty｜[ˋθɝtɪ]｜三十｜Count to thirty.
@@ -809,7 +809,7 @@ LESSONS.push(`
 - 30 是 thirty，字尾是 -ty。
 - 13 thirteen 和 30 thirty 別搞混：-teen 是十幾，-ty 是幾十。
 - 短母音 a 念 [æ]：cap、can、mad。
-- a_e：字尾有不發音的 e，前面的 a 念字母本身的音 [e]：cape、cake、name。
+- a_e：字尾有不發音的 e，前面的 a 常念字母本身的音 [e]：cape、cake、name。
 - 比較：cap [kæp] 鴨舌帽、cape [kep] 披風；mad 和 made。
 - 看到「a + 一個子音 + e」，先試著把 a 念成 [e]。
 ! 20 加 7 怎麼說？
@@ -848,7 +848,7 @@ LESSONS.push(`
 ~ a_e 的 a 念 [e]。
 ? 哪個字的 a 念 [æ]？ => hat || game || cake || name
 ~ hat 沒有字尾 e，a 念短音 [æ]。
-## U1 What Time Is It? | 翰林 Here We Go 4（四下）
+## U1 What Time Is It? | 翰林 Here We Go 4（四下）・內容待課本對照
 = time｜[taɪm]｜時間｜What time is it?
 = o'clock｜[əˋklɑk]｜……點鐘｜It's four o'clock.
 = clock｜[klɑk]｜時鐘｜Look at the clock.
@@ -898,7 +898,7 @@ LESSONS.push(`
 ~ 時間用 It's 開頭。
 ? 「現在幾點？」 => What time is it now? || What time is now it? || What is time it now? || Time what is it now?
 ~ What time is it 後面再加 now。
-## U2 What Are You Doing? | 翰林 Here We Go 4（四下）
+## U2 What Are You Doing? | 翰林 Here We Go 4（四下）・內容待課本對照
 = doing｜[ˋduɪŋ]｜正在做｜What are you doing?
 = swimming｜[ˋswɪmɪŋ]｜正在游泳｜He's swimming.
 = reading｜[ˋridɪŋ]｜正在閱讀｜I'm reading.
@@ -912,7 +912,7 @@ LESSONS.push(`
 - 大多數動作字直接加 ing：read → reading、sing → singing。
 - 字尾是 e 的，去掉 e 再加 ing：dance → dancing、write → writing。
 - swim 要多寫一個 m 再加 ing：swimming。
-- 短母音 i 念 [ɪ]：sit、big；i_e 念 [aɪ]：kite、bike、five。
+- 短母音 i 念 [ɪ]：sit、big；i_e 常念 [aɪ]：kite、bike、five。
 ! 看到妹妹在忙，問她「你在做什麼？」
 + 問「什麼」用 What。
 + 「你正在」用 are you。
@@ -950,10 +950,10 @@ LESSONS.push(`
 ~ 字尾加 e：kite。
 ? read 加 ing 是？ => reading || readding || readeing || readying
 ~ read 直接加 ing。
-## U3 Where Are You? | 翰林 Here We Go 4（四下）
+## U3 Where Are You? | 翰林 Here We Go 4（四下）・內容待課本對照
 = where｜[hwɛr]｜哪裡｜Where are you?
 = bedroom｜[ˋbɛdˏrum]｜臥室｜I'm in the bedroom.
-= living room｜[ˋlɪvɪŋ]｜客廳｜She's in the living room.
+= living room｜[ˋlɪvɪŋ ˏrum]｜客廳｜She's in the living room.
 = kitchen｜[ˋkɪtʃɪn]｜廚房｜Mom is in the kitchen.
 = bathroom｜[ˋbæθˏrum]｜浴室｜He's in the bathroom.
 = home｜[hom]｜家｜I'm at home.
@@ -965,7 +965,7 @@ LESSONS.push(`
 - bedroom = bed + room；bathroom = bath + room。
 - living room 是兩個字，意思是客廳。
 - 短母音 o 念 [ɑ]：hot、box、top。
-- o_e 念 [o]：home、nose、note。
+- o_e 常念 [o]：home、nose、note。
 ! 在家裡找不到弟弟，大聲問他在哪裡。
 + 問地方用 Where。
 + 主詞 you，用 are。
@@ -1002,7 +1002,7 @@ LESSONS.push(`
 ~ 字尾加 e：note。
 ? 「她在臥室。」 => She's in the bedroom. || She in the bedroom. || She's the bedroom. || He's in the bedroom.
 ~ 她用 She's，要有 in the。
-## U4 Where's My Hat? | 翰林 Here We Go 4（四下）
+## U4 Where's My Hat? | 翰林 Here We Go 4（四下）・內容待課本對照
 = hat｜[hæt]｜帽子｜Where's my hat?
 = box｜[bɑks]｜盒子｜It's in the box.
 = desk｜[dɛsk]｜書桌｜It's on the desk.
@@ -1017,7 +1017,7 @@ LESSONS.push(`
 - 位置的字後面接 the：on the desk、under the bed。
 - my pen 是「我的筆」，the pen 是「那支筆」。
 - 短母音 u 念 [ʌ]：cut、tub、bus。
-- u_e 念 [ju]：cute、cube、use。
+- u_e 常念 [ju]：cute、cube、use。
 ! 找不到帽子，問媽媽「我的帽子在哪裡？」
 + 問地方用 Where。
 + Where is 縮寫成 Where's。
@@ -1057,11 +1057,11 @@ LESSONS.push(`
 ? cub 加上 e，變成？ => cube || cubb || cup || cute
 ~ 字尾加 e：cube。
 @五年級/英語/上/翰林
-## Starter 數字 10–100 與 a_e, ai, ay | 翰林 Here We Go 5（五上）・書名待確認
+## Starter 數字 10–100 與 a_e, ai, ay | 翰林 Here We Go 5（五上）・書名待確認・內容待課本對照
 = ten｜[tɛn]｜十｜I have ten pencils.
 = twenty｜[ˋtwɛntɪ]｜二十｜There are twenty students.
 = fifty｜[ˋfɪftɪ]｜五十｜My uncle is fifty.
-= one hundred｜[ˋhʌndrəd]｜一百｜I have one hundred dollars.
+= one hundred｜[wʌn ˋhʌndrəd]｜一百｜I have one hundred dollars.
 = cake｜[kek]｜蛋糕｜I like cake.
 = rain｜[ren]｜雨｜I don't like rain.
 = May｜[me]｜五月｜My birthday is in May.
@@ -1071,9 +1071,9 @@ LESSONS.push(`
 - 一百是 one hundred，也可以說 a hundred。
 - 21 到 99 的兩個字中間加連字號：twenty-one、forty-five。
 - 十幾的 -teen 重音在後面，幾十的 -ty 重音在前面：fifteen [fɪfˋtin]、fifty [ˋfɪftɪ]。
-- a_e：a＋子音＋e，字尾的 e 不發音，a 念 [e]，例如 cake、lake。
-- ai 常在字的中間，念 [e]，例如 rain、email。
-- ay 常在字的最後，念 [e]，例如 May、today。
+- a_e：a＋子音＋e，字尾的 e 不發音，a 常念 [e]，例如 cake、lake。
+- ai 常在字的中間，常念 [e]，例如 rain、email。
+- ay 常在字的最後，常念 [e]，例如 May、today。
 ! 「我有四十五枝鉛筆。」怎麼說？
 + 45 是 forty-five，中間有連字號。
 + 「我有」是 I have。
@@ -1112,7 +1112,7 @@ LESSONS.push(`
 ~ 字尾的 [e] 音用 ay。
 ? 「雨」的英文是？ => rain || rane || rayn || rian
 ~ 字中間的 [e] 音常用 ai。
-## U1 What Day Is Today? | 翰林 Here We Go 5（五上）・書名待確認
+## U1 What Day Is Today? | 翰林 Here We Go 5（五上）・書名待確認・內容待課本對照
 = Sunday｜[ˋsʌnde]｜星期日｜I go to the park on Sunday.
 = Monday｜[ˋmʌnde]｜星期一｜Today is Monday.
 = Tuesday｜[ˋtjuzde]｜星期二｜Is it Tuesday today?
@@ -1120,7 +1120,7 @@ LESSONS.push(`
 = Thursday｜[ˋθɝzde]｜星期四｜I play basketball on Thursday.
 = Friday｜[ˋfraɪde]｜星期五｜Today is Friday.
 = Saturday｜[ˋsætɚde]｜星期六｜Is it Saturday today?
-= Good idea!｜[aɪˋdiə]｜好主意！｜Let's go to the zoo. Good idea!
+= Good idea!｜[gʊd aɪˋdiə]｜好主意！｜Let's go to the zoo. Good idea!
 - 問今天星期幾：What day is today? 回答：It's Monday. ／ Today is Monday.
 - 問是不是星期幾：Is it Monday today? 回答：Yes, it is. ／ No, it isn't. It's Tuesday.
 - 星期的第一個字母一定大寫，字尾都是 -day。
@@ -1128,7 +1128,7 @@ LESSONS.push(`
 - 同意別人的提議說 Good idea!；祝人玩得開心說 Have a good time.
 - Wednesday 的第一個 d 不發音，念 [ˋwɛnzde]。
 - Tuesday（星期二）開頭是 Tu，Thursday（星期四）開頭是 Th，不要搞混。
-- 發音 e_e、ee、ea 都念 [i]：Pete、these、bee、tree、tea、sea。
+- 發音 e_e、ee、ea 常念 [i]：Pete、these、bee、tree、tea、sea。
 ! 今天星期三，朋友問 What day is today? 怎麼回答？
 + 回答星期幾用 It's 開頭。
 + 星期三是 Wednesday。
@@ -1166,7 +1166,7 @@ LESSONS.push(`
 ~ e_e、ee、ea 都念 [i]。
 ? 「玩得愉快！」是？ => Have a good time! || Good idea! || Good morning! || Have a good idea!
 ~ Have a good time! 是祝人玩得開心。
-## U2 Do You Have PE Class on Monday? | 翰林 Here We Go 5（五上）・書名待確認
+## U2 Do You Have PE Class on Monday? | 翰林 Here We Go 5（五上）・書名待確認・內容待課本對照
 = art｜[ɑrt]｜美勞｜I have art class on Monday.
 = Chinese｜[tʃaɪˋniz]｜國語、中文｜Do you have Chinese class today?
 = English｜[ˋɪŋglɪʃ]｜英語｜I like English.
@@ -1174,7 +1174,7 @@ LESSONS.push(`
 = music｜[ˋmjuzɪk]｜音樂｜She has music class on Friday.
 = PE｜[ˋpiˋi]｜體育｜We have PE class on Wednesday.
 = science｜[ˋsaɪəns]｜自然｜Does he have science class on Thursday?
-= social studies｜[ˋsoʃəl]｜社會｜I have social studies on Monday.
+= social studies｜[ˋsoʃəl ˋstʌdɪz]｜社會｜I have social studies on Monday.
 - 問你有沒有某堂課：Do you have math class on Monday? 回答：Yes, I do. ／ No, I don't.
 - 問他或她：Does he / she have English class on Thursday? 回答：Yes, he / she does. ／ No, he / she doesn't.
 - 主詞是 he、she 時用 Does 問；問句裡的動詞還是原形 have，不能用 has。
@@ -1182,7 +1182,7 @@ LESSONS.push(`
 - Chinese、English 第一個字母大寫；PE 是縮寫，兩個字母都大寫。
 - 科目後面加 class 表示「……課」，例如 music class。
 - 星期幾前面用 on：on Monday。
-- 發音 i_e、ie、y 都念 [aɪ]：kite、nine、tie、pie、fly、sky。
+- 發音 i_e、ie、y 常念 [aɪ]：kite、nine、tie、pie、fly、sky。
 ! 「你星期二有自然課嗎？」怎麼說？
 + 主詞是 you，用 Do 開頭。
 + 「有自然課」是 have science class。
@@ -1221,14 +1221,14 @@ LESSONS.push(`
 ~ pie 的 ie 念 [aɪ]；pig、sit、big 的 i 念 [ɪ]。
 ? 「你星期五有音樂課嗎？」是？ => Do you have music class on Friday? || Does you have music class on Friday? || Do you has music class on Friday? || You have music class Friday?
 ~ you 用 Do，動詞用 have，星期前面加 on。
-## U3 Where Are You Going? | 翰林 Here We Go 5（五上）・書名待確認
+## U3 Where Are You Going? | 翰林 Here We Go 5（五上）・書名待確認・內容待課本對照
 = bank｜[bæŋk]｜銀行｜I'm going to the bank.
 = bookstore｜[ˋbʊkˏstor]｜書店｜Where's the bookstore?
 = hospital｜[ˋhɑspɪtl]｜醫院｜She is going to the hospital.
 = library｜[ˋlaɪˏbrɛrɪ]｜圖書館｜I'm going to the library.
 = museum｜[mjuˋziəm]｜博物館｜We're going to the museum.
 = park｜[pɑrk]｜公園｜Where's the park?
-= post office｜[post]｜郵局｜The post office is near my school.
+= post office｜[ˋpost ˏɔfɪs]｜郵局｜The post office is near my school.
 = supermarket｜[ˋsupɚˏmɑrkɪt]｜超市｜They're going to the supermarket.
 - 問要去哪裡：Where are you going? 回答：I'm going to the library.
 - going to 後面接地點，地點前面通常加 the：to the park。
@@ -1237,7 +1237,7 @@ LESSONS.push(`
 - 照相時大家說 Say cheese!（笑一個）。
 - 問路或請別人讓一下，先說 Excuse me.（不好意思）。
 - 有些地點是兩個字合成的：book＋store、super＋market；post office 則分開寫成兩個字。
-- 發音 o_e、oa、ow 都可以念 [o]：note、rose、boat、goat、low、row。
+- 發音 o_e、oa、ow 常念 [o]：note、rose、boat、goat、low、row。
 ! 「你要去哪裡？我要去超市。」怎麼說？
 + 問地方用 Where。
 + 「你要去」是 are you going。
@@ -1276,7 +1276,7 @@ LESSONS.push(`
 ~ boat 的 oa 念 [o]；hot、box、dog 的 o 不是 [o]。
 ? 哪個字的 ow 念 [o]？ => low || cow || how || now
 ~ low 的 ow 念 [o]；cow、how、now 的 ow 念 [aʊ]。
-## U4 How Many Koalas Are There? | 翰林 Here We Go 5（五上）・書名待確認
+## U4 How Many Koalas Are There? | 翰林 Here We Go 5（五上）・書名待確認・內容待課本對照
 = elephant｜[ˋɛləfənt]｜大象｜How many elephants are there?
 = horse｜[hɔrs]｜馬｜Does she like horses?
 = lion｜[ˋlaɪən]｜獅子｜There are two lions.
@@ -1332,7 +1332,7 @@ LESSONS.push(`
 ? juice 的 ui 念什麼音？ => [u] || [ʌ] || [ɪ] || [aɪ]
 ~ juice 念 [dʒus]，ui 念 [u]。
 @五年級/英語/下/翰林
-## Starter 數字 100–1000 與 ng, nk | 翰林 Here We Go 6（五下）・書名待確認
+## Starter 數字 100–1000 與 ng, nk | 翰林 Here We Go 6（五下）・書名待確認・內容待課本對照
 = hundred｜[ˋhʌndrəd]｜百｜There are two hundred students.
 = thousand｜[ˋθaʊzənd]｜千｜One thousand is a big number.
 = king｜[kɪŋ]｜國王｜The king is tall.
@@ -1387,7 +1387,7 @@ LESSONS.push(`
 ~ bank 和 thank 字尾都是 -ank [æŋk]。
 ? 公園裡可以坐著盪來盪去的是？ => swing || ring || bank || wink
 ~ swing 是鞦韆。
-## U1 What's Wrong? | 翰林 Here We Go 6（五下）・書名待確認
+## U1 What's Wrong? | 翰林 Here We Go 6（五下）・書名待確認・內容待課本對照
 = eye｜[aɪ]｜眼睛｜My eyes hurt.
 = ear｜[ɪr]｜耳朵｜His ears hurt.
 = nose｜[noz]｜鼻子｜My nose hurts.
@@ -1442,11 +1442,11 @@ LESSONS.push(`
 ~ 鯨魚是 whale，開頭是 wh。
 ? dolphin 的 ph 念什麼音？ => [f] || [p] || [h] || [b]
 ~ ph 合起來念 [f]。
-## U2 Do You Have a Headache? | 翰林 Here We Go 6（五下）・書名待確認
+## U2 Do You Have a Headache? | 翰林 Here We Go 6（五下）・書名待確認・內容待課本對照
 = cold｜[kold]｜感冒｜I have a cold.
 = fever｜[ˋfivɚ]｜發燒｜Do you have a fever?
-= runny nose｜[ˋrʌnɪ]｜流鼻水｜I have a runny nose.
-= sore throat｜[θrot]｜喉嚨痛｜She has a sore throat.
+= runny nose｜[ˋrʌnɪ ˋnoz]｜流鼻水｜I have a runny nose.
+= sore throat｜[sor ˋθrot]｜喉嚨痛｜She has a sore throat.
 = headache｜[ˋhɛdˏek]｜頭痛｜Does he have a headache?
 = toothache｜[ˋtuθˏek]｜牙痛｜I have a toothache.
 = stomachache｜[ˋstʌməkˏek]｜肚子痛｜He has a stomachache.
@@ -1496,7 +1496,7 @@ LESSONS.push(`
 ~ those 的 th 念 [ð]；其他三個念 [θ]。
 ? teeth 的 th 念什麼音？ => [θ] || [ð] || [t] || [s]
 ~ teeth 的 th 是無聲的 [θ]。
-## U3 What Would You Like for Dinner? | 翰林 Here We Go 6（五下）・書名待確認
+## U3 What Would You Like for Dinner? | 翰林 Here We Go 6（五下）・書名待確認・內容待課本對照
 = breakfast｜[ˋbrɛkfəst]｜早餐｜What would you like for breakfast?
 = lunch｜[lʌntʃ]｜午餐｜I'd like some noodles for lunch.
 = dinner｜[ˋdɪnɚ]｜晚餐｜What would you like for dinner?
@@ -1511,7 +1511,7 @@ LESSONS.push(`
 - 三餐前面用 for：for breakfast、for lunch、for dinner。
 - some 是「一些」，可以接 bread、soup、salad、chicken，也可以接複數 noodles。
 - 聽懂別人說的話時說 I see.（我懂了）；聽到可惜的事說 Too bad!（真可惜）。
-- ch 念 [tʃ]：chicken、church、lunch。
+- ch 常念 [tʃ]：chicken、church、lunch。
 - sh 念 [ʃ]：shop、short、fish。
 ! 「你晚餐想吃什麼？我想要一些雞肉。」怎麼說？
 + 問想要什麼：What would you like?
@@ -1551,12 +1551,12 @@ LESSONS.push(`
 ~ shop 的 sh 念 [ʃ]；其他三個的 ch 念 [tʃ]。
 ? chicken 的 ch 念什麼音？ => [tʃ] || [ʃ] || [k] || [s]
 ~ chicken 的 ch 念 [tʃ]。
-## U4 Whose Backpack Is That? | 翰林 Here We Go 6（五下）・書名待確認
+## U4 Whose Backpack Is That? | 翰林 Here We Go 6（五下）・書名待確認・內容待課本對照
 = backpack｜[ˋbækˏpæk]｜背包｜Whose backpack is this?
 = cap｜[kæp]｜帽子（有帽簷）｜It's my cap.
 = lunchbox｜[ˋlʌntʃˏbɑks]｜便當盒｜Whose lunchbox is that?
 = umbrella｜[ʌmˋbrɛlə]｜雨傘｜It's Amy's umbrella.
-= water bottle｜[ˋbɑtl]｜水壺｜Whose water bottle is this?
+= water bottle｜[ˋwɔtɚ ˏbɑtl]｜水壺｜Whose water bottle is this?
 = workbook｜[ˋwɝkˏbʊk]｜習作｜It's Ken's workbook.
 = glasses｜[ˋglæsɪz]｜眼鏡｜Whose glasses are these?
 = shoes｜[ʃuz]｜鞋子｜They're Tom's shoes.

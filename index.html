@@ -234,7 +234,7 @@ function englishTable(words){
     row.append(top, eg); ul.append(row);
   }
   wrap.append(el('h4', `單字（${words.length} 個）`));
-  if (words.some(([w]) => w.includes(' '))) wrap.append(el('small', '片語的音標只標關鍵字。'));
+  if (words.some(([w, kk]) => w.trim().includes(' ') && !(kk || '').trim().includes(' '))) wrap.append(el('small', '片語的音標只標關鍵字。'));
   wrap.append(ul);
   return wrap;
 }
