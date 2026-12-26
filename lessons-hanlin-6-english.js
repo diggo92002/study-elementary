@@ -168,7 +168,7 @@ LESSONS.push(`
 ~ they 用 go，不加 es。
 ## U3 What Do You Do on Weekends? | 翰林 Here We Go 7（六上）
 = go jogging｜[ˋdʒɑgɪŋ]｜去慢跑｜I go jogging on weekends.
-= play sports｜[sports]｜做運動｜They play sports after school.
+= play sports｜[spɔrts]｜做運動｜They play sports after school.
 = ride a bike｜[raɪd]｜騎腳踏車｜She rides a bike on weekends.
 = listen to music｜[ˋmjuzɪk]｜聽音樂｜He listens to music.
 = study English｜[ˋstʌdɪ]｜讀英文｜She studies English.
