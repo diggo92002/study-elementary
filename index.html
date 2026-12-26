@@ -42,6 +42,18 @@ details .eg ol{margin:4px 0;padding-left:22px}
 details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-top:6px}
 .q{background:#f3f8f6;border-radius:10px;padding:8px 10px;margin-top:8px}
 .q details summary{font-weight:400}
+.ed{display:flex;gap:8px;margin:10px 0}
+.ed button{flex:1;background:#fff;color:#146c55;border:2px solid #146c55}
+.ed button[aria-pressed=true]{background:#146c55;color:#fff}
+.words{width:100%;border-collapse:collapse;margin-top:6px;font-size:15px}
+.words th{text-align:left;color:#5f7f74;font-size:13px}
+.words th,.words td{border-bottom:1px solid #d5e6df;padding:7px 4px;vertical-align:top}
+.words td:first-child{font-size:24px;line-height:1.2;white-space:nowrap}
+.words td:nth-child(2){white-space:nowrap}
+.words small{display:block}
+.eng>div{border-bottom:1px solid #d5e6df;padding:8px 0}
+.eng b{font-size:1.2em}.eng span{color:#146c55;font-weight:700}
+.eng .say{margin-left:8px;min-width:44px;min-height:36px;padding:4px 8px;background:#e8f1ff}
 </style>
 </head>
 <body>
@@ -59,11 +71,12 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 <h2 id="name"></h2>
 <div id="units"></div>
 </div>
-<p><small>單元是依康軒公開的課程計畫分課（內容自行撰寫）。數學、自然、社會、生活另依主題相近標上翰林單元（學校公開的 114 學年度課程計畫）；翰林的內容和順序可能不同，國語、英語沒有標。以學校課本和老師公告為準。勾選的進度只存在這支手機的瀏覽器裡。</small></p>
+<p><small>單元是依康軒公開的課程計畫分課（內容自行撰寫）。數學、自然、社會、生活另依主題相近標上翰林單元（學校公開的 114 學年度課程計畫）；翰林的內容和順序可能不同。六年級國語、英語另有翰林版（英語是 Here We Go），國語課名和生字取自教育部教育百科；其他年級國語、英語沒有標翰林。以學校課本和老師公告為準。勾選的進度只存在這支手機的瀏覽器裡。</small></p>
 </main>
 <script src="notes.js?v=6"></script>
 <script src="examples.js?v=2"></script>
 <script src="quiz.js?v=1"></script>
+<script src="book.js?v=1"></script>
 <script>const LESSONS = [];</script>
 <script src="lessons-chinese.js?v=2"></script>
 <script src="lessons-math.js?v=3"></script>
@@ -71,6 +84,8 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 <script src="lessons-science.js?v=3"></script>
 <script src="lessons-social.js?v=3"></script>
 <script src="lessons-english.js?v=2"></script>
+<script src="lessons-hanlin-6.js?v=1"></script>
+<script src="lessons-hanlin-6-english.js?v=1"></script>
 <script>
 // 格式：階段 → 科目 → 年級 → 單元（用 、 分隔）
 const DATA = {
@@ -117,8 +132,10 @@ const $ = id => document.getElementById(id);
 let done = {}, current = null;
 try { done = JSON.parse(localStorage.getItem('study-done')) || {}; } catch {}
 let stage = Object.keys(DATA)[0];
+let edition = '翰林';
+try { edition = localStorage.getItem('study-elementary-edition') || edition; } catch {}
 
-const keysOf = subject => Object.entries(DATA[stage][subject]).flatMap(([g, t]) => groupsOf(g, subject, t).flatMap(([, units]) => units.map(u => `國小六年級/${subject}/${g}/${u.unit}`)));
+const keysOf = subject => Object.entries(DATA[stage][subject]).flatMap(([g, t]) => groupsOf(g, subject, t).flatMap(([, units]) => units.map(u => `國小六年級/${subject}/${g}/${u.id}`)));
 // 把 notes.js 的文字整理成 {年級/科目/單元: {points, questions}}
 const NOTES = {};
 let note;
@@ -144,7 +161,7 @@ for (const line of (typeof EXAMPLES_TEXT === 'string' ? EXAMPLES_TEXT : '').spli
   else if (line.startsWith('~ ')) ex.reasons.push(t);
 }
 // lessons-*.js：照課本分課的單元。格式：
-// 「@年級/科目/學期」「## 單元 | 版本與課次」，「- 重點」「! 例子」「+ 步驟」「* 為什麼」
+// 「@年級/科目/學期」，翰林版寫成「@年級/科目/學期/翰林」「## 單元 | 版本與課次」，「- 重點」「! 例子」「+ 步驟」「* 為什麼」
 // 「? 題目 => 答案」，下一行「~ 原因」
 const BOOK = {};
 {
@@ -152,15 +169,18 @@ const BOOK = {};
   for (const line of LESSONS.join('\n').split('\n')){
     const t = line.slice(2);
     if (line.startsWith('@')){
-      const [grade, subject, term] = line.slice(1).trim().split('/');
-      list = ((BOOK[`${grade}/${subject}`] ||= {})[term] ||= []);
+      const [grade, subject, term, ed = '康軒'] = line.slice(1).trim().split('/');
+      list = (((BOOK[`${grade}/${subject}`] ||= {})[ed] ||= {})[term] ||= []);
+      list.ed = ed;
       list.path = `${grade}/${subject}`;
     }
     else if (line.startsWith('## ')){
       const [unit, ver] = line.slice(3).split(' | ');
-      list.push({unit, ver});
-      n = NOTES[`${list.path}/${unit}`] = {points:[], details:[], questions:[], examples:[], reasons:[]};
+      const id = list.ed === '康軒' ? unit : `${list.ed}/${unit}`; // 兩個版本有同名的課，要分開記
+      list.push({unit, ver, id});
+      n = NOTES[`${list.path}/${id}`] = {words:[], points:[], details:[], questions:[], examples:[], reasons:[]};
     }
+    else if (line.startsWith('= ')) n.words.push(t.split('｜'));
     else if (line.startsWith('- ')) n.points.push(t);
     else if (line.startsWith('! ')) n.examples.push({title:t, steps:[], why:''});
     else if (line.startsWith('+ ')) n.examples.at(-1).steps.push(t);
@@ -171,9 +191,9 @@ const BOOK = {};
 }
 // 一個年級一科的單元清單：有分課資料就分上下學期，沒有就用大綱
 const groupsOf = (grade, subject, text) => {
-  const b = BOOK[`${grade}/${subject.split(' ')[1]}`];
+  const all = BOOK[`${grade}/${subject.split(' ')[1]}`], b = all && (all[edition] || all['康軒']);
   return b ? ['上','下'].filter(t => b[t]).map(t => [`${grade}${t}學期`, b[t]])
-           : [[grade, text.split('、').map(unit => ({unit}))]];
+           : [[grade, text.split('、').map(unit => ({unit, id: unit}))]];
 };
 const el = (tag, text) => { const e = document.createElement(tag); if (text) e.textContent = text; return e; };
 function marked(tag, text){
@@ -189,27 +209,65 @@ function marked(tag, text){
   node.append(text.slice(last));
   return node;
 }
-function addNote(li, key){
-  const n = NOTES[key];
-  if (!n) return;
-  const box = el('details'), list = el('ul');
-  box.append(el('summary', '看講解和練習'));
-  for (const p of n.points) list.append(marked('li', p));
-  const key_ = el('div'); key_.className = 'key';
-  key_.append(el('b', '⭐ 重點'), list);
-  box.append(key_);
-  if (n.details.length){
-    box.append(el('h4', '詳細講解'));
-    for (const d of n.details) box.append(marked('p', d));
+const say = text => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = .85; speechSynthesis.speak(u); };
+function speaker(text, label){
+  const b = el('button', '🔊'); b.type = 'button'; b.className = 'say'; b.setAttribute('aria-label', '唸 ' + label);
+  b.onclick = () => say(text); return b;
+}
+// 英語單字：英文｜KK 音標｜中文｜例句，點喇叭用手機內建語音唸
+function englishTable(words){
+  const wrap = el('div'), ul = el('div'), voice = 'speechSynthesis' in window; ul.className = 'eng';
+  for (const [word, kk, mean, example] of words){
+    const row = el('div'), top = el('div'), eg = el('div', example);
+    top.append(el('b', word), ' ', el('small', kk), ' ', el('span', mean));
+    if (voice){ top.append(speaker(word, word)); eg.append(speaker(example, '例句')); }
+    row.append(top, eg); ul.append(row);
   }
-  for (const x of n.examples || []){
+  wrap.append(el('h4', `單字（${words.length} 個）`), ul);
+  return wrap;
+}
+function wordTable(words){
+  if (/^[A-Za-z]/.test(words[0][0])) return englishTable(words);
+  const wrap = el('div'), table = el('table'), head = el('tr'); table.className = 'words';
+  for (const t of ['生字', '注音', '語詞和意思']) head.append(el('th', t));
+  table.append(head);
+  for (const [char, sound, radical, word, mean, other] of words){
+    const tr = el('tr'), s = el('td', sound), w = el('td', word || '—');
+    s.append(el('small', radical + '部'));
+    if (mean) w.append(el('small', mean));
+    if (other) w.append(el('small', '也念 ' + other));
+    tr.append(el('td', char), s, w); table.append(tr);
+  }
+  wrap.append(el('h4', `生字詞（${words.length} 個）`), table);
+  return wrap;
+}
+// 一個單元拆成幾個部分；清單和書頁模式共用
+function noteParts(key){
+  const n = NOTES[key], parts = [];
+  if (!n) return parts;
+  if (n.words?.length) parts.push([/^[A-Za-z]/.test(n.words[0][0]) ? '單字' : '生字詞', () => wordTable(n.words)]);
+  if (n.points.length || n.details.length) parts.push(['重點', () => {
+    const wrap = el('div'), box = el('div'), list = el('ul'); box.className = 'key';
+    for (const p of n.points) list.append(marked('li', p));
+    box.append(el('b', '⭐ 重點'), list); wrap.append(box);
+    if (n.details.length) wrap.append(el('h4', '詳細講解'), ...n.details.map(d => marked('p', d)));
+    return wrap;
+  }]);
+  (n.examples || []).forEach((x, i) => parts.push([n.examples.length > 1 ? `例題 ${i + 1}` : '例題', () => {
     const eg = el('div'), steps = el('ol'); eg.className = 'eg';
     for (const s of x.steps) steps.append(marked('li', s));
     eg.append(el('b', '✏️ 舉例：一步一步看'), marked('p', x.title), steps);
     if (x.why) eg.append(marked('p', '💡 為什麼：' + x.why));
-    box.append(eg);
-  }
-  Quiz.unit(box, '國小/' + key, n.questions, n.reasons);
+    return eg;
+  }]));
+  if (n.questions.length) parts.push(['練習', () => { const box = el('div'); Quiz.unit(box, '國小/' + key, n.questions, n.reasons); return box; }]);
+  return parts;
+}
+function addNote(li, key){
+  const parts = noteParts(key);
+  if (!parts.length) return;
+  const box = el('details');
+  box.append(el('summary', '看講解和練習'), ...parts.map(([, make]) => make()));
   li.append(box);
 }
 function show(){
@@ -230,12 +288,26 @@ function openSubject(subject){
   $('list').hidden = true; $('detail').hidden = false;
   $('name').textContent = `${stage}｜${subject}`;
   $('units').textContent = '';
+  const eds = Object.keys(BOOK[`${stage}/${subject.split(' ')[1]}`] || {});
+  if (eds.length > 1){
+    const bar = el('div'); bar.className = 'ed';
+    for (const ed of eds.sort((a, b) => (b === '翰林') - (a === '翰林'))){
+      const b = el('button', ed + '版'); b.type = 'button'; b.setAttribute('aria-pressed', ed === edition);
+      b.onclick = () => { edition = ed; try { localStorage.setItem('study-elementary-edition', ed); } catch {} openSubject(subject); };
+      bar.append(b);
+    }
+    $('units').append(bar);
+  }
+  const name = subject.split(' ')[1], read = el('button', '📖 書頁模式'); read.type = 'button'; read.style.width = '100%';
+  read.onclick = () => Book.open(`國小/${stage}/${name}/${edition}`, Object.entries(DATA[stage][subject]).flatMap(([grade, text]) =>
+    groupsOf(grade, subject, text).flatMap(([term, units]) => units.map(u => ({...u, term, key: `${grade}/${name}/${u.id}`, parts: noteParts(`${grade}/${name}/${u.id}`)})))));
+  $('units').append(read);
   for (const [grade, text] of Object.entries(DATA[stage][subject])){
     for (const [title, units] of groupsOf(grade, subject, text)){
       const h = document.createElement('h3'); h.textContent = title;
       const ul = document.createElement('ul');
-      for (const {unit, ver} of units){
-        const key = `國小六年級/${subject}/${grade}/${unit}`;
+      for (const {unit, ver, id} of units){
+        const key = `國小六年級/${subject}/${grade}/${id}`;
         const li = document.createElement('li');
         li.innerHTML = `<label><input type="checkbox"><span>${unit}${ver ? `<br><small>${ver}</small>` : ''}</span></label>`;
         const box = li.querySelector('input'); box.checked = !!done[key];
@@ -243,7 +315,7 @@ function openSubject(subject){
           done[key] = box.checked;
           try { localStorage.setItem('study-done', JSON.stringify(done)); } catch {}
         };
-        addNote(li, `${grade}/${subject.split(' ')[1]}/${unit}`);
+        addNote(li, `${grade}/${subject.split(' ')[1]}/${id}`);
         ul.append(li);
       }
       $('units').append(h, ul);
