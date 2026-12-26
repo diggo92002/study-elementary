@@ -71,7 +71,7 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 <h2 id="name"></h2>
 <div id="units"></div>
 </div>
-<p><small>單元是依康軒公開的課程計畫分課（內容自行撰寫）。數學、自然、社會、生活另依主題相近標上翰林單元（學校公開的 114 學年度課程計畫）；翰林的內容和順序可能不同。六年級國語、英語另有翰林版（英語是 Here We Go），國語課名和生字取自教育部教育百科；其他年級國語、英語沒有標翰林。以學校課本和老師公告為準。勾選的進度只存在這支手機的瀏覽器裡。</small></p>
+<p><small>單元是依康軒公開的課程計畫分課（內容自行撰寫）。數學、自然、社會、生活另依主題相近標上翰林單元（學校公開的 114 學年度課程計畫）；翰林的內容和順序可能不同。六年級國語、英語、數學、自然、社會另有翰林版（英語是 Here We Go），國語課名和生字取自教育部教育百科；其他年級國語、英語沒有標翰林。以學校課本和老師公告為準。勾選的進度只存在這支手機的瀏覽器裡。</small></p>
 </main>
 <script src="notes.js?v=6"></script>
 <script src="examples.js?v=2"></script>
@@ -86,6 +86,9 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 <script src="lessons-english.js?v=2"></script>
 <script src="lessons-hanlin-6.js?v=1"></script>
 <script src="lessons-hanlin-6-english.js?v=1"></script>
+<script src="lessons-hanlin-6-math.js?v=1"></script>
+<script src="lessons-hanlin-6-science.js?v=1"></script>
+<script src="lessons-hanlin-6-social.js?v=1"></script>
 <script>
 // 格式：階段 → 科目 → 年級 → 單元（用 、 分隔）
 const DATA = {
@@ -166,6 +169,7 @@ for (const line of (typeof EXAMPLES_TEXT === 'string' ? EXAMPLES_TEXT : '').spli
 const BOOK = {};
 {
   let list, n;
+  const used = new Set();
   for (const line of LESSONS.join('\n').split('\n')){
     const t = line.slice(2);
     if (line.startsWith('@')){
@@ -173,10 +177,14 @@ const BOOK = {};
       list = (((BOOK[`${grade}/${subject}`] ||= {})[ed] ||= {})[term] ||= []);
       list.ed = ed;
       list.path = `${grade}/${subject}`;
+      list.term = term;
     }
     else if (line.startsWith('## ')){
       const [unit, ver] = line.slice(3).split(' | ');
-      const id = list.ed === '康軒' ? unit : `${list.ed}/${unit}`; // 兩個版本有同名的課，要分開記
+      let id = list.ed === '康軒' ? unit : `${list.ed}/${unit}`; // 兩個版本有同名的課，要分開記
+      // 同一科上下學期有同名單元（例如三年級數學兩個「除法」），後面那個加上學期，才不會互相蓋掉
+      if (used.has(`${list.path}/${id}`)) id = `${list.term}/${id}`;
+      used.add(`${list.path}/${id}`);
       list.push({unit, ver, id});
       n = NOTES[`${list.path}/${id}`] = {words:[], points:[], details:[], questions:[], examples:[], reasons:[]};
     }
