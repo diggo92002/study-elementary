@@ -785,7 +785,7 @@ LESSONS.push(`
 ~ 果汁是 juice。
 ? We want ___ bread. => some || a some || an || is
 ~ 一些麵包：some bread。
-? 「你要一些水嗎？」 => Do you want some water? || Do you want a some water? || Are you want some water? || You do want some water?
+? 「你要一些水嗎？」 => Do you want some water? || Do you want a some water? || Are you want some water? || Do you wants some water?
 ~ 用 Do you want 開頭，接 some water。
 ? want 的中文是？ => 想要 || 喜歡 || 會 || 是
 ~ want 是想要。
@@ -1219,7 +1219,7 @@ LESSONS.push(`
 ~ sky 的 y 念 [aɪ]；happy 的 y 念 [ɪ]，yes、yellow 的 y 是子音。
 ? 哪個字的母音和 kite 一樣念 [aɪ]？ => pie || pig || sit || big
 ~ pie 的 ie 念 [aɪ]；pig、sit、big 的 i 念 [ɪ]。
-? 「你星期五有音樂課嗎？」是？ => Do you have music class on Friday? || Does you have music class on Friday? || Do you has music class on Friday? || You have music class Friday?
+? 「你星期五有音樂課嗎？」是？ => Do you have music class on Friday? || Does you have music class on Friday? || Do you has music class on Friday? || You has music class on Friday?
 ~ you 用 Do，動詞用 have，星期前面加 on。
 ## U3 Where Are You Going? | 翰林 Here We Go 5（五上）・書名待確認・內容待課本對照
 = bank｜[bæŋk]｜銀行｜I'm going to the bank.
@@ -1258,7 +1258,7 @@ LESSONS.push(`
 * be 動詞要跟著主詞換。
 ? Where ___ you going? => are || is || am || do
 ~ you 用 are。
-? I'm going ___ the library. => to || at || on || in
+? I'm going ___ the library. => to || of || on || from
 ~ 去某地用 going to。
 ? 「醫院」的英文是？ => hospital || hotel || library || museum
 ~ hotel 是旅館，hospital 才是醫院。
