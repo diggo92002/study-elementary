@@ -75,11 +75,12 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 </main>
 <script src="notes.js?v=6"></script>
 <script src="examples.js?v=2"></script>
-<script src="quiz.js?v=1"></script>
+<script src="quiz.js?v=6"></script>
+<script src="tools.js?v=1"></script>
 <script src="book.js?v=1"></script>
 <script>const LESSONS = [];</script>
 <script src="lessons-chinese.js?v=2"></script>
-<script src="lessons-math.js?v=3"></script>
+<script src="lessons-math.js?v=4"></script>
 <script src="lessons-life.js?v=3"></script>
 <script src="lessons-science.js?v=3"></script>
 <script src="lessons-social.js?v=3"></script>
@@ -283,7 +284,7 @@ function addNote(li, key){
   li.append(box);
 }
 function show(){
-  Quiz.refresh();
+  Quiz.refresh(); Tools.refresh();
   $('list').hidden = false; $('detail').hidden = true;
   current = null;
   $('subjects').textContent = '';
@@ -314,9 +315,13 @@ function openSubject(subject){
   read.onclick = () => Book.open(`國小/${stage}/${name}/${edition}`, Object.entries(DATA[stage][subject]).flatMap(([grade, text]) =>
     groupsOf(grade, subject, text).flatMap(([term, units]) => units.map(u => ({...u, term, key: `${grade}/${name}/${u.id}`, parts: noteParts(`${grade}/${name}/${u.id}`)})))));
   $('units').append(read);
+  const mineUnits = ALL_UNITS().filter(u => u.stage === stage && u.subject === subject && (u.ed === edition || !eds.includes(edition)));
+  $('units').append(Tools.examButton(mineUnits, '🎯 先考再讀：做 10 題，找出要先讀的單元', '🎯 先考再讀', 10));
   for (const [grade, text] of Object.entries(DATA[stage][subject])){
     for (const [title, units] of groupsOf(grade, subject, text)){
       const h = document.createElement('h3'); h.textContent = title;
+      const termUnits = mineUnits.filter(u => `${u.stage}${u.term}學期` === title);
+      const exam = termUnits.length ? Tools.examButton(termUnits, `📝 ${title}模擬考（20 題）`, `📝 ${title}模擬考`, 20) : '';
       const ul = document.createElement('ul');
       for (const {unit, ver, id} of units){
         const key = `國小六年級/${subject}/${grade}/${id}`;
@@ -327,10 +332,12 @@ function openSubject(subject){
           done[key] = box.checked;
           try { localStorage.setItem('study-done', JSON.stringify(done)); } catch {}
         };
-        addNote(li, `${grade}/${subject.split(' ')[1]}/${id}`);
+        li.dataset.key = `${grade}/${subject.split(' ')[1]}/${id}`;
+        if (Quiz.mastered('國小/' + li.dataset.key)) li.querySelector('span').prepend('🏅 ');
+        addNote(li, li.dataset.key);
         ul.append(li);
       }
-      $('units').append(h, ul);
+      $('units').append(h, exam, ul);
     }
   }
   scrollTo(0, 0);
@@ -346,7 +353,15 @@ $('grade').onchange = () => {
   current && DATA[stage][current] ? openSubject(current) : show();
 };
 $('back').onclick = show;
+// 全部分課單元，給搜尋、每天 10 分鐘、模擬考用
+let allUnits;
+const ALL_UNITS = () => allUnits ||= Object.entries(DATA).flatMap(([g, subjects]) => Object.keys(subjects).flatMap(subject =>
+  Object.entries(BOOK[`${g}/${subject.split(' ')[1]}`] || {}).flatMap(([ed, terms]) => Object.entries(terms).flatMap(([term, list]) =>
+    list.map(u => ({unit: u.unit, key: `${list.path}/${u.id}`, stage: g, subject, term, ed}))))));
 Quiz.mount('國小');
+Tools.mount({prefix: '國小', units: ALL_UNITS, stage: () => stage, go: u => {
+  stage = u.stage; edition = u.ed; $('grade').value = stage; openSubject(u.subject); Tools.reveal(u.key);
+}});
 show();
 </script>
 </body>
