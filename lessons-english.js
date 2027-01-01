@@ -416,73 +416,220 @@ LESSONS.push(`
 ~ hers。
 @六年級/英語/上
 ## U1 Whale Watching | 康軒 Wonder World 7（六上）
-- 國家：Taiwan、Japan、Korea、the USA、Canada。
-- Where are you from? I'm from Taiwan.
-- 國籍：Taiwanese、Japanese、American。
-- 國名字首大寫。
-! 認識新朋友。
-+ Where are you from?
-+ I'm from Canada.
-+ Nice to meet you.
-+ Nice to meet you, too.
-* from 表示來自。
-? 「日本」 => Japan || China || Korea || Canada
-~ 國名。
-? I'm from the USA. 國籍 => American || America || English || USAn
-~ 詞形。
-? Where is she from? 台灣 => She's from Taiwan. || She's Taiwan. || She comes to Taiwan go. || She's in from the Taiwanese.
-~ 句型。
+= Australia｜[ɔˋstreljə]｜澳洲｜She is from Australia.
+= Canada｜[ˋkænədə]｜加拿大｜He's from Canada.
+= France｜[fræns]｜法國｜Are you from France?
+= India｜[ˋɪndɪə]｜印度｜Is she from India?
+= Japan｜[dʒəˋpæn]｜日本｜I'm from Japan.
+= Taiwan｜[ˋtaɪˋwɑn]｜臺灣（課本寫 the ROC (Taiwan)）｜We are from Taiwan.
+= the UK｜[ðə ˋjuˋke]｜英國｜He's not from the UK.
+= the USA｜[ðə ˋjuˋɛsˋe]｜美國｜Is he from the USA?
+- 問對方來自哪裡：Where are you from? 回答：I'm from Japan.
+- 說自己不是來自某國：I'm not from the UK.
+- 問別人：Is he from the USA? 回答：Yes, he is. ／ No, he's not. He's from the UK.
+- be 動詞：I 用 am；he、she 用 is；you、we、they 用 are。
+- from 是「來自」，be 動詞和 from 都不能漏掉。
+- 國名的第一個字母要大寫；the UK、the USA 前面要加 the。
+- 發音：er、ir、ur 都念 [ɝ]，例如 clerk、girl、skirt、nurse、purse。
+- 短文常考：Where is Kevin from? He's from Taiwan. 先找人名，再找 from 後面的國名。
+! 「她來自法國嗎？不是，她來自加拿大。」怎麼說？
++ 問句把 is 放到最前面：Is she from France?
++ 否定回答：No, she's not.
++ 補充正確的國家：She's from Canada.
++ 合起來：Is she from France? No, she's not. She's from Canada.
+* 有 be 動詞的問句，只要把 be 動詞移到主詞前面。
+! 看到 Where are they from? 要怎麼回答？假設他們來自印度。
++ Where 問地方，不能用 Yes 或 No 回答。
++ they 要搭配 are。
++ They are from India. 也可以縮寫成 They're from India.
+* 先看疑問詞是什麼，再決定怎麼回答。
+! 看到生字 bird，怎麼念？
++ 找出字母組合 ir。
++ ir 念 [ɝ]，嘴巴微微張開，舌頭往後捲。
++ 前後加上 b 和 d：[bɝd]。
+* er、ir、ur 寫法不同，但發音相同，認得組合就能念新單字。
+? Where are you from? 哪一個回答正確？ => I'm from Taiwan. || Yes, I am. || I'm Taiwan. || I from Taiwan.
+~ 要有 be 動詞 am，也要有 from。
+? Is he from the USA? 他來自英國，要怎麼回答？ => No, he's not. He's from the UK. || Yes, he is. He's from the UK. || No, she's not. She's from the UK. || No, he's not. He's from the USA.
+~ 不是美國用 No，再說出正確的國家。
+? ___ she from India? => Is || Are || Am || Do
+~ she 搭配 is。
+? 「澳洲」的英文是哪一個？ => Australia || India || Canada || France
+~ India 是印度，Canada 是加拿大，France 是法國。
+? 哪一句的大小寫和 the 都正確？ => He's from the UK. || He's from uk. || He's from The uk. || he's from UK.
+~ 句首和 UK 要大寫，UK 前面加 the。
+? I'm ___ from Japan. I'm from Taiwan.（不是） => not || no || don't || isn't
+~ I'm not 是「我不是」。
+? 哪一組字母的發音和 girl 的 ir 相同？ => nurse 的 ur || car 的 ar || corn 的 or || boy 的 oy
+~ ir 和 ur 都念 [ɝ]。
+? Where is Kevin from? => He's from Canada. || She's from Canada. || They're from Canada. || Yes, he is.
+~ Kevin 是一個人，問句用 is；這裡用 He's 回答。
+? 國旗上有一片紅色楓葉的是哪個國家？ => Canada || Japan || France || India
+~ 加拿大國旗中間是楓葉。
+? We ___ from Taiwan. => are || is || am || be
+~ we 搭配 are。
 ## U2 Having a Cold | 康軒 Wonder World 7（六上）
-- 病症：headache、fever、cough、runny nose、sore throat。
-- What's wrong? I have a cold.
-- You should rest.
-- should 後用原形。
-! 看醫生。
-+ What's wrong?
-+ I have a fever.
-+ You should drink water.
-+ You shouldn't stay up late.
-* should 是建議。
-? 「咳嗽」 => cough || fever || sneeze || cold
-~ 病症。
-? You ___ see a doctor.（應該） => should || can't || shouldn't || are
-~ 建議。
-? I have a headache. => 我頭痛 || 我肚子痛 || 我牙痛 || 我喉嚨痛
-~ 詞義。
+= cold｜[kold]｜感冒｜I have a cold.
+= cough｜[kɔf]｜咳嗽｜He has a cough.
+= fever｜[ˋfivɚ]｜發燒｜Does she have a fever?
+= headache｜[ˋhɛd͵ek]｜頭痛｜I have a headache.
+= stomachache｜[ˋstʌmək͵ek]｜肚子痛｜She has a stomachache.
+= toothache｜[ˋtuθ͵ek]｜牙痛｜Do you have a toothache?
+= runny nose｜[ˋrʌnɪ noz]｜流鼻水｜I have a runny nose.
+= sore throat｜[sor θrot]｜喉嚨痛｜He has a sore throat.
+- 問哪裡不舒服：What's wrong? 也可以說 What's the matter? 回答：I have a headache.
+- 病症前面要加 a：a cold、a fever、a sore throat。
+- I、you、we、they 用 have；he、she 用 has。
+- 問別人：Does he have a fever? 回答：Yes, he does. ／ No, he doesn't. He has a cold.
+- 有 does 的問句，後面的動詞用原形 have，不用 has。
+- ache 是「痛」：head＋ache、stomach＋ache、tooth＋ache，ache 念 [ek]。
+- 生病時可以做的事：stay at home（待在家）、get some rest（休息）、drink water（喝水）。
+- 發音：ar 念 [ɑr]，例如 farm、party；or 念 [ɔr]，例如 corn、horse、pork。
+! 「她怎麼了？她喉嚨痛。」怎麼說？
++ 問句：What's wrong?
++ 主詞是 she，動詞用 has。
++ 喉嚨痛是 a sore throat。
++ 回答：She has a sore throat.
+* she 是第三人稱單數，have 要變成 has。
+! 「他有發燒嗎？沒有，他咳嗽。」怎麼說？
++ 問句用 Does 開頭：Does he have a fever?
++ Does 已經表示第三人稱，所以後面用 have。
++ 回答：No, he doesn't.
++ 補充：He has a cough.
+* 一個問句只變化一次：變了 Does，就不用再把 have 變 has。
+! 讀短文：Ben has a fever. He stays at home and drinks water. 回答 What does Ben do?
++ 問題問 Ben 做了什麼。
++ 找動詞：stays at home、drinks water。
++ 回答：He stays at home and drinks water.
+* 先看問題問什麼，再回短文找關鍵字。
+? What's wrong? 哪一個回答最適合？ => I have a stomachache. || I'm from Japan. || It's seven o'clock. || Yes, please.
+~ What's wrong? 是問哪裡不舒服。
+? She ___ a runny nose. => has || have || having || is
+~ she 搭配 has。
+? Does he ___ a cold? => have || has || having || had
+~ 前面有 Does，後面用原形 have。
+? 「牙痛」的英文是哪一個？ => toothache || headache || stomachache || sore throat
+~ tooth 是牙齒，ache 是痛。
+? Does Amy have a cough? 她沒有咳嗽，要怎麼回答？ => No, she doesn't. || No, she isn't. || No, she don't. || Yes, she does.
+~ 用 Does 問，就用 doesn't 回答。
+? 「我發燒了。」怎麼說？ => I have a fever. || I has a fever. || I am a fever. || I have fever a.
+~ I 搭配 have，病症前面加 a。
+? 感冒時，哪一個做法比較適合？ => get some rest || stay up late || eat a lot of ice || play in the rain
+~ get some rest 是好好休息；stay up late 是熬夜。
+? 哪一個字的 ar 或 or 發音和 farm 相同？ => party || corn || horse || pork
+~ farm 和 party 的 ar 都念 [ɑr]，其他是 or。
+? Aiko has a sore throat and a headache. 這句話的意思是什麼？ => Aiko 喉嚨痛又頭痛。 || Aiko 咳嗽又流鼻水。 || Aiko 發燒又肚子痛。 || Aiko 牙痛又頭痛。
+~ sore throat 是喉嚨痛，headache 是頭痛。
+? cough 的字尾 gh 念什麼音？ => [f] || [g] || [h] || 不發音
+~ cough 念 [kɔf]。
 ## U3 From Farm to Table | 康軒 Wonder World 7（六上）
-- 食物：vegetables、eggs、meat、fish、tomatoes。
-- There is some milk. There are some eggs.
-- How many 用可數，How much 用不可數。
-- 食材從農場來。
-! 問冰箱。
-+ Are there any eggs?
-+ Yes, there are.
-+ How many eggs?
-+ Six.
-* some 用肯定、any 用問句否定。
-? How ___ apples? => many || much || old || long
-~ 可數。
-? How ___ water? => much || many || old || tall
-~ 不可數。
-? There ___ some milk. => is || are || am || be
-~ 不可數用單數。
+= pizza｜[ˋpitsə]｜披薩｜I'd like some pizza.
+= rice｜[raɪs]｜米飯｜Would you like some rice?
+= soup｜[sup]｜湯｜I'd like some soup, please.
+= steak｜[stek]｜牛排｜She would like some steak.
+= dumplings｜[ˋdʌmplɪŋz]｜水餃｜We'd like some dumplings.
+= noodles｜[ˋnudḷz]｜麵｜Would you like some noodles?
+= sandwiches｜[ˋsændwɪtʃɪz]｜三明治｜I'd like some sandwiches.
+= French fries｜[frɛntʃ fraɪz]｜薯條｜I'd like some French fries.
+- 有禮貌地問想吃什麼：What would you like to eat? 回答：I'd like some pizza, please.
+- I'd like 是 I would like 的縮寫，意思是「我想要」，比 I want 更有禮貌。
+- 請對方吃東西：Would you like some soup? 要：Yes, please. 不要：No, thank you.
+- 不可數名詞不加 s：rice、soup；披薩、牛排當作食物說「一些」時，也用 some pizza、some steak。
+- 可數名詞表示多個要加 s 或 es：dumplings、noodles、sandwiches、French fries。
+- some 後面可以接可數名詞的複數，也可以接不可數名詞。
+- would like 後面接動作時，要加 to：I'd like to eat some noodles.
+- 發音：oi 和 oy 都念 [ɔɪ]，例如 coin、noise、soil、boy、joy、toy。
+! 在餐廳點餐：「你想吃什麼？我想要一些水餃，謝謝。」
++ 問句：What would you like to eat?
++ 用 I'd like some 開頭。
++ 水餃用複數 dumplings。
++ 最後加 please：I'd like some dumplings, please.
+* 點餐時用 would like 加 please，聽起來比較有禮貌。
+! 朋友說 Would you like some rice? 你不想吃，要怎麼回答？
++ 這是在請你吃東西。
++ 不想要時說 No, thank you.
++ 想要時說 Yes, please.
+* 這種問句通常用 please 和 thank you 回答，不說 Yes, I do.
+! 讀短文：做瑪格麗特披薩要番茄、起司和羅勒，它們各是什麼顏色？
++ tomatoes 是番茄，紅色 red。
++ cheese 是起司，這種披薩用的是白色 white。
++ basil 是羅勒，綠色 green。
++ 三個顏色和義大利國旗一樣：green, white, and red。
+* 短文有生字時，可以用圖片和前後文來猜意思。
+? What would you like to eat? 哪一個回答正確？ => I'd like some noodles, please. || I'm noodles. || Yes, I do. || I get up at six.
+~ What 問想吃什麼，要說出食物。
+? I'd like 是哪兩個部分的縮寫？ => I would like || I do like || I am like || I had like
+~ 表示「我想要」。
+? Would you like some soup? 想要的時候怎麼回答？ => Yes, please. || No, thank you. || I'm from Taiwan. || I have soup throat.
+~ No, thank you. 是不要。
+? 「三明治」的複數是哪一個？ => sandwiches || sandwichs || sandwich || sandwichies
+~ 字尾是 ch，要加 es。
+? 下面哪一個是不可數名詞？ => rice || dumpling || sandwich || noodle
+~ rice 不加 s，可以說 some rice。
+? I'd like ___ French fries, please. => some || a || an || one
+~ French fries 是複數，不能用 a 或 an。
+? I'd like to ___ some steak. => eat || eats || eating || ate
+~ to 後面接原形動詞。
+? 哪一個字的發音和 boy 的 oy 相同？ => coin 的 oi || cow 的 ow || corn 的 or || house 的 ou
+~ oi 和 oy 都念 [ɔɪ]。
+? 哪一句最有禮貌？ => I'd like some pizza, please. || I want pizza! || Give me pizza! || Pizza now!
+~ would like 加 please 比較客氣。
+? 「牛排」的英文是哪一個？ => steak || soup || snake || stake
+~ steak 念 [stek]，ea 在這裡念 [e]。
 ## U4 A Call in the Morning | 康軒 Wonder World 7（六上）
-- 作息：get up、brush my teeth、have breakfast、go to bed。
-- What time do you get up?
-- 頻率：always、usually、sometimes、never。
-- 第三人稱動詞加 s。
-! 說早晨作息。
-+ I usually get up at six thirty.
-+ I brush my teeth.
-+ I have breakfast.
-+ I go to school at seven.
-* 頻率副詞放在一般動詞前。
-? 「起床」 => get up || go to bed || sit up || wake down
-~ 片語。
-? He ___ up at seven. (get/gets) => gets || get || getting || to get
-~ 單三。
-? never 意思 => 從不 || 總是 || 常常 || 有時
-~ 頻率。
+= get up｜[gɛt ʌp]｜起床｜I get up at six thirty.
+= have breakfast｜[hæv ˋbrɛkfəst]｜吃早餐｜She has breakfast at seven.
+= go to school｜[go tu skul]｜上學｜He goes to school at seven thirty.
+= have lunch｜[hæv lʌntʃ]｜吃午餐｜We have lunch at twelve.
+= go home｜[go hom]｜回家｜I go home at four.
+= do my homework｜[du maɪ ˋhom͵wɝk]｜做我的功課｜I do my homework at five.
+= have dinner｜[hæv ˋdɪnɚ]｜吃晚餐｜They have dinner at six thirty.
+= go to bed｜[go tu bɛd]｜上床睡覺｜I go to bed at nine thirty.
+- 問作息時間：What time do you get up? 回答：I get up at six thirty.
+- 問別人：What time does she get up? 回答：She gets up at six.
+- 在幾點用 at：at seven、at seven thirty。
+- 第三人稱單數（he、she、一個人名）的動詞要變化：get→gets，go→goes，do→does，have→has。
+- 有 does 的問句，後面用原形：What time does he go to bed?
+- 是不是在某個時間做：Does Joe go to school at seven fifty? No, he doesn't.
+- 說時間：先說小時，再說分鐘。6:30 是 six thirty，7:50 是 seven fifty。
+- 發音：ou 和 ow 可以念 [aʊ]，例如 house、mouse、shout、cow、clown、owl。
+! 「Amy 幾點上床睡覺？她九點半上床睡覺。」怎麼說？
++ Amy 是一個人，問句用 does。
++ What time does Amy go to bed?
++ 回答時 go 要變成 goes。
++ She goes to bed at nine thirty.
+* 問句有 does，所以 go 用原形；回答沒有 does，動詞自己要變化。
+! Kevin 晚上 11:30 睡，早上 6:30 起床，他睡幾個小時？用英文回答。
++ 從 11:30 到 12:00 是半小時。
++ 從 12:00 到 6:30 是 6 個半小時。
++ 合起來 7 小時。
++ He has seven hours of sleep.
+* Kevin 是第三人稱單數，所以用 has。
+! 把 I do my homework at five. 改成主詞 he。
++ he 是第三人稱單數，do 變成 does。
++ my 也要改成 his。
++ He does his homework at five.
+* 換主詞時，動詞和「誰的」都要一起檢查。
+? What time do you get up? 哪一個回答正確？ => I get up at six thirty. || Yes, I do. || I'd like some rice. || I get up in six thirty.
+~ What time 要回答時間，幾點前面用 at。
+? She ___ to school at seven thirty. => goes || go || going || does go to
+~ she 是第三人稱單數，go 加 es。
+? What time does he ___ dinner? => have || has || having || had
+~ 前面有 does，用原形 have。
+? 「做我的功課」怎麼說？ => do my homework || have my homework || go my homework || get my homework
+~ 做功課的動詞用 do。
+? 7:50 怎麼說？ => seven fifty || seven fifteen || fifty seven || five seventy
+~ 15 是 fifteen，50 是 fifty。
+? I go to bed ___ nine. => at || on || in || to
+~ 在幾點用 at。
+? Does Joe go to school at eight? 他七點半上學，要怎麼回答？ => No, he doesn't. He goes to school at seven thirty. || Yes, he does. He goes to school at seven thirty. || No, he isn't. He go to school at seven thirty. || No, he doesn't. He go to school at seven thirty.
+~ 回答用 doesn't，後面的句子動詞要用 goes。
+? 哪一個字的發音和 house 的 ou 相同？ => cow 的 ow || coin 的 oi || toy 的 oy || nurse 的 ur
+~ ou 和 ow 在這裡都念 [aʊ]。
+? 一天的作息，哪一個順序最合理？ => get up → have breakfast → go to school || go to bed → get up → have dinner || have dinner → get up → go to school || go to school → have breakfast → get up
+~ 起床、吃早餐、上學。
+? He ___ breakfast at seven. => has || have || haves || having
+~ 第三人稱單數，have 要變成 has。
 @六年級/英語/下
 ## U1 The Farewell | 康軒 Wonder World 8（六下）
 - 過去時間：yesterday、last week、last night。

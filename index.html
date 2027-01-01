@@ -71,25 +71,26 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 <h2 id="name"></h2>
 <div id="units"></div>
 </div>
-<p><small>單元是依康軒公開的課程計畫分課（內容自行撰寫）。數學、自然、社會、生活另依主題相近標上翰林單元（學校公開的 114 學年度課程計畫）；翰林的內容和順序可能不同。六年級國語、英語、數學、自然、社會，以及一到五年級國語、三到五年級英語，另有翰林版（英語是 Here We Go），國語課名和生字取自教育部教育百科。以學校課本和老師公告為準。勾選的進度只存在這支手機的瀏覽器裡。</small></p>
+<p><small>單元是依康軒公開的課程計畫分課（內容自行撰寫）。數學、自然、社會、生活另依主題相近標上翰林單元（學校公開的 114 學年度課程計畫）；翰林的內容和順序可能不同。六年級國語、英語、數學、自然、社會，以及一到五年級國語、三到五年級英語，另有翰林版（英語是 Here We Go），國語課名和生字取自教育部教育百科。六年級國語另有南一版（目前只有上學期）；六年級預設顯示國語南一、其他科康軒，可以自己切換。以學校課本和老師公告為準。勾選的進度只存在這支手機的瀏覽器裡。</small></p>
 </main>
 <script src="notes.js?v=6"></script>
 <script src="examples.js?v=2"></script>
 <script src="quiz.js?v=6"></script>
-<script src="tools.js?v=1"></script>
+<script src="tools.js?v=2"></script>
 <script src="book.js?v=1"></script>
 <script>const LESSONS = [];</script>
 <script src="lessons-chinese.js?v=2"></script>
-<script src="lessons-math.js?v=5"></script>
+<script src="lessons-math.js?v=6"></script>
 <script src="lessons-life.js?v=5"></script>
-<script src="lessons-science.js?v=5"></script>
-<script src="lessons-social.js?v=5"></script>
-<script src="lessons-english.js?v=2"></script>
+<script src="lessons-science.js?v=6"></script>
+<script src="lessons-social.js?v=6"></script>
+<script src="lessons-english.js?v=3"></script>
 <script src="lessons-hanlin-6.js?v=1"></script>
 <script src="lessons-hanlin-6-english.js?v=1"></script>
 <script src="lessons-hanlin-6-math.js?v=1"></script>
 <script src="lessons-hanlin-6-science.js?v=1"></script>
 <script src="lessons-hanlin-6-social.js?v=1"></script>
+<script src="lessons-nani-6.js?v=1"></script>
 <script src="lessons-hanlin-chinese.js?v=1"></script>
 <script src="lessons-hanlin-english.js?v=1"></script>
 <script>
@@ -140,6 +141,15 @@ try { done = JSON.parse(localStorage.getItem('study-done')) || {}; } catch {}
 let stage = Object.keys(DATA)[0];
 let edition = '翰林';
 try { edition = localStorage.getItem('study-elementary-edition') || edition; } catch {}
+// 六年級照學校用的版本，各科分開記；其他年級共用上面的 edition
+const SCHOOL = {'六年級/國語':'南一', '六年級/英語':'康軒', '六年級/數學':'康軒', '六年級/自然':'康軒', '六年級/社會':'康軒'};
+let picks = {};
+try { picks = JSON.parse(localStorage.getItem('study-elementary-editions')) || {}; } catch {}
+const edOf = path => picks[path] || SCHOOL[path] || edition;
+function setEd(path, ed){
+  if (SCHOOL[path]) picks[path] = ed; else edition = ed;
+  try { localStorage.setItem(...(SCHOOL[path] ? ['study-elementary-editions', JSON.stringify(picks)] : ['study-elementary-edition', ed])); } catch {}
+}
 
 const keysOf = subject => Object.entries(DATA[stage][subject]).flatMap(([g, t]) => groupsOf(g, subject, t).flatMap(([, units]) => units.map(u => `國小六年級/${subject}/${g}/${u.id}`)));
 // 把 notes.js 的文字整理成 {年級/科目/單元: {points, questions}}
@@ -167,7 +177,7 @@ for (const line of (typeof EXAMPLES_TEXT === 'string' ? EXAMPLES_TEXT : '').spli
   else if (line.startsWith('~ ')) ex.reasons.push(t);
 }
 // lessons-*.js：照課本分課的單元。格式：
-// 「@年級/科目/學期」，翰林版寫成「@年級/科目/學期/翰林」「## 單元 | 版本與課次」，「- 重點」「! 例子」「+ 步驟」「* 為什麼」
+// 「@年級/科目/學期」，其他版本寫成「@年級/科目/學期/翰林」「…/南一」「## 單元 | 版本與課次」，「- 重點」「! 例子」「+ 步驟」「* 為什麼」
 // 「? 題目 => 答案」，下一行「~ 原因」
 const BOOK = {};
 {
@@ -202,7 +212,7 @@ const BOOK = {};
 }
 // 一個年級一科的單元清單：有分課資料就分上下學期，沒有就用大綱
 const groupsOf = (grade, subject, text) => {
-  const all = BOOK[`${grade}/${subject.split(' ')[1]}`], b = all && (all[edition] || all['康軒']);
+  const path = `${grade}/${subject.split(' ')[1]}`, all = BOOK[path], b = all && (all[edOf(path)] || all['康軒']);
   return b ? ['上','下'].filter(t => b[t]).map(t => [`${grade}${t}學期`, b[t]])
            : [[grade, text.split('、').map(unit => ({unit, id: unit}))]];
 };
@@ -301,21 +311,24 @@ function openSubject(subject){
   $('list').hidden = true; $('detail').hidden = false;
   $('name').textContent = `${stage}｜${subject}`;
   $('units').textContent = '';
-  const eds = Object.keys(BOOK[`${stage}/${subject.split(' ')[1]}`] || {});
+  const path = `${stage}/${subject.split(' ')[1]}`, ed0 = edOf(path), first = SCHOOL[path] || '翰林';
+  const eds = Object.keys(BOOK[path] || {});
   if (eds.length > 1){
     const bar = el('div'); bar.className = 'ed';
-    for (const ed of eds.sort((a, b) => (b === '翰林') - (a === '翰林'))){
-      const b = el('button', ed + '版'); b.type = 'button'; b.setAttribute('aria-pressed', ed === edition);
-      b.onclick = () => { edition = ed; try { localStorage.setItem('study-elementary-edition', ed); } catch {} openSubject(subject); };
+    for (const ed of eds.sort((a, b) => (b === first) - (a === first))){
+      const b = el('button', ed + '版'); b.type = 'button'; b.setAttribute('aria-pressed', ed === ed0);
+      b.onclick = () => { setEd(path, ed); openSubject(subject); };
       bar.append(b);
     }
     $('units').append(bar);
+    const miss = ['上','下'].filter(t => eds.includes(ed0) && !BOOK[path][ed0][t]);
+    if (miss.length) $('units').append(el('p', `${ed0}版的${miss.join('、')}學期還沒有建立，要先看可以切換別的版本。`));
   }
   const name = subject.split(' ')[1], read = el('button', '📖 書頁模式'); read.type = 'button'; read.style.width = '100%';
-  read.onclick = () => Book.open(`國小/${stage}/${name}/${edition}`, Object.entries(DATA[stage][subject]).flatMap(([grade, text]) =>
+  read.onclick = () => Book.open(`國小/${stage}/${name}/${ed0}`, Object.entries(DATA[stage][subject]).flatMap(([grade, text]) =>
     groupsOf(grade, subject, text).flatMap(([term, units]) => units.map(u => ({...u, term, key: `${grade}/${name}/${u.id}`, parts: noteParts(`${grade}/${name}/${u.id}`)})))));
   $('units').append(read);
-  const mineUnits = ALL_UNITS().filter(u => u.stage === stage && u.subject === subject && (u.ed === edition || !eds.includes(edition)));
+  const mineUnits = ALL_UNITS().filter(u => u.stage === stage && u.subject === subject && (u.ed === ed0 || !eds.includes(ed0)));
   $('units').append(Tools.examButton(mineUnits, '🎯 先考再讀：做 10 題，找出要先讀的單元', '🎯 先考再讀', 10));
   for (const [grade, text] of Object.entries(DATA[stage][subject])){
     for (const [title, units] of groupsOf(grade, subject, text)){
@@ -359,8 +372,8 @@ const ALL_UNITS = () => allUnits ||= Object.entries(DATA).flatMap(([g, subjects]
   Object.entries(BOOK[`${g}/${subject.split(' ')[1]}`] || {}).flatMap(([ed, terms]) => Object.entries(terms).flatMap(([term, list]) =>
     list.map(u => ({unit: u.unit, key: `${list.path}/${u.id}`, stage: g, subject, term, ed}))))));
 Quiz.mount('國小');
-Tools.mount({prefix: '國小', units: ALL_UNITS, stage: () => stage, go: u => {
-  stage = u.stage; edition = u.ed; $('grade').value = stage; openSubject(u.subject); Tools.reveal(u.key);
+Tools.mount({prefix: '國小', units: ALL_UNITS, mine: u => { const p = `${u.stage}/${u.subject.split(' ')[1]}`; return SCHOOL[p] ? u.ed === edOf(p) : true; }, stage: () => stage, go: u => {
+  stage = u.stage; setEd(`${u.stage}/${u.subject.split(' ')[1]}`, u.ed); $('grade').value = stage; openSubject(u.subject); Tools.reveal(u.key);
 }});
 show();
 </script>

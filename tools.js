@@ -1,5 +1,5 @@
 // 三站共用：搜尋、每天 10 分鐘、先考再讀、模擬考、書頁模式的頁面。紀錄只存在這台裝置。
-// site 要提供：prefix（國小／國中／高中）、units()（全部單元）、stage()、go(單元)
+// site 要提供：prefix（國小／國中／高中）、units()（全部單元）、mine(單元)（選填：每天 10 分鐘只從這些單元出新題）、stage()、go(單元)
 const Tools = (() => {
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
   const btn = (text, cls, fn) => { const b = el('button', cls, text); b.type = 'button'; b.onclick = fn; return b; };
@@ -73,7 +73,7 @@ const Tools = (() => {
     if (!s.ids){
       const cut = site.prefix.length + 1;
       const due = Quiz.due().map(id => id.slice(cut)).filter(id => all.has(id)).slice(0, 5);
-      const fresh = Quiz.shuffle([...all.keys()].filter(id => !due.includes(id))).slice(0, 10 - due.length);
+      const fresh = Quiz.shuffle([...all.keys()].filter(id => !due.includes(id) && (!site.mine || site.mine(all.get(id).u)))).slice(0, 10 - due.length);
       s.ids = [...due, ...fresh]; s.due = due.length; save(k, s);
     }
     const b = page(`每天 10 分鐘｜${s.stage}`);
