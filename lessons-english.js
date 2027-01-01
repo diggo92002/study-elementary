@@ -631,72 +631,208 @@ LESSONS.push(`
 ? He ___ breakfast at seven. => has || have || haves || having
 ~ 第三人稱單數，have 要變成 has。
 @六年級/英語/下
-## U1 The Farewell | 康軒 Wonder World 8（六下）
-- 過去時間：yesterday、last week、last night。
-- be 過去式：was、were。
-- 一般動詞過去式加 ed，有不規則。
-- Did you…? Yes, I did.
-! 說昨天做了什麼。
-+ Yesterday I played baseball.
-+ I was tired.
-+ Did you watch TV?
-+ No, I didn't.
-* did 之後用原形。
-? play 過去式 => played || plaied || play || playing
-~ 規則。
-? go 過去式 => went || goed || gone || goes
-~ 不規則。
-? Did he ___? (studied/study) => study || studied || studies || studying
-~ 助動詞後原形。
-## U2 Friends Forever | 康軒 Wonder World 8（六下）
-- 地點過去：Where were you yesterday?
-- I was at the zoo.
-- in 大範圍、at 特定地點。
-- 寫信祝福朋友。
-! 問週末去哪。
-+ Where were you last Sunday?
-+ I was at the beach.
-+ What did you do?
-+ I swam.
-* was 配單數、were 配 you/複數。
-? They ___ at home. (was/were) => were || was || are || be
-~ 複數。
-? swim 過去式 => swam || swimmed || swum || swims
-~ 不規則。
-? 祝好 => Best wishes! || Good luck not! || Go away! || How old!
-~ 祝福。
-## U3 A New Friend | 康軒 Wonder World 8（六下）
-- 休閒：read comic books、play chess、go hiking。
-- What do you like doing?
-- I like drawing. like + Ving。
-- 邀請 Let's…
-! 找共同興趣。
-+ What do you like doing?
-+ I like playing chess.
-+ Me too!
-+ Let's play together.
-* like 後用 Ving 表喜好。
-? I like ___ (hike). => hiking || hike || hikes || hiked
-~ 去 e 加 ing。
-? Let's 後面接 => 原形動詞 || 過去式 || 動詞加 ing || 形容詞
-~ 文法。
-? 「下棋」 => play chess || play cards || play piano || play ball
-~ 片語。
-## U4 Kevin's Dream Job | 康軒 Wonder World 8（六下）
-- 職業：engineer、pilot、chef、scientist、artist。
-- What do you want to be?
-- I want to be a pilot.
-- 未來用 will 或 be going to。
-! 說夢想職業。
-+ I want to be a scientist.
-+ 理由 Because I like experiments.
-+ 努力 I will study hard.
-+ 問 How about you?
-* want to 後用原形。
-? 「廚師」 => chef || cook book || cooker || waiter
-~ 職業。
-? She wants to ___ an artist. => be || is || am || been
-~ 原形。
-? will 表示 => 將要、未來 || 已經、過去 || 正在、現在 || 從不
-~ 時態。
+## U1 A New Friend | 康軒 Wonder World 8（六下）
+= listen to music｜[ˋlɪsṇ tu ˋmjuzɪk]｜聽音樂｜I like to listen to music.
+= play basketball｜[ple ˋbæskɪt͵bɔl]｜打籃球｜He likes to play basketball.
+= watch TV｜[wɑtʃ ˋtiˋvi]｜看電視｜Do you like to watch TV?
+= go camping｜[go ˋkæmpɪŋ]｜去露營｜We like to go camping.
+= go hiking｜[go ˋhaɪkɪŋ]｜去健行｜I like to go hiking.
+= go shopping｜[go ˋʃɑpɪŋ]｜去購物｜She likes to go shopping.
+= go swimming｜[go ˋswɪmɪŋ]｜去游泳｜They like to go swimming.
+- 問休閒活動：What do you like to do in your free time? 回答：I like to go hiking.
+- in your free time 是「在你空閒的時候」，free 在這裡是「有空的」。
+- like to 後面接原形動詞：I like to play basketball.
+- 第三人稱單數的 like 要加 s：He likes to go camping. 但 to 後面的動詞還是原形。
+- 用 Do 問：Do you like to go camping in your free time? Yes, I do. ／ No, I don't. I like to go hiking.
+- 問別人用 Does：Does she like to watch TV? Yes, she does. ／ No, she doesn't.
+- go 加上動詞 ing，表示「去做某個活動」：go camping、go hiking、go shopping、go swimming。
+- 發音：kn 的 k、wr 的 w、字尾 mb 的 b 都不發音，例如 know、knee、write、wrong、comb、climb。
+! 「他空閒時喜歡做什麼？他喜歡去游泳。」怎麼說？
++ 主詞是 he，問句用 does：What does he like to do in his free time?
++ 回答時 like 加 s：He likes...
++ to 後面用原形 go：He likes to go swimming.
+* 一個句子裡，第三人稱的變化只在第一個動詞。
+! 看到單字 knife，怎麼念？
++ 開頭是 kn，k 不發音，只念 [n]。
++ i 後面有子音加 e，i 念 [aɪ]，字尾 e 不發音。
++ 合起來念 [naɪf]，意思是「刀子」。
+* 字母寫出來不一定要念出來，先找不發音的組合。
+! 讀短文：Amy likes to go hiking. Ben likes to watch TV. 誰比較喜歡戶外活動？
++ go hiking 是健行，在戶外。
++ watch TV 是看電視，通常在室內。
++ 答案是 Amy。
+* 先了解活動的意思，再分類成戶外和室內。
+? What do you like to do in your free time? 哪一個回答正確？ => I like to go camping. || Yes, I do. || I like go camping. || I was at home.
+~ What 問活動；like 後面要有 to 再接原形動詞。
+? She likes to ___ TV. => watch || watches || watching || watched
+~ to 後面接原形動詞。
+? He ___ to play basketball. => likes || like || liking || is like
+~ he 是第三人稱單數，like 加 s。
+? 「去健行」的英文是哪一個？ => go hiking || go shopping || go camping || go swimming
+~ go shopping 是購物，go camping 是露營，go swimming 是游泳。
+? Do you like to go shopping? 不喜歡時怎麼回答？ => No, I don't. || No, I'm not. || No, I doesn't. || Yes, I do.
+~ 用 Do 問，就用 don't 回答。
+? 哪一個字的 k 不發音？ => knee || kite || milk || king
+~ kn 開頭時，k 不發音。
+? 哪一個字的 b 不發音？ => comb || big || cab || baby
+~ 字尾是 mb 時，b 不發音。
+? I like to listen ___ music. => to || at || in || on
+~ 「聽音樂」是 listen to music。
+? ___ Kevin like to go swimming? => Does || Do || Is || Are
+~ Kevin 是一個人，動詞是 like，用 Does 問。
+? 哪一句是「我空閒時喜歡打籃球」？ => I like to play basketball in my free time. || I like play basketball in my free time. || I am like to play basketball in my free time. || I likes to play basketball in my free time.
+~ I 用 like，後面接 to 和原形動詞。
+## U2 Kevin's Dream Job | 康軒 Wonder World 8（六下）
+= an artist｜[æn ˋɑrtɪst]｜藝術家｜She wants to be an artist.
+= a dentist｜[ə ˋdɛntɪst]｜牙醫｜Do you want to be a dentist?
+= a farmer｜[ə ˋfɑrmɚ]｜農夫｜My uncle is a farmer.
+= a singer｜[ə ˋsɪŋɚ]｜歌手｜I want to be a singer.
+= a writer｜[ə ˋraɪtɚ]｜作家｜Does he want to be a writer?
+= a basketball player｜[ə ˋbæskɪt͵bɔl ˋpleɚ]｜籃球員｜Ben wants to be a basketball player.
+= a bus driver｜[ə bʌs ˋdraɪvɚ]｜公車司機｜He is a bus driver.
+= a police officer｜[ə pəˋlis ˋɔfəsɚ]｜警察｜I want to be a police officer.
+- 問想做什麼工作：What do you want to be? 回答：I want to be a police officer.
+- want to be 後面接職業，前面要加 a 或 an。
+- 開頭是母音的發音時用 an：an artist；其他用 a：a dentist。
+- 第三人稱單數用 wants：She wants to be a writer.
+- 用 Do 或 Does 問：Do you want to be a writer? Yes, I do. ／ No, I don't.
+- 問別人現在的工作：What does he do? He's a dentist. 這和「想做什麼」不同。
+- 職業的字尾：er 有 farmer、singer、writer、driver、player；ist 有 artist、dentist。
+- 發音：f、ph、gh 都可以念 [f]，例如 fish、photo、laugh。但 gh 有時不發音，例如 night。
+! 「你長大想當什麼？我想當藝術家。」怎麼說？
++ 問句：What do you want to be?
++ 可以加上 when you grow up（長大以後）。
++ artist 開頭是母音的發音，用 an。
++ 回答：I want to be an artist.
+* a 或 an 要看後面的字「怎麼念」，不是只看字母。
+! What does he do? 和 What does he want to be? 有什麼不同？
++ What does he do? 問現在的工作：He's a bus driver.
++ What does he want to be? 問未來想做的工作：He wants to be a singer.
++ 看句子裡有沒有 want to be。
+* 兩句都有 does，要把整句看完才能回答正確。
+! 從職業猜工作內容：看到 truck driver，怎麼猜意思？
++ drive 是駕駛，driver 是駕駛的人。
++ truck 是卡車。
++ 合起來是「卡車司機」。
+* 認識字尾 er，就能猜出許多職業的意思。
+? What do you want to be? 哪一個回答正確？ => I want to be a farmer. || I want be a farmer. || I am want to be a farmer. || Yes, I want.
+~ want to be 三個字要一起用。
+? I want to be ___ artist. => an || a || the || some
+~ artist 開頭是母音的發音。
+? She ___ to be a dentist. => wants || want || wanting || is want
+~ she 是第三人稱單數，want 加 s。
+? 「作家」的英文是哪一個？ => writer || singer || waiter || driver
+~ write 是寫，writer 是寫作的人。
+? Does Ben want to be a singer? 他想當警察，要怎麼回答？ => No, he doesn't. He wants to be a police officer. || Yes, he does. He wants to be a police officer. || No, he isn't. He want to be a police officer. || No, he don't. He wants to be a police officer.
+~ 用 Does 問，用 doesn't 回答，後面的句子用 wants。
+? 誰會幫我們檢查牙齒？ => a dentist || a farmer || a bus driver || a writer
+~ dentist 是牙醫。
+? What does your mother do? 是在問什麼？ => 你媽媽的工作 || 你媽媽的名字 || 你媽媽在哪裡 || 你媽媽幾歲
+~ What does ... do? 用來問職業。
+? photo 的 ph 念什麼音？ => [f] || [p] || [h] || [v]
+~ ph 念 [f]，和 fish 的 f 一樣。
+? 哪一個字的 gh 念 [f]？ => laugh || night || high || light
+~ night、high、light 的 gh 都不發音。
+? 「籃球員」是哪一個？ => a basketball player || a basketball driver || a play basketball || a basketball playing
+~ play 加 er，表示做這件事的人。
+## U3 Where Was Kevin? | 康軒 Wonder World 8（六下）
+= two days ago｜[tu dez əˋgo]｜兩天前｜I was at the zoo two days ago.
+= yesterday｜[ˋjɛstɚde]｜昨天｜Were you at school yesterday?
+= last night｜[læst naɪt]｜昨晚｜Where were you last night?
+= two hours ago｜[tu aʊrz əˋgo]｜兩小時前｜I was at home two hours ago.
+= an hour ago｜[æn aʊr əˋgo]｜一小時前｜Were you at the bakery an hour ago?
+- 問過去在哪裡：Where were you last night? 回答：I was at the supermarket.
+- be 動詞過去式：am、is 變成 was；are 變成 were。
+- I、he、she、it 用 was；you、we、they 用 were。
+- 用 Were 問：Were you at the bakery an hour ago? Yes, I was. ／ No, I wasn't. I was at the park.
+- wasn't 是 was not 的縮寫；weren't 是 were not 的縮寫。
+- ago 是「以前」，放在時間的後面：two days ago、an hour ago。
+- hour 的 h 不發音，開頭是母音的發音，所以用 an hour。
+- 發音：c 後面是 e、i、y 時通常念 [s]（city、rice）；其他多半念 [k]（cat、cup）。
+! 「你昨天在哪裡？我在公園。」怎麼說？
++ yesterday 是過去的時間，be 動詞用過去式。
++ you 用 were：Where were you yesterday?
++ I 用 was：I was at the park.
+* 先看時間，再看主詞，就能選對 be 動詞。
+! 現在是 10 點，two hours ago 是幾點？
++ ago 是「以前」，要往回算。
++ 10－2＝8。
++ 所以是 8 點。
+* 時間放在 ago 前面，表示「多久以前」。
+! 把 I am at home now. 改成「昨晚」的句子。
++ now 改成 last night。
++ am 變成過去式 was。
++ I was at home last night.
+* 時間改成過去，be 動詞也要一起改。
+? Where were you last night? 哪一個回答正確？ => I was at the supermarket. || I am at the supermarket. || I were at the supermarket. || Yes, I was.
+~ 問過去的地點，I 搭配 was。
+? They ___ at the park yesterday. => were || was || are || is
+~ they 搭配 were；yesterday 是過去。
+? ___ you at the bakery an hour ago? => Were || Was || Are || Do
+~ an hour ago 是過去的時間，you 搭配 Were。
+? Were you at home two hours ago? 你不在家，要怎麼回答？ => No, I wasn't. || No, I'm not. || No, I didn't. || No, I weren't.
+~ 用 Were 問自己，用 I wasn't 回答。
+? 「兩天前」怎麼說？ => two days ago || ago two days || two day ago || two hours ago
+~ ago 放在最後，two 後面的 day 要加 s。
+? I am at school now. I ___ at home last night. => was || am || were || is
+~ last night 是過去，I 用 was。
+? 今天是星期五，two days ago 是星期幾？ => Wednesday || Thursday || Sunday || Tuesday
+~ 星期五往前兩天是星期三。
+? 為什麼是 an hour，不是 a hour？ => h 不發音，開頭是母音的發音 || h 是母音字母 || hour 是複數 || hour 是國名
+~ hour 念 [aʊr]，開頭是母音。
+? 哪一個字的 c 念 [s]？ => city || cat || cup || cold
+~ c 後面是 i，所以念 [s]。
+? Kevin was at home. Kenny was at the bakery. 誰在麵包店？ => Kenny || Kevin || 兩個人都在 || 兩個人都不在
+~ bakery 是麵包店，句子說 Kenny 在那裡。
+## U4 Friends Forever | 康軒 Wonder World 8（六下）
+= library｜[ˋlaɪ͵brɛrɪ]｜圖書館｜She was at the library.
+= museum｜[mjuˋzɪəm]｜博物館｜Was he at the museum?
+= coffee shop｜[ˋkɔfɪ ʃɑp]｜咖啡店｜He was at the coffee shop.
+= movie theater｜[ˋmuvɪ ˋθɪətɚ]｜電影院｜They were at the movie theater.
+= night market｜[naɪt ˋmɑrkɪt]｜夜市｜We were at the night market last night.
+= sports center｜[sports ˋsɛntɚ]｜運動中心｜She was at the sports center.
+- 問別人過去在哪裡：Where was he yesterday? 回答：He was at the library.
+- 用 Was 問：Was she at the museum two days ago? Yes, she was. ／ No, she wasn't. She was at the coffee shop.
+- he、she 和一個人名都用 was；兩個人以上用 were。
+- at 後面接地點，表示「在某個地方」：at the library、at the night market。
+- 問句把 was 放到主詞前面：She was at the library. → Was she at the library?
+- 回答要換代名詞：問 Was Amy...? 回答 Yes, she was.
+- 比較現在和過去：She is at school now. She was at the library yesterday.
+- 發音：g 後面是 e、i、y 時常念 [dʒ]（gym、giraffe）；其他多半念 [g]（go、game）。也有例外，例如 get、girl。
+! 「他兩天前在博物館嗎？不，他在電影院。」怎麼說？
++ 問句 Was 放最前面：Was he at the museum two days ago?
++ 否定回答：No, he wasn't.
++ 補充正確地點：He was at the movie theater.
+* 先回答是或不是，再說出正確的地點，對方才清楚。
+! 看行程表回答：Amy 昨天下午在運動中心，晚上在夜市。Where was Amy last night?
++ last night 是昨晚，看「晚上」那一格。
++ 晚上在夜市：night market。
++ Amy 換成 she：She was at the night market.
+* 先找時間，再找地點，不要看到名字就回答。
+! 寫一句畢業祝福給朋友。
++ 先稱呼：Dear Joe,
++ 寫一件共同的回憶：We were at the museum together. It was fun.
++ 寫祝福：Best wishes! Let's be friends forever.
++ 最後寫自己的名字。
+* 先說回憶再祝福，朋友會感受到你的心意。
+? Where was she yesterday? 哪一個回答正確？ => She was at the library. || She is at the library. || He was at the library. || Yes, she was.
+~ 問過去的地點，she 搭配 was。
+? ___ he at the coffee shop last night? => Was || Were || Is || Does
+~ last night 是過去，he 搭配 Was。
+? 「夜市」的英文是哪一個？ => night market || supermarket || movie theater || sports center
+~ night 是晚上，market 是市場。
+? Was Joe at the museum? 他在那裡，要怎麼回答？ => Yes, he was. || Yes, he is. || Yes, Joe does. || Yes, she was.
+~ 用 Was 問，用 was 回答；Joe 這裡用 he。
+? 想借書回家看，要去哪裡？ => library || night market || movie theater || coffee shop
+~ library 是圖書館；買書的書店是 bookstore。
+? Amy and Ben ___ at the sports center yesterday. => were || was || is || are
+~ 兩個人用 were，yesterday 是過去。
+? She wasn't at the museum. 這句話的意思是什麼？ => 她那時不在博物館。 || 她現在在博物館。 || 她那時在博物館。 || 她想去博物館。
+~ wasn't 是 was not。
+? 把 He was at the library. 改成問句，哪一個正確？ => Was he at the library? || He was at the library? No. || Did he was at the library? || Is he was at the library?
+~ 把 was 移到主詞前面。
+? 哪一個字的 g 念 [dʒ]？ => gym || go || game || good
+~ g 後面是 y，念 [dʒ]。
+? Friends forever 是什麼意思？ => 永遠的朋友 || 新的朋友 || 以前的朋友 || 四個朋友
+~ forever 是「永遠」。
 `);
