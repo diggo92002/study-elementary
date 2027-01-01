@@ -1,5 +1,5 @@
 // 三站共用：搜尋、每天 10 分鐘、先考再讀、模擬考、書頁模式的頁面。紀錄只存在這台裝置。
-// site 要提供：prefix（國小／國中／高中）、units()（全部單元）、mine(單元)（選填：每天 10 分鐘只從這些單元出新題）、stage()、go(單元)
+// site 要提供：prefix（國小／國中／高中）、units()（全部單元）、mine(單元)（選填：每天 10 分鐘只從這些單元出新題）、terms（選填：true 時每天 10 分鐘可以選學期）、stage()、go(單元)
 const Tools = (() => {
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
   const btn = (text, cls, fn) => { const b = el('button', cls, text); b.type = 'button'; b.onclick = fn; return b; };
@@ -57,19 +57,24 @@ const Tools = (() => {
     const b = document.getElementById('units'); b.textContent = ''; scrollTo(0, 0); return b;
   }
 
-  // 每天 10 分鐘：最多 5 題到期錯題，其餘補新題到 10 題；同一天、同一年級題目固定
+  // 每天 10 分鐘：最多 5 題到期錯題，其餘補新題到 10 題；同一天、同一年級、同一學期選項題目固定
+  // 選的學期：''（全部）、'上'、'下'；三種各記各的進度，切換不會弄丟已經做的
+  const termKey = () => `study-daily-term-${site.prefix}`;
+  const term = () => { const t = site.terms ? load(termKey(), '') : ''; return ['上', '下'].includes(t) ? t : ''; };
+  const termName = () => term() ? `${term()}學期` : '';
   function dailyState(){
-    const k = `study-daily-${site.prefix}`, s = load(k, null), stage = site.stage();
+    const k = `study-daily-${site.prefix}${term() && `-${term()}`}`, s = load(k, null), stage = site.stage();
     return {k, s: s && s.day === today() && s.stage === stage ? s : {day: today(), stage, ids: null, done: {}}};
   }
   function paintDaily(){
     if (!daily) return;
     const {s} = dailyState(), n = Object.keys(s.done).length;
-    daily.textContent = s.ids && n >= s.ids.length ? '✅ 今天的 10 分鐘做完了' : `⏱️ 每天 10 分鐘${n ? `（已做 ${n}／${s.ids.length}）` : '：10 題'}`;
+    const name = termName() && `（${termName()}）`;
+    daily.textContent = s.ids && n >= s.ids.length ? `✅ 今天的 10 分鐘做完了${name}` : `⏱️ 每天 10 分鐘${name}${n ? `（已做 ${n}／${s.ids.length}）` : '：10 題'}`;
   }
   function openDaily(){
     const {k, s} = dailyState(), all = new Map();
-    for (const u of site.units().filter(u => u.stage === s.stage)) for (const x of questions(u)) all.set(`${u.key}|${x.q}`, x);
+    for (const u of site.units().filter(u => u.stage === s.stage && (!term() || u.term === term()))) for (const x of questions(u)) all.set(`${u.key}|${x.q}`, x);
     if (!s.ids){
       const cut = site.prefix.length + 1;
       const due = Quiz.due().map(id => id.slice(cut)).filter(id => all.has(id)).slice(0, 5);
@@ -77,7 +82,15 @@ const Tools = (() => {
       s.ids = [...due, ...fresh]; s.due = due.length; save(k, s);
     }
     const b = page(`每天 10 分鐘｜${s.stage}`);
-    b.append(el('p', '', `今天有 ${s.due || 0} 題到期的錯題，其他是${s.stage}各科的題目。`));
+    if (site.terms){
+      const bar = el('div', 'ed');
+      for (const [t, name] of [['', '全部'], ['上', '上學期'], ['下', '下學期']]){
+        const c = btn(name, '', () => { save(termKey(), t); paintDaily(); openDaily(); });
+        c.setAttribute('aria-pressed', t === term()); bar.append(c);
+      }
+      b.append(bar);
+    }
+    b.append(el('p', '', `今天有 ${s.due || 0} 題到期的錯題，其他是${s.stage}${termName()}各科的題目。`));
     s.ids.forEach((id, i) => {
       const x = all.get(id); if (!x) return;
       const from = `第 ${i + 1} 題｜${x.u.subject.replace(/^\S+ /, '')}｜${x.u.unit}`;

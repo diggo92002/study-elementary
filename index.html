@@ -76,7 +76,7 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 <script src="notes.js?v=6"></script>
 <script src="examples.js?v=2"></script>
 <script src="quiz.js?v=6"></script>
-<script src="tools.js?v=2"></script>
+<script src="tools.js?v=3"></script>
 <script src="book.js?v=1"></script>
 <script>const LESSONS = [];</script>
 <script src="lessons-chinese.js?v=2"></script>
@@ -372,7 +372,7 @@ const ALL_UNITS = () => allUnits ||= Object.entries(DATA).flatMap(([g, subjects]
   Object.entries(BOOK[`${g}/${subject.split(' ')[1]}`] || {}).flatMap(([ed, terms]) => Object.entries(terms).flatMap(([term, list]) =>
     list.map(u => ({unit: u.unit, key: `${list.path}/${u.id}`, stage: g, subject, term, ed}))))));
 Quiz.mount('國小');
-Tools.mount({prefix: '國小', units: ALL_UNITS, mine: u => { const p = `${u.stage}/${u.subject.split(' ')[1]}`; return SCHOOL[p] ? u.ed === edOf(p) : true; }, stage: () => stage, go: u => {
+Tools.mount({prefix: '國小', terms: true, units: ALL_UNITS, mine: u => { const p = `${u.stage}/${u.subject.split(' ')[1]}`; return SCHOOL[p] ? u.ed === edOf(p) : true; }, stage: () => stage, go: u => {
   stage = u.stage; setEd(`${u.stage}/${u.subject.split(' ')[1]}`, u.ed); $('grade').value = stage; openSubject(u.subject); Tools.reveal(u.key);
 }});
 show();
