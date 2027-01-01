@@ -152,7 +152,7 @@ LESSONS.push(`
 * 天氣用 It's 開頭。
 ? 「晴天的」 => sunny || rainy || cloudy || windy
 ~ 天氣詞。
-? How's the weather?（很冷） => It's cold. || It's hot. || It's sunny. || I'm cold water.
+? How's the weather?（很冷） => It's cold. || It's hot. || It's sunny. || It's windy.
 ~ 句型。
 ? windy 來自哪個字？ => wind（風） || win（贏） || window（窗） || wing（翅膀）
 ~ 加 y 變形容詞。
@@ -171,7 +171,7 @@ LESSONS.push(`
 ~ 整點。
 ? What time is it? 6:15 => It's six fifteen. || It's six fifty. || It's five sixteen. || It's six five.
 ~ 時間。
-? 回家時間到了 => It's time to go home. || It's time to get up. || It's time for school bus home. || It's time to homing.
+? 回家時間到了 => It's time to go home. || It's time to get up. || It's time for school. || It's time for bed.
 ~ 句型。
 ## U3 Be Honest | 康軒 Wonder World 3（四上）
 - 文具：pen、pencil、ruler、eraser、marker、book。
@@ -201,11 +201,11 @@ LESSONS.push(`
 + 用 on。
 + It's on the desk.
 * in 裡、on 上、under 下、by 旁。
-? 「在椅子下」 => under the chair || on the chair || in the chair box || next the chair
+? 「在椅子下」 => under the chair || on the chair || in the chair || by the chair
 ~ 介系詞。
 ? The cat is ___ the box（裡面） => in || on || under || by
 ~ 裡。
-? Where's my bag?（在門旁） => It's by the door. || It's in the door. || It's on your head bag. || I'm by the door.
+? Where's my bag?（在門旁） => It's by the door. || It's in the door. || It's on the bed. || I'm by the door.
 ~ 旁。
 @四年級/英語/下
 ## U1 A Dollhouse for Jello | 康軒 Wonder World 4（四下）
@@ -255,7 +255,7 @@ LESSONS.push(`
 * please 讓語氣有禮。
 ? 「麵」 => noodles || rice || bread || soup
 ~ 食物。
-? 不要時說 => No, thank you. || Yes, please. || I'm full of yes. || Thank you, more.
+? 不要時說 => No, thank you. || Yes, please. || I'm hungry. || More, please.
 ~ 禮貌。
 ? I'm hungry. => 我餓了 || 我生氣了 || 我渴了 || 我飽了
 ~ 詞義。
@@ -302,8 +302,8 @@ LESSONS.push(`
 ! 做水果沙拉。
 + Wash the fruit.
 + Cut the fruit.
-+ Put them in a bowl.
-+ Mix them.
++ Put it in a bowl.
++ Mix it.
 * 祈使句用原形動詞開頭。
 ? 「切」 => cut || wash || mix || peel
 ~ 動詞。
@@ -341,7 +341,7 @@ LESSONS.push(`
 * 語言名稱字首大寫。
 ? 「數學」 => math || music || art || English
 ~ 科目。
-? 問最喜歡的科目 => What's your favorite subject? || What's your name? || What day is it? || How are your subjects old?
+? 問最喜歡的科目 => What's your favorite subject? || What's your name? || What day is it? || How old are you?
 ~ 句型。
 ? Why? 回答開頭 => Because || Who || When || And then
 ~ 原因。
@@ -374,9 +374,9 @@ LESSONS.push(`
 + My friend walks.
 + He goes on foot.
 * walk 用 on foot。
-? 「搭公車」 => by bus || by train || by car || on bus by
+? 「搭公車」 => by bus || by train || by car || by bike
 ~ 片語。
-? 走路 => on foot || by foot || on feet || with walk
+? 走路 => on foot || by foot || on feet || by walk
 ~ 片語。
 ? He ___ to school by bike. (go/goes) => goes || go || going || to going
 ~ 第三人稱單數。
@@ -395,7 +395,7 @@ LESSONS.push(`
 ~ 衣物。
 ? How much ___ these shoes? => are || is || am || do
 ~ 複數。
-? 可以試穿嗎 => Can I try it on? || Can I eat it? || How are you? || May you buy me it on?
+? 可以試穿嗎 => Can I try it on? || Can I eat it? || How are you? || Can I help you?
 ~ 購物句。
 ## U4 School Trip | 康軒 Wonder World 6（五下）
 - 所有格代名詞：mine、yours、his、hers。
