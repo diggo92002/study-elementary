@@ -19,6 +19,9 @@ LESSONS.push(`
 - 容易拼錯：eight 的 gh 不發音；two 的 w 不發音。
 - three 的 th 念 [θ]：舌尖輕輕放在上下牙齒中間，送氣。
 - 句子第一個字母大寫，句尾加句點或驚嘆號。
+- 道別可說 Bye! 或 See you.
+- 問候回答 I'm fine, thank you.
+- 數東西時可用手指配合念 one 到 ten。
 ! 見到新朋友，怎麼打招呼並介紹自己叫 Mia？
 + 先打招呼：Hi! 或 Hello!
 + 再說「我是」：I'm。
@@ -72,6 +75,9 @@ LESSONS.push(`
 - Ff 念 [f]，像 fish；Hh 念 [h]，像 hat。
 - Gg 在 girl 念 [g]；Ii 在 ink 念 [ɪ]；Jj 念 [dʒ]，像 jump。
 - 名字第一個字母要大寫，例如 Abu、Mia。
+- 別人介紹後可說 Nice to meet you.
+- 回答 Nice to meet you, too.
+- 問第三人名字：What's his name?
 ! 想知道新同學的名字，怎麼問？
 + 問「什麼」用 What。
 + What is 縮寫成 What's。
@@ -127,6 +133,9 @@ LESSONS.push(`
 - 字母 Kk–Oo：K k、L l、M m、N n、O o。
 - Kk 念 [k]，像 kite；Ll 念 [l]，像 lion；Mm 念 [m]，像 monkey。
 - Nn 念 [n]，像 nose；Oo 在 ox 裡念 [ɑ]。
+- 生日祝福 Happy birthday!。
+- 送禮時說 This is for you.
+- 收到說 Thank you.
 ! 想知道朋友幾歲，怎麼問？
 + 問年紀用 How old。
 + 主詞是 you，用 are。
@@ -180,6 +189,9 @@ LESSONS.push(`
 - 稱讚別人：Cool!（好酷！）Good job!（做得好！）
 - 道謝也可以說 Thanks!，意思和 Thank you. 一樣。
 - 字母 Pp–Tt：P p、Q q、R r、S s、T t；pen 開頭是 Pp，ruler 開頭是 Rr。
+- 問是不是：Is it a pen?
+- 否定回答 No, it isn't.
+- 常見文具 eraser、ruler、marker。
 ! 指著手上的東西問「這是什麼？」
 + 近的用 this。
 + What is 縮寫成 What's。
@@ -232,6 +244,9 @@ LESSONS.push(`
 - 字母 Uu–Zz：U u、V v、W w、X x、Y y、Z z。
 - Vv 念 [v]，像 van；Yy 念 [j]，像 yellow；Zz 念 [z]，像 zoo。
 - 學完 Zz，26 個字母就全部學完了。
+- 問喜歡嗎：Do you like pink?
+- 彩虹是 rainbow。
+- My favorite color is 後面接顏色。
 ! 拿起一個東西，問「它是什麼顏色？」
 + 問顏色用 What color。
 + 「它是」用 is it，放在後面。
@@ -285,6 +300,9 @@ LESSONS.push(`
 - -at 念 [æt]：cat、hat、bat、mat。
 - a 念 [æ] 時嘴巴張大，介於「ㄝ」和「ㄚ」中間。
 - 拼讀：先念開頭的音，再接 -ad 或 -at，例如 s + ad = sad。
+- 14 fourteen、15 fifteen 要分清 five 的拼法變化。
+- -ad 如 dad、sad。
+- -at 如 cat、hat。
 ! 7 加 5 是多少？用英文說。
 + 7 + 5 = 12。
 + 12 不是 -teen 的字。
@@ -338,6 +356,9 @@ LESSONS.push(`
 - 別人答錯時鼓勵他：Try again.（再試一次。）答對時說：That's right.（對了。）
 - -ed 念 [ɛd]：bed、red、Ted。
 - -et 念 [ɛt]：pet、net、wet。
+- 複數字尾加 s。
+- 常見寵物 dog、cat、bird、fish。
+- 問顏色和大小可連著說。
 ! 指著遠處的動物問「那是一隻貓嗎？」
 + 遠的用 that。
 + 問「是不是」，把 Is 放最前面。
@@ -392,6 +413,9 @@ LESSONS.push(`
 - 需要幫忙時喊：Help!（救命！／幫幫我！）
 - -ig 念 [ɪg]：big、pig、dig。
 - -ick 念 [ɪk]：kick、pick、sick；ck 一起念 [k]。
+- can 不隨主詞改變。
+- 稱讚別人 Good job!。
+- 不會時可說 Can you help me?
 ! 想知道同學會做什麼，怎麼問？
 + 問「什麼」用 What。
 + 「你會」用 can you。
@@ -446,6 +470,9 @@ LESSONS.push(`
 - 不知道答案時說：I don't know.（我不知道。）
 - 第一次見面說：Nice to meet you.（很高興認識你。）
 - -op 念 [ɑp]：top、hop、mop；-ot 念 [ɑt]：hot、pot、dot。
+- 介紹時用 This is my friend.
+- Who's that boy? 問遠處的男生。
+- 家人照片是 family photo。
 ! 照片裡有一位男生，想問他是誰。
 + 男生用 he。
 + 問「誰」用 Who。
@@ -499,6 +526,9 @@ LESSONS.push(`
 - 道別：Goodbye.（再見。）See you.（再見、待會見。）
 - -ub 念 [ʌb]：tub、cub、rub。
 - -ut 念 [ʌt]：cut、nut、hut。
+- What does he do? 問職業。
+- 回答 He's a cook.
+- 母音開頭職業用 an，如 an engineer。
 ! 想問一位叔叔是不是司機。
 + 男生用 he。
 + 問句把 Is 放最前面。
@@ -552,6 +582,9 @@ LESSONS.push(`
 - b 念 [b]，聲帶會震動：bag、bed、big。
 - p 念 [p]，會送出一口氣：pig、pen、pot。
 - 分辨 b 和 p：手放在嘴巴前面，念 p 會感覺到一股氣。
+- 17 seventeen、19 nineteen 注意拼字。
+- b 和 p 的差別在有沒有聲帶振動。
+- 可唱數字歌練習。
 ! 10 加 9 是多少？用英文說。
 + 10 + 9 = 19。
 + 9 是 nine，後面加 -teen。
@@ -603,6 +636,9 @@ LESSONS.push(`
 - sun 變 sunny、rain 變 rainy、cloud 變 cloudy、wind 變 windy，字尾加 y 就變成形容天氣的字。
 - d 念 [d]，聲帶震動：dog、dad、desk。
 - t 念 [t]，送出一口氣：top、ten、tall。
+- 問某地天氣：How's the weather in Taipei?
+- 衣服常用 Put on your coat.
+- 有雲是 cloudy。
 ! 想知道今天天氣怎麼樣，怎麼問？
 + 問「怎麼樣」用 How。
 + How is 縮寫成 How's。
@@ -655,6 +691,9 @@ LESSONS.push(`
 - 感覺的字放在 be 動詞後面，不加 a：I'm hungry.
 - g 念 [g]，聲帶震動：gap、gut、gum。
 - c 在這裡念 [k]，送出一口氣：cap、cut、cop。
+- 口渴回答可接 I want some water.
+- tired 表示累。
+- 關心別人 Are you OK?
 ! 弟弟一直揉眼睛，問媽媽「他累了嗎？」
 + 男生用 he，be 動詞用 is。
 + 問句把 Is 放前面。
@@ -707,6 +746,9 @@ LESSONS.push(`
 - 說喜歡：I like bananas.；說喜歡某種水果，水果要用複數。
 - don't = do not。
 - v 念 [v]，上排牙齒碰下嘴唇，聲帶震動：van、vet；f 念 [f]，不震動：fan、fish。
+- these、those 後用 are。
+- 名詞要加 s。
+- 回答用 They're 不用 It's。
 ! 桌上有很多葡萄，朋友指著問 What are these?
 + 很多個東西用 They're。
 + 葡萄要加 s：grapes。
@@ -759,6 +801,9 @@ LESSONS.push(`
 - milk、juice、water、bread 不能一個一個數，前面不加 a，常用 some。
 - want 是「想要」，like 是「喜歡」，意思不一樣。
 - 點東西時加 please 比較有禮貌：Some milk, please.
+- some 用在肯定句和客氣邀請。
+- 拒絕可說 No, thank you.
+- pizza 一片是 a slice of pizza。
 ! 想問朋友要不要一些果汁。
 + 問句用 Do you 開頭。
 + 想要：want。
@@ -812,6 +857,9 @@ LESSONS.push(`
 - a_e：字尾有不發音的 e，前面的 a 常念字母本身的音 [e]：cape、cake、name。
 - 比較：cap [kæp] 鴨舌帽、cape [kep] 披風；mad 和 made。
 - 看到「a + 一個子音 + e」，先試著把 a 念成 [e]。
+- twenty 到 thirty 可數日期。
+- a_e 的 a 念字母本音。
+- 例如 cake、name、game。
 ! 20 加 7 怎麼說？
 + 20 是 twenty。
 + 7 是 seven。
@@ -863,6 +911,9 @@ LESSONS.push(`
 - 可以加 now：What time is it now?
 - o'clock 的 o 和 clock 中間有一撇（'）。
 - 整點也可以只說數字：It's four.
+- 整點和半點分清楚。
+- half past 也可表示半點。
+- It's time for bed. 是該睡覺了。
 ! 想知道現在幾點，怎麼問？
 + 問時間用 What time。
 + 後面接 is it。
@@ -913,6 +964,9 @@ LESSONS.push(`
 - 字尾是 e 的，去掉 e 再加 ing：dance → dancing、write → writing。
 - swim 要多寫一個 m 再加 ing：swimming。
 - 短母音 i 念 [ɪ]：sit、big；i_e 常念 [aɪ]：kite、bike、five。
+- 動詞加 ing 前要有 be 動詞。
+- 問 What is she doing?
+- 回答 She's drawing.
 ! 看到妹妹在忙，問她「你在做什麼？」
 + 問「什麼」用 What。
 + 「你正在」用 are you。
@@ -966,6 +1020,9 @@ LESSONS.push(`
 - living room 是兩個字，意思是客廳。
 - 短母音 o 念 [ɑ]：hot、box、top。
 - o_e 常念 [o]：home、nose、note。
+- 房間名稱前常加 the。
+- 問 Are you in the kitchen?
+- 回答 Yes, I am.
 ! 在家裡找不到弟弟，大聲問他在哪裡。
 + 問地方用 Where。
 + 主詞 you，用 are。
@@ -1018,6 +1075,9 @@ LESSONS.push(`
 - my pen 是「我的筆」，the pen 是「那支筆」。
 - 短母音 u 念 [ʌ]：cut、tub、bus。
 - u_e 常念 [ju]：cute、cube、use。
+- 找東西先問 Is it on the desk?
+- 回答 Yes, it is. 或 No, it isn't.
+- 複數用 Where are my shoes?
 ! 找不到帽子，問媽媽「我的帽子在哪裡？」
 + 問地方用 Where。
 + Where is 縮寫成 Where's。
@@ -1074,6 +1134,9 @@ LESSONS.push(`
 - a_e：a＋子音＋e，字尾的 e 不發音，a 常念 [e]，例如 cake、lake。
 - ai 常在字的中間，常念 [e]，例如 rain、email。
 - ay 常在字的最後，常念 [e]，例如 May、today。
+- thirteen 和 thirty 重音不同。
+- ai、ay 常念長音 a。
+- 例如 rain、play。
 ! 「我有四十五枝鉛筆。」怎麼說？
 + 45 是 forty-five，中間有連字號。
 + 「我有」是 I have。
@@ -1129,6 +1192,9 @@ LESSONS.push(`
 - Wednesday 的第一個 d 不發音，念 [ˋwɛnzde]。
 - Tuesday（星期二）開頭是 Tu，Thursday（星期四）開頭是 Th，不要搞混。
 - 發音 e_e、ee、ea 常念 [i]：Pete、these、bee、tree、tea、sea。
+- 問 What's the date? 是問日期。
+- on Sunday 用介系詞 on。
+- 週末是 Saturday 和 Sunday。
 ! 今天星期三，朋友問 What day is today? 怎麼回答？
 + 回答星期幾用 It's 開頭。
 + 星期三是 Wednesday。
@@ -1183,6 +1249,9 @@ LESSONS.push(`
 - 科目後面加 class 表示「……課」，例如 music class。
 - 星期幾前面用 on：on Monday。
 - 發音 i_e、ie、y 常念 [aɪ]：kite、nine、tie、pie、fly、sky。
+- PE 是體育課。
+- 回答 No, I don't. I have art class.
+- 問他人用 Does he have…?
 ! 「你星期二有自然課嗎？」怎麼說？
 + 主詞是 you，用 Do 開頭。
 + 「有自然課」是 have science class。
@@ -1238,6 +1307,9 @@ LESSONS.push(`
 - 問路或請別人讓一下，先說 Excuse me.（不好意思）。
 - 有些地點是兩個字合成的：book＋store、super＋market；post office 則分開寫成兩個字。
 - 發音 o_e、oa、ow 常念 [o]：note、rose、boat、goat、low、row。
+- go 後接地點加 to。
+- go home 不加 to。
+- 問 Where is she going?
 ! 「你要去哪裡？我要去超市。」怎麼說？
 + 問地方用 Where。
 + 「你要去」是 are you going。
@@ -1293,6 +1365,9 @@ LESSONS.push(`
 - 說喜歡某種動物時用複數：I like monkeys.，不說 I like monkey.
 - elephant 開頭是母音，一隻大象要說 an elephant。
 - 發音 u_e、ue、ui 念 [u] 或 [ju]：cute、tube 念 [ju]；Luke、flute、blue、glue、juice、suit 念 [u]。
+- How many 後接複數。
+- There is 用於一個、There are 用於多個。
+- 回答零個說 There aren't any.
 ! 動物園有六隻斑馬，怎麼問和回答？
 + 問數量用 How many，後面接複數 zebras。
 + 再加 are there。
@@ -1349,6 +1424,9 @@ LESSONS.push(`
 - ng 念 [ŋ]，是從鼻子出來的音：king、ring、swing。
 - nk 念 [ŋk]，先發 [ŋ] 再接 [k]：bank、pink、wink。
 - 常見字尾：-ing 念 [ɪŋ]，-ink 念 [ɪŋk]，-ank 念 [æŋk]。
+- one thousand 是一千。
+- ng 如 sing、long。
+- nk 如 pink、bank。
 ! 「我的學校有六百個學生。」怎麼說？
 + 600 是 six hundred，hundred 不加 s。
 + 「有……」用 There are。
@@ -1404,6 +1482,9 @@ LESSONS.push(`
 - foot 的複數是 feet，不是 foots；其他部位加 s：eyes、ears、hands、arms、legs。
 - wh 念 [hw]，很多人也念成 [w]：whale、wheel、white。
 - ph 念 [f]：phone、photo、dolphin。
+- 身體部位 head、arm、leg、knee。
+- hurt 主詞單數加 s。
+- 建議可說 See a doctor.
 ! 同學看起來不舒服，怎麼問？對方手臂痛，怎麼回答？
 + 問怎麼了：What's wrong?
 + 一隻手臂是單數 arm。
@@ -1458,6 +1539,9 @@ LESSONS.push(`
 - 想幫忙別人時說 May I help you?；別人道謝時回答 You're welcome.
 - th 無聲念 [θ]，舌尖輕咬、只吹氣：three、bathroom、teeth。
 - th 有聲念 [ð]，舌尖輕咬、喉嚨震動：this、that、those。
+- 喉嚨痛是 a sore throat。
+- 問他用 Does he have…?
+- 祝早日康復說 Get well soon.
 ! 「你頭痛嗎？不，我沒有。我流鼻水。」怎麼說？
 + 問 you 用 Do：Do you have a headache?
 + 否定回答：No, I don't.
@@ -1513,6 +1597,9 @@ LESSONS.push(`
 - 聽懂別人說的話時說 I see.（我懂了）；聽到可惜的事說 Too bad!（真可惜）。
 - ch 常念 [tʃ]：chicken、church、lunch。
 - sh 念 [ʃ]：shop、short、fish。
+- 三餐前用 for。
+- would like 較客氣。
+- 詢問飲料 What would you like to drink?
 ! 「你晚餐想吃什麼？我想要一些雞肉。」怎麼說？
 + 問想要什麼：What would you like?
 + 晚餐前面用 for：for dinner。
@@ -1568,6 +1655,9 @@ LESSONS.push(`
 - glasses（眼鏡）和 shoes（鞋子）是成對的東西，用複數，配 are 和 They're。
 - 覺得很厲害時說 Amazing!（太棒了！）；問別人怎麼了可以說 What's the matter?
 - Whose（誰的）和 Who's（Who is 的縮寫）都念 [huz]，但意思不同。
+- 所有格 Ben's 表示 Ben 的。
+- 複數詢問 Whose books are these?
+- 回答 They're Amy's.
 ! 指著遠處的一把雨傘，問「那是誰的雨傘？」
 + 問誰的用 Whose，後面接東西：Whose umbrella。
 + 遠的一個用 that。

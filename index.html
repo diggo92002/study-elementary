@@ -79,20 +79,20 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 <script src="tools.js?v=3"></script>
 <script src="book.js?v=1"></script>
 <script>const LESSONS = [];</script>
-<script src="lessons-chinese.js?v=3"></script>
-<script src="lessons-math.js?v=8"></script>
-<script src="lessons-life.js?v=6"></script>
-<script src="lessons-science.js?v=8"></script>
-<script src="lessons-social.js?v=8"></script>
-<script src="lessons-english.js?v=5"></script>
-<script src="lessons-hanlin-6.js?v=1"></script>
-<script src="lessons-hanlin-6-english.js?v=1"></script>
-<script src="lessons-hanlin-6-math.js?v=1"></script>
-<script src="lessons-hanlin-6-science.js?v=1"></script>
-<script src="lessons-hanlin-6-social.js?v=1"></script>
-<script src="lessons-nani-6.js?v=2"></script>
-<script src="lessons-hanlin-chinese.js?v=2"></script>
-<script src="lessons-hanlin-english.js?v=1"></script>
+<script src="lessons-chinese.js?v=4"></script>
+<script src="lessons-math.js?v=9"></script>
+<script src="lessons-life.js?v=7"></script>
+<script src="lessons-science.js?v=9"></script>
+<script src="lessons-social.js?v=9"></script>
+<script src="lessons-english.js?v=6"></script>
+<script src="lessons-hanlin-6.js?v=2"></script>
+<script src="lessons-hanlin-6-english.js?v=2"></script>
+<script src="lessons-hanlin-6-math.js?v=2"></script>
+<script src="lessons-hanlin-6-science.js?v=2"></script>
+<script src="lessons-hanlin-6-social.js?v=2"></script>
+<script src="lessons-nani-6.js?v=3"></script>
+<script src="lessons-hanlin-chinese.js?v=3"></script>
+<script src="lessons-hanlin-english.js?v=2"></script>
 <script>
 // 格式：階段 → 科目 → 年級 → 單元（用 、 分隔）
 const DATA = {
@@ -339,7 +339,7 @@ function openSubject(subject){
       for (const {unit, ver, id} of units){
         const key = `國小六年級/${subject}/${grade}/${id}`;
         const li = document.createElement('li');
-        li.innerHTML = `<label><input type="checkbox"><span>${unit}${ver ? `<br><small>${ver}</small>` : ''}</span></label>`;
+        li.innerHTML = `<label><input type="checkbox"><span>${unit}${ver ? `<br><small>${ver}</small>` : ''}<br><small>重點未對照課本</small></span></label>`;
         const box = li.querySelector('input'); box.checked = !!done[key];
         box.onchange = () => {
           done[key] = box.checked;

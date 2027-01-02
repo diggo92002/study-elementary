@@ -6,6 +6,12 @@ LESSONS.push(`
 - 回答：I'm eight (years old).
 - 數字 one 到 ten。
 - 祝生日：Happy birthday!
+- 問名字：What's your name? 回答 I'm Amy. 或 My name is Amy.
+- 打招呼：Hi、Hello、Good morning。
+- 道別：Goodbye、See you。
+- 道謝：Thank you. 回答 You're welcome.
+- 句首字母要大寫。
+- 疑問句句尾用問號。
 ! 怎麼問朋友幾歲？
 + 用 How old 開頭。
 + 接 are you。
@@ -23,6 +29,12 @@ LESSONS.push(`
 - 問感受：How are you?
 - 回答 I'm happy.
 - 別人難過時說 Are you OK?
+- I'm 是 I am 的縮寫。
+- sorry 用來道歉或表示同情。
+- 問「你是……嗎？」：Are you happy?
+- 回答 Yes, I am. 或 No, I'm not.
+- hungry、thirsty 表示餓和渴。
+- 句子結尾要加句點。
 ! 看到同學哭了。
 + 問 Are you OK?
 + 他說 I'm sad.
@@ -40,6 +52,12 @@ LESSONS.push(`
 - 問：What's this? It's a robot.
 - a 用在子音開頭，an 用在母音開頭。
 - 詢問有沒有：Do you have a kite?
+- What's 是 What is 的縮寫。
+- 指近的用 this，指遠的用 that。
+- It's 是 It is 的縮寫。
+- 回答 Yes, I do. 或 No, I don't.
+- my 表示「我的」，your 表示「你的」。
+- 看圖說出玩具名稱。
 ! 指著娃娃問。
 + 問 What's this?
 + 回 It's a doll.
@@ -57,6 +75,12 @@ LESSONS.push(`
 - 問顏色：What color is it?
 - 回答：It's red.
 - 顏色放在名詞前：a red car。
+- 還可以認 black、white、orange、purple。
+- 問喜歡的顏色：What's your favorite color?
+- 回答 My favorite color is blue.
+- a red car 的 a 放在顏色前。
+- I like green. 表示喜歡綠色。
+- 紅加黃會變成 orange。
 ! 「一台藍色的車」怎麼說？
 + 冠詞 a。
 + 顏色 blue。
@@ -75,6 +99,12 @@ LESSONS.push(`
 - Is it a pig? Yes, it is. / No, it isn't.
 - 大小：big、small。
 - 複數加 s。
+- It's 用來指一隻動物。
+- isn't 是 is not 的縮寫。
+- 問是什麼：What's that? It's a duck.
+- 兩隻以上加 s：two cats。
+- 動物叫聲各國說法不同。
+- 形容詞放在名詞前：a big dog。
 ! 猜動物。
 + 問 Is it big?
 + 回 Yes, it is.
@@ -92,6 +122,12 @@ LESSONS.push(`
 - 不會：I can't sing.
 - 問：Can you dance?
 - 回答 Yes, I can. / No, I can't.
+- can 後面接原形動詞。
+- can't 是 cannot 的縮寫。
+- 常見動作：run、jump、sing、dance、draw。
+- He can swim. 主詞換了 can 不變。
+- Let's 表示「我們一起」。
+- 合作時可以說 Let me help.
 ! 介紹自己會什麼。
 + I can draw.
 + I can jump.
@@ -109,6 +145,12 @@ LESSONS.push(`
 - Who's he? He's my brother.
 - Who's she? She's my mom.
 - 男用 he、女用 she。
+- parents 是父母。
+- 問人是誰：Who's that?
+- Who's 是 Who is 的縮寫。
+- 介紹家人：This is my dad.
+- 稱呼口語：mom、dad。
+- 家人名稱可搭配 my 使用。
 ! 介紹照片。
 + This is my family.
 + 指男生 He's my dad.
@@ -126,6 +168,12 @@ LESSONS.push(`
 - What's your father's job?
 - He's a doctor.
 - 所有格 's 表示「的」。
+- What's 後接 your mother's job? 問媽媽的職業。
+- 女生用 She's a nurse.
+- 職業前要加 a 或 an。
+- 問：Is he a cook? Yes, he is.
+- 工作場所：hospital、school、restaurant。
+- student 是學生。
 ! 問爸爸的工作。
 + What's your dad's job?
 + He's a cook.
@@ -144,6 +192,12 @@ LESSONS.push(`
 - How's the weather?
 - It's windy.
 - 依天氣穿衣物。
+- How's 是 How is 的縮寫。
+- 天氣句子用 It's 開頭。
+- 常見衣物：coat、hat、raincoat、boots。
+- 下雨帶 umbrella。
+- Let's go outside. 是出門的邀請。
+- 問：Is it cold? Yes, it is.
 ! 說今天天氣。
 + 看窗外。
 + 問 How's the weather?
@@ -161,6 +215,12 @@ LESSONS.push(`
 - It's three o'clock.
 - It's seven thirty.
 - It's time to go home.
+- 整點用 o'clock。
+- 分鐘直接接在小時後。
+- It's time for 加名詞，如 lunch。
+- It's time to 加原形動詞，如 go to bed。
+- 問時間也可說 What's the time?
+- 數字 thirty、forty、fifty 要分清楚。
 ! 鐘面 7:30。
 + 說小時 seven。
 + 說分鐘 thirty。
@@ -178,6 +238,12 @@ LESSONS.push(`
 - Is this your eraser?
 - Yes, it is. It's mine.
 - 撿到東西要歸還。
+- Is this your pen? 否定回答 No, it isn't.
+- yours 是「你的（東西）」。
+- 複數問法：Are these your books?
+- 借東西：Can I borrow your ruler?
+- 答應說 Sure. 或 Here you are.
+- 誠實是 be honest 的意思。
 ! 撿到尺。
 + 問 Is this your ruler?
 + 對方 Yes, it is.
@@ -195,6 +261,12 @@ LESSONS.push(`
 - Where's my book?
 - It's under the desk.
 - 地震：Get under the desk!
+- in 是在裡面。
+- on 是在上面（有接觸）。
+- under 是在下面。
+- by 是在旁邊。
+- 地震時做 Drop、Cover、Hold on。
+- Don't run. 是不要跑的意思。
 ! 鉛筆盒在桌上。
 + 問 Where's my pencil box?
 + 看位置。
@@ -213,6 +285,12 @@ LESSONS.push(`
 - Where's Mom? She's in the kitchen.
 - There is a bed in the bedroom.
 - 房間配對家具。
+- 房子是 house。
+- 問：Is there a sofa in the living room?
+- There are 後面接複數。
+- 常見家具：bed、desk、chair、table、sofa。
+- Is she in the bathroom? No, she isn't.
+- Mom、Dad 當稱呼時字首大寫。
 ! 介紹房子。
 + This is my house.
 + There is a sofa in the living room.
@@ -230,6 +308,12 @@ LESSONS.push(`
 - What are you doing?
 - I'm reading.
 - He's cooking.
+- 動詞字尾 e 通常去掉再加 ing，如 dance→dancing。
+- 短母音單子音字尾要重複，如 swim→swimming。
+- 問第三人稱：What is he doing?
+- 回答 She's sleeping.
+- now 常和現在進行式連用。
+- 視訊常用 Can you see me?
 ! 視訊時描述。
 + 問 What are you doing?
 + I'm drawing.
@@ -247,6 +331,12 @@ LESSONS.push(`
 - Would you like some soup?
 - Yes, please. / No, thank you.
 - 不可數名詞用 some。
+- 三餐：breakfast、lunch、dinner。
+- Would like 比 want 客氣。
+- 湯和飯是不可數名詞。
+- 問：What do you want for lunch?
+- I'm hungry. 表示肚子餓。
+- 吃完可以說 It's yummy.
 ! 點午餐。
 + What would you like?
 + I'd like noodles.
@@ -264,6 +354,12 @@ LESSONS.push(`
 - What are they? They're zebras.
 - 特徵：tall、long、big。
 - 複數與 they。
+- these 是 this 的複數。
+- those 是 that 的複數。
+- 問單一動物：What is it?
+- long neck 形容長頸鹿。
+- big ears 形容大象。
+- 動物園裡說 Look! 引起注意。
 ! 形容長頸鹿。
 + Look at the giraffe.
 + It's tall.
@@ -282,6 +378,12 @@ LESSONS.push(`
 - What do you want to drink?
 - I want some juice.
 - 冰熱：cold、hot。
+- What do you want? 回答 I want 加名稱。
+- 飲料是不可數名詞。
+- 量的說法：a glass of water、a cup of tea。
+- I'm thirsty. 表示口渴。
+- 問：Do you want some milk? Yes, please.
+- 天熱喝 cold drinks。
 ! 邀請喝水。
 + Are you thirsty?
 + Yes, I am.
@@ -299,6 +401,12 @@ LESSONS.push(`
 - 做法動詞：wash、cut、mix。
 - Do you like guavas?
 - Yes, I do. / No, I don't.
+- 母音開頭用 an apple、an orange。
+- 喜歡某類水果用複數：I like bananas.
+- 問第三人稱：Does she like apples?
+- 回答 Yes, she does. 或 No, she doesn't.
+- peel 是剝皮、add 是加入。
+- 步驟常用 first、then、finally。
 ! 做水果沙拉。
 + Wash the fruit.
 + Cut the fruit.
@@ -316,6 +424,12 @@ LESSONS.push(`
 - What day is it today?
 - I play basketball on Friday.
 - 星期字首大寫，前面用 on。
+- on weekends 表示週末。
+- 問平常做什麼：What do you do on Sunday?
+- 回答 I ride a bike.
+- today、tomorrow、yesterday 分清楚時間。
+- 星期的順序從 Sunday 或 Monday 起算。
+- 常見活動：swim、read books、watch TV。
 ! 說週末活動。
 + What do you do on Saturday?
 + I ride my bike.
@@ -333,6 +447,12 @@ LESSONS.push(`
 - What's your favorite subject?
 - My favorite subject is art.
 - Why? Because it's fun.
+- What 問事物，Why 問原因。
+- Because 後面接完整句子。
+- social studies 是社會。
+- I'm good at math. 表示擅長。
+- 問：Do you like PE?
+- Chinese、English 字首要大寫。
 ! 說最喜歡的科目。
 + My favorite subject is PE.
 + 理由 Because I like sports.
@@ -351,6 +471,12 @@ LESSONS.push(`
 - Where are you going?
 - I'm going to the library.
 - 方位：next to、across from。
+- I'm going to 後接地點表示正要去。
+- the 用在特定場所前。
+- between 是在兩者之間。
+- 問路：Where is the library?
+- 直走與轉彎：go straight、turn left、turn right。
+- 郵局寄信、銀行存錢。
 ! 指路。
 + Where's the bank?
 + It's next to the park.
@@ -368,6 +494,12 @@ LESSONS.push(`
 - How do you go to school?
 - By bus. / On foot.
 - by 加交通工具，不加冠詞。
+- MRT 是捷運。
+- by bike、by train 不加 a。
+- on foot 是走路。
+- 問第三人稱：How does he go to school?
+- 回答 He goes to school by bus.
+- 過馬路要 look both ways。
 ! 說上學方式。
 + How do you go to school?
 + I go by MRT.
@@ -385,6 +517,12 @@ LESSONS.push(`
 - How much is it? It's 200 dollars.
 - shoes、pants 用複數。
 - Can I try it on?
+- 問價錢複數用 How much are they?
+- 回答 They're 加金額。
+- hundred 是百。
+- 試穿說 Sure, go ahead.
+- too big、too small 表示尺寸不合。
+- a pair of shoes 是一雙鞋。
 ! 買衣服。
 + I like this dress.
 + Can I try it on?
@@ -402,6 +540,12 @@ LESSONS.push(`
 - Whose bag is this? It's mine.
 - 出遊物品：camera、cap、water bottle。
 - my + 名詞；mine 單獨用。
+- Whose 問「誰的」。
+- our 和 ours、their 和 theirs。
+- 複數問法：Whose shoes are these?
+- 回答 They're hers.
+- 名字加 's 也表示所有：It's Ben's.
+- 出遊前檢查物品。
 ! 找物主。
 + Whose cap is this?
 + It's Ken's.
@@ -432,6 +576,10 @@ LESSONS.push(`
 - 國名的第一個字母要大寫；the UK、the USA 前面要加 the。
 - 發音：er、ir、ur 都念 [ɝ]，例如 clerk、girl、skirt、nurse、purse。
 - 短文常考：Where is Kevin from? He's from Taiwan. 先找人名，再找 from 後面的國名。
+- 國籍可說 Japanese、American、British。
+- 問對方姓名和國家可分兩句問。
+- No, he's not. 也可說 No, he isn't.
+- 回答時代名詞要和人名性別一致。
 ! 「她來自法國嗎？不是，她來自加拿大。」怎麼說？
 + 問句把 is 放到最前面：Is she from France?
 + 否定回答：No, she's not.
@@ -485,6 +633,10 @@ LESSONS.push(`
 - ache 是「痛」：head＋ache、stomach＋ache、tooth＋ache，ache 念 [ek]。
 - 生病時可以做的事：stay at home（待在家）、get some rest（休息）、drink water（喝水）。
 - 發音：ar 念 [ɑr]，例如 farm、party；or 念 [ɔr]，例如 corn、horse、pork。
+- 病症詞 cough 和 runny nose 也常見。
+- 看醫生是 see a doctor。
+- 安慰別人可說 I hope you feel better.
+- 問多人用 Do they have colds?
 ! 「她怎麼了？她喉嚨痛。」怎麼說？
 + 問句：What's wrong?
 + 主詞是 she，動詞用 has。
@@ -539,6 +691,10 @@ LESSONS.push(`
 - some 後面可以接可數名詞的複數，也可以接不可數名詞。
 - would like 後面接動作時，要加 to：I'd like to eat some noodles.
 - 發音：oi 和 oy 都念 [ɔɪ]，例如 coin、noise、soil、boy、joy、toy。
+- 點餐常說 Anything else? 回答 No, that's all.
+- 食物來源常見 farm、market、kitchen。
+- 請客人自己取用說 Help yourself.
+- 問價錢用 How much is it?
 ! 在餐廳點餐：「你想吃什麼？我想要一些水餃，謝謝。」
 + 問句：What would you like to eat?
 + 用 I'd like some 開頭。
@@ -593,6 +749,10 @@ LESSONS.push(`
 - 是不是在某個時間做：Does Joe go to school at seven fifty? No, he doesn't.
 - 說時間：先說小時，再說分鐘。6:30 是 six thirty，7:50 是 seven fifty。
 - 發音：ou 和 ow 可以念 [aʊ]，例如 house、mouse、shout、cow、clown、owl。
+- 日常作息：get up、eat breakfast、go to school、go to bed。
+- 常見頻率詞 always、usually、sometimes、never。
+- 頻率詞放在一般動詞前。
+- 打電話開頭可說 Hello, this is Amy.
 ! 「Amy 幾點上床睡覺？她九點半上床睡覺。」怎麼說？
 + Amy 是一個人，問句用 does。
 + What time does Amy go to bed?
@@ -647,6 +807,10 @@ LESSONS.push(`
 - 問別人用 Does：Does she like to watch TV? Yes, she does. ／ No, she doesn't.
 - go 加上動詞 ing，表示「去做某個活動」：go camping、go hiking、go shopping、go swimming。
 - 發音：kn 的 k、wr 的 w、字尾 mb 的 b 都不發音，例如 know、knee、write、wrong、comb、climb。
+- 問頻率可用 How often do you go swimming?
+- 回答 once a week、twice a week。
+- 邀約說 Do you want to go with me?
+- 答應說 Sure, I'd love to.
 ! 「他空閒時喜歡做什麼？他喜歡去游泳。」怎麼說？
 + 主詞是 he，問句用 does：What does he like to do in his free time?
 + 回答時 like 加 s：He likes...
@@ -699,6 +863,10 @@ LESSONS.push(`
 - 問別人現在的工作：What does he do? He's a dentist. 這和「想做什麼」不同。
 - 職業的字尾：er 有 farmer、singer、writer、driver、player；ist 有 artist、dentist。
 - 發音：f、ph、gh 都可以念 [f]，例如 fish、photo、laugh。但 gh 有時不發音，例如 night。
+- 問原因用 Why do you want to be a nurse?
+- 回答 Because I like to help people.
+- 常見職業 chef、vet、firefighter、pilot。
+- dream job 是夢想中的工作。
 ! 「你長大想當什麼？我想當藝術家。」怎麼說？
 + 問句：What do you want to be?
 + 可以加上 when you grow up（長大以後）。
@@ -749,6 +917,10 @@ LESSONS.push(`
 - ago 是「以前」，放在時間的後面：two days ago、an hour ago。
 - hour 的 h 不發音，開頭是母音的發音，所以用 an hour。
 - 發音：c 後面是 e、i、y 時通常念 [s]（city、rice）；其他多半念 [k]（cat、cup）。
+- 時間詞 yesterday、last week、this morning。
+- 過去式問句不用 do，直接把 was、were 提前。
+- 回答地點前加 in 或 at。
+- 常見地點 bakery、bookstore、museum。
 ! 「你昨天在哪裡？我在公園。」怎麼說？
 + yesterday 是過去的時間，be 動詞用過去式。
 + you 用 were：Where were you yesterday?
@@ -799,6 +971,10 @@ LESSONS.push(`
 - 回答要換代名詞：問 Was Amy...? 回答 Yes, she was.
 - 比較現在和過去：She is at school now. She was at the library yesterday.
 - 發音：g 後面是 e、i、y 時常念 [dʒ]（gym、giraffe）；其他多半念 [g]（go、game）。也有例外，例如 get、girl。
+- 過去否定句：He wasn't at home.
+- 問複數用 Where were they?
+- 朋友道別說 Keep in touch.
+- last night 是昨晚、last weekend 是上週末。
 ! 「他兩天前在博物館嗎？不，他在電影院。」怎麼說？
 + 問句 Was 放最前面：Was he at the museum two days ago?
 + 否定回答：No, he wasn't.

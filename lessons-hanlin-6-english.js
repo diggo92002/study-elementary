@@ -18,6 +18,9 @@ LESSONS.push(`
 - 字尾 -er 和 -or 常念 [ɚ]，像輕輕的「ㄦ」。例如 sister、doctor。
 - 很多職業的字尾是 -er 或 -or，例如 teacher、singer、actor。
 - 複習：sh、ch、th、ph、wh、ng、nk 都是兩個字母合起來發音。
+- 樓層與房號注意念法。
+- 百分號念 percent。
+- 聽數字時先抓位數。
 ! 「我的房間號碼是 305。」怎麼說？
 + 「我的房間號碼」是 My room number。
 + 「是」用 is。
@@ -73,6 +76,9 @@ LESSONS.push(`
 - the UK 和 the USA 前面要加 the，其他五個國家不用加。
 - 縮寫：I am → I'm；he is → he's；is not → isn't。
 - 發音 ir、ur：都念 [ɝ]，例如 bird、shirt、nurse。
+- 國家和國籍要分清，如 Japan、Japanese。
+- 稱呼長輩問話要有禮貌。
+- 回答不知道可說 I don't know.
 ! 認識新同學，怎麼問他來自哪裡？
 + 問地方用 Where。
 + 主詞是 you，be 動詞用 are。
@@ -128,6 +134,9 @@ LESSONS.push(`
 - 第三人稱單數（he、she、it）：動詞 go 變成 goes。
 - 有 does 的時候，動詞變回原形：Does he go…? 不是 Does he goes…?
 - 發音：ar 念 [ɑr]，例如 car、dark；or 念 [ɔr]，例如 corn、fork。
+- 交通詞 by scooter、by high speed rail。
+- 走路用 on foot。
+- 問花多久用 How long does it take?
 ! 「我走路上學，姊姊搭公車上學。」怎麼說？
 + 我：I go to school on foot.
 + 姊姊是第三人稱單數，go 變 goes。
@@ -184,6 +193,9 @@ LESSONS.push(`
 - 字尾是「子音＋y」：去 y 加 ies，study → studies；但 play 的 y 前面是母音，只加 s → plays。
 - listen 後面要加 to：listen to music。
 - 發音 oi、oy：都念 [ɔɪ]，例如 coin、toy。
+- on Saturdays 表示每個週六。
+- 興趣詞 read comics、ride a bike。
+- 可反問 How about you?
 ! 「他週末看電視。」怎麼說？
 + 主詞 he，是第三人稱單數。
 + watch 字尾是 ch，加 es：watches。
@@ -239,6 +251,9 @@ LESSONS.push(`
 - have 的變化很特別：he has lunch，不是 he haves。
 - 早上用 in the morning，下午用 in the afternoon，晚上用 in the evening。
 - 發音 ou、ow：可以念 [aʊ]，例如 cloud、owl。
+- 問睡覺時間用 go to bed。
+- early 和 late 表示早晚。
+- 規律作息有助健康。
 ! 「你幾點起床？我六點半起床。」怎麼說？
 + 問時間用 What time。
 + 後面接 do you get up?
@@ -292,6 +307,9 @@ LESSONS.push(`
 - 臺灣：有跨年煙火，也過農曆新年，家人團圓、拿紅包。
 - 介紹別國習俗：People in Spain eat grapes.（西班牙人吃葡萄。）
 - 說「在新年時」：at New Year 或 on New Year's Day。
+- 農曆新年是 Lunar New Year。
+- 文化沒有高下之分。
+- 介紹節日可說時間、食物、活動。
 ! 介紹西班牙的跨年習俗。
 + 誰：People in Spain。
 + 做什麼：eat twelve grapes。
@@ -348,6 +366,9 @@ LESSONS.push(`
 - 子音加 r：cr（crab）、gr（grass）、tr（train）、dr（drum）。
 - s 開頭：sw（swim）、sp（spoon）、st（star）、sk（sky）。
 - 長短母音：短音 cap、bed、fox、run；長音 lake、these、pie、rose、cute。
+- one thousand 寫成 1,000。
+- 聽年份常分兩段念。
+- 子音組合要連著發音。
 ! 「比數是 5 比 4。」怎麼說？
 + 「比數」是 The score。
 + 「是」用 is。
@@ -402,6 +423,9 @@ LESSONS.push(`
 - at home、at school 不加 the；其他地方通常加 the。
 - 看到 yesterday（昨天），就要用過去式。
 - 問句把 was 或 were 移到主詞前面。
+- 地點前冠詞 the 依習慣使用。
+- at home 不加 the。
+- 問多人用 Where were they?
 ! 「你昨天在哪裡？我在動物園。」怎麼說？
 + 問地方用 Where。
 + 昨天是過去，you 用 were：Where were you yesterday?
@@ -456,6 +480,9 @@ LESSONS.push(`
 - ed 的發音：無聲子音後念 [t]（walked、watched）。
 - 有聲子音和母音後念 [d]（cleaned、played）；t、d 後面念 [ɪd]（visited）。
 - did 是 do 和 does 的過去式。
+- 不規則過去式如 go→went、see→saw、eat→ate。
+- did 後面用原形。
+- 時間詞放句尾。
 ! 「你昨晚做了什麼？我遛狗。」怎麼說？
 + 問句用 What did 開頭：What did you do last night?
 + 回答用過去式：walk → walked。
@@ -513,6 +540,9 @@ LESSONS.push(`
 - a pair of 是「一條、一雙」：a pair of jeans。
 - 買東西常用：I'll take it.（我要買這個。）
 - 太貴了可以說：It's too expensive.
+- 貴是 expensive、便宜是 cheap。
+- 可說 I'll take it. 表示要買。
+- 找錢是 change。
 ! 「這條牛仔褲多少錢？五百元。」怎麼說？
 + jeans 是複數，用 are。
 + How much are the jeans?
@@ -570,6 +600,9 @@ LESSONS.push(`
 - 名詞加 y 變成天氣形容詞：fog → foggy、snow → snowy、rain → rainy、sun → sunny。
 - fog 和 sun 要重複最後一個字母再加 y：foggy、sunny。
 - 說原因用 because：I like summer because I can swim.
+- 四季 spring、summer、fall、winter。
+- 可用 Why? Because… 說理由。
+- 天氣詞 warm、cool。
 ! 介紹自己最喜歡的季節。
 + 先說季節：My favorite season is summer.
 + 說天氣：It's hot and sunny in summer.
